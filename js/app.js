@@ -342,10 +342,23 @@ function settings() {
     ${relayOn() ? `<h2 class="sect">Notifications</h2><div class="card"><p style="margin-top:0">${s.notify ? 'On: you\'ll get a nudge when it\'s your turn in Across the Pond.' : 'Get a nudge when it\'s your turn in Across the Pond.'}</p><button class="btn ${s.notify ? 'alt' : ''}" id="notifyBtn">${s.notify ? 'Send a test' : 'Turn on notifications'}</button></div>` : ''}
     <h2 class="sect">Put it on your Home Screen</h2>
     <div class="card"><p style="margin:0">${standalone ? 'You\'re using the app. Links from WhatsApp open in Safari, so copy them and use <b>Paste from WhatsApp</b> on the home screen (or <b>Paste a turn</b> in Across the Pond).' : 'On iPhone or iPad: open this page in Safari, tap the Share button, then <b>Add to Home Screen</b>. It opens full-screen with its own icon, like any other app.'}</p></div>
+    <h2 class="sect">Updates</h2>
+    <div class="card"><p style="margin-top:0" id="verLine">Checking version…</p><button class="btn alt" id="updNow">Update now</button></div>
     <h2 class="sect">How the week works</h2>
     <div class="card"><p style="margin:0">Monday is Breezy and it heats up each day to Saturday's Scorcher. Sunday is a mix of everything. New questions and clues are added every month.</p></div>
     ${s.dev ? `<h2 class="sect">Testing</h2><div class="card"><div class="field"><label for="dt">Pretend it's this day</label><input id="dt" type="date" value="${esc(s.dateOverride || '')}"></div><div class="row"><button class="btn" id="setDt">Use this day</button><button class="btn alt" id="clrDt">Back to real today</button></div></div>` : ''}`;
   $('#back').onclick = () => go('');
+  fetch('version.json', { cache: 'no-store' }).then(r => r.json()).then(v => { $('#verLine').textContent = `Version ${v.v}, published ${new Date(v.at).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}.`; })
+    .catch(() => { $('#verLine').textContent = 'Version unknown (offline?).'; });
+  $('#updNow').onclick = async () => {
+    toast('Updating…');
+    try {
+      const regs = await navigator.serviceWorker?.getRegistrations?.() || [];
+      await Promise.all(regs.map(r => r.update().catch(() => {})));
+      const keys = await caches.keys(); await Promise.all(keys.map(k => caches.delete(k)));
+    } catch { /* fine */ }
+    location.reload();
+  };
   $('#notifyBtn')?.addEventListener('click', async () => {
     const r = await enableNotifications().catch(() => 'Something went wrong. Try again later.');
     toast(r === 'ok' ? 'Done: you should see a test notification' : r);

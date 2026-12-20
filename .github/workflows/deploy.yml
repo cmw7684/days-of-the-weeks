@@ -38,6 +38,9 @@ jobs:
             git push
           fi
 
+      - name: Stamp the version
+        run: echo "{\"v\": \"$(git rev-parse --short HEAD)\", \"at\": \"$(date -u +%Y-%m-%dT%H:%MZ)\"}" > version.json
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
