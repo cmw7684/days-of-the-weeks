@@ -5,6 +5,7 @@ import { cardHtml, marksHtml, bindCard, progressHtml } from './cards.js';
 import { renderSudoku } from './sudoku.js';
 import { renderCryptic, crypticScore } from './cryptic.js';
 import { renderGameList, renderGame, importGame } from './game.js';
+import { renderPodcast, loadEpisodes } from './podcast.js';
 
 const view = $('#view');
 let cleanup = null;
@@ -30,6 +31,7 @@ async function route() {
     return renderGameList(view, { openGame: id => { gameId = id; route(); }, onExit: () => go('') });
   }
   if (name === 'family') return family();
+  if (name === 'podcast') { cleanup = await renderPodcast(view, () => go('')); return; }
   if (name === 'settings') return settings();
   return home(date);
 }
@@ -100,6 +102,7 @@ const ICONS = {
   sudoku: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18" stroke="#fff" stroke-width="1.5"/></svg>',
   cryptic: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z" fill="none" stroke="#fff" stroke-width="2"/><path d="M14 14h6v6h-6z" fill="#fff"/></svg>',
   game: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="#fff"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
+  podcast: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3" fill="#fff"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
   family: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.4 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8C19.5 16.4 12 21 12 21Z" fill="#fff"/></svg>',
 };
 
@@ -124,6 +127,8 @@ async function home(date) {
   const yourTurns = Object.values(s.games).filter(g => g.w < 0 && g.p[g.t] === me).length;
   const showFamily = date >= FAMILY_FROM || s.familyPass;
   const st = streak();
+  const eps = await loadEpisodes();
+  const ep = eps[0];
 
   const tile = (id, title, sub, status, done, color) => `
     <button class="tile" data-go="${id}">
@@ -146,6 +151,8 @@ async function home(date) {
       ${tile('sudoku', 'Sudoku', `${heat.name} grid`, sm.s != null ? fmtTime(sm.s) : s.results[date]?.sudoku?.secs ? 'Carry on' : 'Play', sm.s != null, 'var(--sea)')}
       ${tile('cryptic', 'Cryptic', '5 clues, hints if you need them', sm.cDone ? `${sm.c}/5` : sm.c ? `${sm.c}/5 so far` : 'Play', sm.cDone, 'var(--art)')}
     </div>
+
+    ${ep ? `<h2 class="sect">This week's news</h2><div class="tiles">${tile('podcast', 'The Weekly Weeks', esc(ep.title), s.pod?.[ep.date]?.done ? 'Played' : s.pod?.[ep.date]?.t ? 'Carry on' : 'Listen', !!s.pod?.[ep.date]?.done, 'var(--sea)')}</div>` : ''}
 
     <h2 class="sect">Head to head</h2>
     <div class="card">
