@@ -79,7 +79,7 @@ main{max-width:720px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-lef
 .progress span{flex:1;height:8px;border-radius:9px;background:var(--line)}
 .progress span.ok{background:var(--ok)}.progress span.no{background:var(--bad)}.progress span.cur{background:var(--sun-deep)}
 .flip{perspective:1200px}
-.flip-inner{position:relative;transition:transform .55s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d;min-height:340px}
+.flip-inner{position:relative;transition:transform .55s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d;min-height:280px}
 .flip.flipped .flip-inner{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;background:var(--card);box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden}
 .face.back-face{transform:rotateY(180deg)}
@@ -93,6 +93,11 @@ main{max-width:720px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-lef
 .marks .btn{min-height:56px;font-size:18px}
 .btn.ok{background:var(--ok);box-shadow:0 3px 0 light-dark(#227446,#2f9e5b)}
 .btn.no{background:var(--bad);box-shadow:0 3px 0 light-dark(#a8333a,#c95357)}
+.typebox{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin:16px 0 10px}
+.typebox input{font:inherit;font-size:18px;font-weight:700;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:52px}
+.verdict{margin-top:16px;padding:12px 14px;border-radius:14px;font-size:17px}
+.verdict.ok{background:light-dark(#e3f5ea,#1d4a35)}.verdict.no{background:light-dark(#fde6e6,#4a2328)}.verdict.near{background:light-dark(#fff3d6,#4a3d1d)}
+.typed{display:grid;gap:4px;margin-top:12px;justify-items:center}
 .big-score{font-size:64px;font-weight:900;line-height:1;margin:8px 0}
 
 /* sudoku */

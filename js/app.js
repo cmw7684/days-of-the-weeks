@@ -199,7 +199,7 @@ async function trivia(date) {
       ${cardHtml(q, { tag: heat.level ? heat.name : `Level ${q.d || i + 1}` })}
       ${marksHtml()}`;
     $('#back').onclick = () => go('');
-    bindCard(view, ok => { st.marks.push(ok); store.save(); draw(); });
+    bindCard(view, ok => { st.marks.push(ok); store.save(); draw(); }, q);
   };
   draw();
 }
@@ -245,7 +245,7 @@ async function family() {
       ${progressHtml(st.marks, cards.length)}
       ${cardHtml({ ...cards[i], c: 'fam' }, { tag: 'Bonus', color: 'var(--coral)' })}${marksHtml()}`;
     $('#back').onclick = () => go('');
-    bindCard(view, ok => { st.marks.push(ok); store.save(); draw(); });
+    bindCard(view, ok => { st.marks.push(ok); store.save(); draw(); }, cards[i]);
   };
   draw();
 }

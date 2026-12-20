@@ -147,7 +147,7 @@ export async function renderGame(view, id, { onExit }) {
     const q = byId.get(s.cur.id) || { q: 'Question missing', a: '?', c: s.cur.c };
     stage.innerHTML = `${s.cur.fin ? '<p class="center" style="font-weight:900;font-size:20px;margin:0 0 10px">Final question: get it right to win</p>' : ''}
       ${cardHtml({ ...q, c: s.cur.c }, { tag: s.cur.fin ? 'Final' : 'Turn ' + (s.n + 1) })}${marksHtml()}`;
-    bindCard(stage, ok => mark(ok));
+    bindCard(stage, ok => mark(ok), q);
   }
 
   function mark(ok) {
