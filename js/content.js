@@ -66,7 +66,7 @@ const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 export async function unlockFamily(pass) {
   const blob = await getJson('content/family.enc.json');
   if (!blob) throw new Error('missing');
-  const norm = pass.trim().toLowerCase().replace(/\s+/g, ' ');
+  const norm = pass.toLowerCase().replace(/[^a-z0-9]/g, '');
   const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(norm), 'PBKDF2', false, ['deriveKey']);
   const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(blob.salt), iterations: blob.iter, hash: 'SHA-256' },
     base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
