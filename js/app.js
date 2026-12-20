@@ -246,12 +246,12 @@ async function trivia(date) {
         <div class="card center"><div class="muted" style="font-weight:800">${esc(heat.name)} trivia</div>
           <div class="big-score">${sc}/${items.length}</div>
           <p class="muted">${sc === 6 ? 'A perfect round. If you\'re gonna have one, have a big one.' : sc >= 4 ? 'Pretty good.' : 'Tomorrow\'s another day.'}</p>
-          <button class="btn sun wide" id="share">Send today's scores</button></div>
+          ${relayOn() ? '<button class="btn sun wide" id="share">Back to today</button>' : '<button class="btn sun wide" id="share">Send today\'s scores</button>'}</div>
         <h2 class="sect">Today's answers</h2>
         ${items.map((q, k) => `<div class="card" style="margin-bottom:10px"><span class="pill" style="background:${cat(q.c).color}">${esc(cat(q.c).name)}</span>
           <p style="margin:8px 0 4px;font-weight:700">${esc(q.q)}</p><p style="margin:0"><b style="color:${st.marks[k] ? 'var(--ok)' : 'var(--bad)'}">${esc(q.a)}</b></p></div>`).join('')}`;
       $('#back').onclick = () => go('');
-      $('#share').onclick = () => shareScores(date);
+      $('#share').onclick = () => (relayOn() ? go('') : shareScores(date));
       return;
     }
     const q = items[i];
