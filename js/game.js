@@ -4,7 +4,7 @@
 import { CATS, cat, rng, store, enc, dec, appUrl, esc, sunSvg, shareText, toast, confetti } from './util.js';
 import { loadPool } from './content.js';
 import { cardHtml, marksHtml, bindCard } from './cards.js';
-import { relayOn, syncGames, pushGame, enableNotifications } from './relay.js';
+import { relayOn, syncGames, pushGame, enableNotifications, deleteGame } from './relay.js';
 
 const ALL = 63; // all six rays
 const rays = m => { let n = 0; for (let i = 0; i < 6; i++) if (m & (1 << i)) n++; return n; };
@@ -101,8 +101,16 @@ export async function renderGame(view, id, { onExit }) {
       ${s.L.length && lastBy !== s.t || phase === 'ended' ? `
         <div class="card" style="margin-top:14px"><b>${esc(s.p[lastBy])}'s last turn</b>
           <ul class="log">${s.L.map(l => `<li><span class="dot" style="background:${cat(l.c).hex}"></span>${esc(cat(l.c).name)}: ${l.ok ? (l.fin ? 'won the final!' : l.ray ? 'right, new ray' : 'right') : 'missed'}</li>`).join('')}</ul></div>` : ''}
-      <div id="stage" style="margin-top:16px"></div>`;
+      <div id="stage" style="margin-top:16px"></div>
+      <div class="center" style="margin-top:28px"><button class="link" id="delGame" style="color:var(--bad)">Delete this game</button></div>`;
     view.querySelector('#back').onclick = onExit;
+    view.querySelector('#delGame').onclick = async () => {
+      if (!confirm(`Delete this game with ${s.p.find(n => n !== me()) || s.p[1]}? It disappears from both phones.`)) return;
+      if (poll) { clearInterval(poll); poll = null; }
+      await deleteGame(s.id);
+      toast('Game deleted');
+      onExit();
+    };
     const stage = view.querySelector('#stage');
 
     if (s.w >= 0) {

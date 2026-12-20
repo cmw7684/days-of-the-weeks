@@ -10,7 +10,7 @@ function cors(req, res) {
   const o = req.headers.get('Origin');
   const h = new Headers(res.headers);
   if (o && ORIGINS.includes(o)) h.set('Access-Control-Allow-Origin', o);
-  h.set('Access-Control-Allow-Methods', 'GET, PUT, POST, OPTIONS');
+  h.set('Access-Control-Allow-Methods', 'GET, PUT, POST, DELETE, OPTIONS');
   h.set('Access-Control-Allow-Headers', 'Content-Type');
   h.set('Vary', 'Origin');
   return new Response(res.body, { status: res.status, headers: h });
@@ -92,8 +92,16 @@ export class Hub extends DurableObject {
       if (!okId(id)) return json({ error: 'bad id' }, 400);
       const key = `game:${id}`;
       const cur = await this.ctx.storage.get(key);
-      if (req.method === 'GET') return cur ? json(cur) : json({ error: 'not found' }, 404);
+      const deleted = (await this.ctx.storage.get('deleted')) || [];
+      if (req.method === 'GET') return cur ? json(cur) : json({ error: 'not found', deleted: deleted.includes(id) }, 404);
+      if (req.method === 'DELETE') {
+        await this.ctx.storage.delete(key);
+        await this.ctx.storage.put('games', ((await this.ctx.storage.get('games')) || []).filter(x => x !== id));
+        if (!deleted.includes(id)) await this.ctx.storage.put('deleted', [...deleted, id].slice(-500));
+        return json({ ok: true });
+      }
       if (req.method === 'PUT') {
+        if (deleted.includes(id)) return json({ deleted: true }, 410);
         const g = body;
         if (!g || g.id !== id || !Array.isArray(g.p) || g.p.length !== 2 || !g.p.every(okName) || typeof g.n !== 'number') return json({ error: 'bad game' }, 400);
         // Only accept moves forward: a later turn, or more progress within the same turn.
@@ -116,7 +124,7 @@ export class Hub extends DurableObject {
       if (!okName(player)) return json({ error: 'bad player' }, 400);
       const ids = (await this.ctx.storage.get('games')) || [];
       const all = ids.length ? await this.ctx.storage.get(ids.map(i => `game:${i}`)) : new Map();
-      return json({ games: [...all.values()].filter(g => g && g.p.includes(player)) });
+      return json({ games: [...all.values()].filter(g => g && g.p.includes(player)), deleted: (await this.ctx.storage.get('deleted')) || [] });
     }
 
     // ---- daily scores ----

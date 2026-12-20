@@ -29,6 +29,7 @@ export async function syncGames() {
     if (status !== 200) return false;
     const games = store.get().games;
     let changed = false;
+    for (const id of data.deleted || []) if (games[id]) { delete games[id]; changed = true; }
     for (const g of data.games || []) {
       const local = games[g.id];
       if (newer(g, local)) { games[g.id] = { ...g, cur: local && local.n === g.n ? local.cur : null }; changed = true; }
@@ -44,7 +45,15 @@ export async function pushGame(g) {
   try {
     const { status, data } = await api(`/game/${g.id}`, { method: 'PUT', body: { ...g, cur: null } });
     if (status === 409 && data.game) { store.get().games[g.id] = data.game; store.save(); }
+    if (status === 410) { delete store.get().games[g.id]; store.save(); }
   } catch { /* offline: it'll go next time */ }
+}
+
+export async function deleteGame(id) {
+  const s = store.get();
+  delete s.games[id]; store.save();
+  if (!RELAY) return true;
+  try { return (await api(`/game/${id}`, { method: 'DELETE' })).status === 200; } catch { return false; }
 }
 
 export async function postScores(payload) {
