@@ -286,6 +286,1251 @@
      "y": 1825
     }
    ]
+  },
+  "2027-01-03": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Which river forms the whole border between Texas and Mexico?",
+     "a": "The Rio Grande",
+     "s": "It runs along about 1,250 miles of the border. In Mexico it is called the Río Bravo del Norte.",
+     "alt": [
+      "Rio Bravo",
+      "Rio Bravo del Norte"
+     ]
+    },
+    {
+     "c": "ent",
+     "q": "In which Alfred Hitchcock film is Cary Grant chased across open farmland by a crop-dusting plane?",
+     "a": "North by Northwest",
+     "s": "The 1959 thriller ends with a chase across the faces of Mount Rushmore."
+    },
+    {
+     "c": "his",
+     "q": "Which Portuguese navigator, in 1488, became the first European to sail round the southern tip of Africa?",
+     "a": "Bartolomeu Dias",
+     "s": "He is said to have called it the Cape of Storms. King John II renamed it the Cape of Good Hope.",
+     "alt": [
+      "Bartholomew Diaz",
+      "Dias",
+      "Diaz"
+     ]
+    },
+    {
+     "c": "art",
+     "q": "Which architect designed the titanium-clad Guggenheim Museum in Bilbao, opened in 1997?",
+     "a": "Frank Gehry",
+     "s": "The building drew so many visitors that town planners now talk of the \"Bilbao effect\"."
+    },
+    {
+     "c": "sci",
+     "q": "In early January, Earth reaches the point in its orbit closest to the Sun. What is that point called?",
+     "a": "Perihelion",
+     "s": "Earth is then about 5 million km closer to the Sun than at aphelion in July, so distance has nothing to do with northern winter."
+    },
+    {
+     "c": "spo",
+     "q": "Which bitter red Italian aperitif is mixed in equal parts with gin and sweet vermouth to make a Negroni?",
+     "a": "Campari",
+     "s": "The story goes that Count Camillo Negroni asked a Florence bartender, around 1919, to stiffen his Americano with gin instead of soda water."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Insect to run off and wed a springbok, perhaps",
+     "e": "(8)",
+     "a": "ANTELOPE",
+     "d": "a springbok, perhaps",
+     "x": "ANT (insect) + ELOPE (run off and wed)."
+    },
+    {
+     "clue": "Is lemon a cooked pudding?",
+     "e": "(8)",
+     "a": "SEMOLINA",
+     "d": "pudding",
+     "x": "An anagram (\"cooked\") of IS LEMON A."
+    },
+    {
+     "clue": "Pie holds right crust",
+     "e": "(6)",
+     "a": "PASTRY",
+     "d": "crust",
+     "x": "PASTY (pie) holds R (right)."
+    },
+    {
+     "clue": "Cry of humpback, say, on the radio",
+     "e": "(4)",
+     "a": "WAIL",
+     "d": "Cry",
+     "x": "Sounds like (\"on the radio\") WHALE (a humpback, say)."
+    },
+    {
+     "clue": "Lobster, maybe, curates can cook",
+     "e": "(10)",
+     "a": "CRUSTACEAN",
+     "d": "Lobster, maybe",
+     "x": "An anagram (\"cook\") of CURATES CAN."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Card games",
+      "words": [
+       "RUMMY",
+       "CANASTA",
+       "WHIST",
+       "CRIBBAGE"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "British coins of old",
+      "words": [
+       "FLORIN",
+       "GUINEA",
+       "SOVEREIGN",
+       "GROAT"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "At the dentist",
+      "words": [
+       "CROWN",
+       "BRIDGE",
+       "FILLING",
+       "BRACE"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Hidden numbers",
+      "words": [
+       "STONE",
+       "OFTEN",
+       "CANINE",
+       "WEIGHT"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Roger Bannister runs the first sub-four-minute mile",
+     "y": 1954
+    },
+    {
+     "e": "The first Wimbledon Championships",
+     "y": 1877
+    },
+    {
+     "e": "Hillary and Tenzing reach the summit of Everest",
+     "y": 1953
+    },
+    {
+     "e": "The first Tour de France",
+     "y": 1903
+    },
+    {
+     "e": "England win the football World Cup",
+     "y": 1966
+    }
+   ]
+  },
+  "2027-01-04": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Apart from Ecuador, which is the only South American country that doesn't border Brazil?",
+     "a": "Chile",
+     "s": "Brazil borders every other South American nation, and French Guiana, which is part of France."
+    },
+    {
+     "c": "ent",
+     "q": "Who directed \"Seven Samurai\" (1954)?",
+     "a": "Akira Kurosawa",
+     "s": "Hollywood remade it as the Western \"The Magnificent Seven\" in 1960.",
+     "alt": [
+      "Kurosawa"
+     ]
+    },
+    {
+     "c": "his",
+     "q": "Which wonder of the ancient world stood on the island of Pharos?",
+     "a": "The Lighthouse of Alexandria",
+     "s": "Built under the Ptolemies in the 3rd century BC, it was one of the tallest structures of its age until earthquakes brought it down.",
+     "alt": [
+      "Pharos of Alexandria",
+      "Lighthouse"
+     ]
+    },
+    {
+     "c": "art",
+     "q": "Which Russian composer wrote the piano suite \"Pictures at an Exhibition\"?",
+     "a": "Modest Mussorgsky",
+     "s": "He wrote it in 1874 in memory of his friend, the artist Viktor Hartmann. Ravel's 1922 orchestration is the version most often heard.",
+     "alt": [
+      "Mussorgsky",
+      "Moussorgsky"
+     ]
+    },
+    {
+     "c": "sci",
+     "q": "What is the boundary between the Earth's crust and mantle called?",
+     "a": "The Moho (Mohorovičić discontinuity)",
+     "s": "Croatian seismologist Andrija Mohorovičić found it in 1909, when he noticed earthquake waves speed up below a certain depth.",
+     "alt": [
+      "Mohorovicic discontinuity",
+      "Moho"
+     ]
+    },
+    {
+     "c": "spo",
+     "q": "Which grape is used for almost all red Burgundy?",
+     "a": "Pinot Noir",
+     "s": "White Burgundy is mostly Chardonnay. Beaujolais, at the region's southern end, uses Gamay."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Owned berth for fish",
+     "e": "(7)",
+     "a": "HADDOCK",
+     "d": "fish",
+     "x": "HAD (owned) + DOCK (berth)."
+    },
+    {
+     "clue": "Grave lemons go off",
+     "e": "(6)",
+     "a": "SOLEMN",
+     "d": "Grave",
+     "x": "An anagram (\"go off\") of LEMONS."
+    },
+    {
+     "clue": "Buccaneer's rat baked into pie",
+     "e": "(6)",
+     "a": "PIRATE",
+     "d": "Buccaneer",
+     "x": "RAT inside (\"baked into\") PIE."
+    },
+    {
+     "clue": "Work dough out of necessity, by the sound of it",
+     "e": "(5)",
+     "a": "KNEAD",
+     "d": "Work dough",
+     "x": "Sounds like NEED (necessity)."
+    },
+    {
+     "clue": "Expensive soak",
+     "e": "(5)",
+     "a": "STEEP",
+     "d": "Expensive",
+     "x": "A double definition: steep means expensive, and to steep is to soak."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Musical instruments",
+      "words": [
+       "HARP",
+       "LUTE",
+       "OBOE",
+       "TUBA"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Fish",
+      "words": [
+       "COD",
+       "HAKE",
+       "PLAICE",
+       "BASS"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Hairstyles",
+      "words": [
+       "BOB",
+       "BUN",
+       "QUIFF",
+       "MULLET"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "___ball",
+      "words": [
+       "ODD",
+       "SNOW",
+       "FIRE",
+       "MEAT"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "John Logie Baird demonstrates moving television pictures at the Royal Institution",
+     "y": 1926
+    },
+    {
+     "e": "James Watt patents his separate condenser for the steam engine",
+     "y": 1769
+    },
+    {
+     "e": "Tim Berners-Lee writes his proposal for the World Wide Web",
+     "y": 1989
+    },
+    {
+     "e": "Alexander Graham Bell patents the telephone",
+     "y": 1876
+    },
+    {
+     "e": "Stephenson's Rocket wins the Rainhill Trials",
+     "y": 1829
+    }
+   ]
+  },
+  "2027-01-05": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "What is the capital of Mongolia?",
+     "a": "Ulaanbaatar",
+     "s": "It is the coldest national capital on average, with January days averaging around −21°C.",
+     "alt": [
+      "Ulan Bator",
+      "Ulaanbaatar"
+     ]
+    },
+    {
+     "c": "ent",
+     "q": "Which member of the Dave Brubeck Quartet wrote \"Take Five\"?",
+     "a": "Paul Desmond",
+     "s": "The quartet's alto saxophonist left the royalties from the 1959 hit to the American Red Cross.",
+     "alt": [
+      "Desmond"
+     ]
+    },
+    {
+     "c": "his",
+     "q": "Which grandson of Genghis Khan founded China's Yuan dynasty?",
+     "a": "Kublai Khan",
+     "s": "He proclaimed the dynasty in 1271 and ruled from Khanbaliq, today's Beijing.",
+     "alt": [
+      "Kublai",
+      "Khubilai Khan"
+     ]
+    },
+    {
+     "c": "art",
+     "q": "Who wrote \"The Name of the Rose\"?",
+     "a": "Umberto Eco",
+     "s": "The 1980 novel's detective, the monk William of Baskerville, is a nod to Sherlock Holmes.",
+     "alt": [
+      "Eco"
+     ]
+    },
+    {
+     "c": "sci",
+     "q": "What do you call a triangle whose three sides are all different lengths?",
+     "a": "Scalene",
+     "s": "The word comes from the Greek \"skalenos\", meaning uneven."
+    },
+    {
+     "c": "spo",
+     "q": "In which athletics event would you perform a Fosbury Flop?",
+     "a": "The high jump",
+     "s": "Dick Fosbury won Olympic gold with his backwards technique at Mexico City in 1968.",
+     "alt": [
+      "High jump"
+     ]
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Returned reward for part of a chest",
+     "e": "(6)",
+     "a": "DRAWER",
+     "d": "part of a chest",
+     "x": "REWARD reversed (\"returned\")."
+    },
+    {
+     "clue": "Spanish nibbles Rita passed, in part",
+     "e": "(5)",
+     "a": "TAPAS",
+     "d": "Spanish nibbles",
+     "x": "Hidden in (\"in part\") riTA PASsed."
+    },
+    {
+     "clue": "Tap Ms Fitzgerald's kneecap",
+     "e": "(7)",
+     "a": "PATELLA",
+     "d": "kneecap",
+     "x": "PAT (tap) + ELLA (Ms Fitzgerald, the jazz singer)."
+    },
+    {
+     "clue": "Potassium nitrate: energy and platters broken up",
+     "e": "(9)",
+     "a": "SALTPETRE",
+     "d": "Potassium nitrate",
+     "x": "An anagram (\"broken up\") of E (energy) + PLATTERS."
+    },
+    {
+     "clue": "Herb got up with Mary",
+     "e": "(8)",
+     "a": "ROSEMARY",
+     "d": "Herb",
+     "x": "ROSE (got up) + MARY. Herb is the definition, not a man's name."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Dances",
+      "words": [
+       "RUMBA",
+       "POLKA",
+       "WALTZ",
+       "SALSA"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Sauces",
+      "words": [
+       "PESTO",
+       "AIOLI",
+       "HOLLANDAISE",
+       "GRAVY"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "NATO alphabet",
+      "words": [
+       "ROMEO",
+       "HOTEL",
+       "QUEBEC",
+       "TANGO"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Hidden metals",
+      "words": [
+       "ENVIRONS",
+       "MARIGOLD",
+       "PLEADS",
+       "DESTINY"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Bram Stoker's \"Dracula\" is published",
+     "y": 1897
+    },
+    {
+     "e": "Mary Shelley's \"Frankenstein\" is published",
+     "y": 1818
+    },
+    {
+     "e": "\"Alice's Adventures in Wonderland\" is published",
+     "y": 1865
+    },
+    {
+     "e": "\"Moby-Dick\" is published",
+     "y": 1851
+    },
+    {
+     "e": "Charlotte Brontë's \"Jane Eyre\" is published",
+     "y": 1847
+    }
+   ]
+  },
+  "2027-01-06": {
+   "title": "Epiphany: the Twelfth Day of Christmas",
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Into which body of water does the River Jordan flow?",
+     "a": "The Dead Sea",
+     "s": "Its shore lies more than 400 metres below sea level, the lowest land on Earth. Eastern churches mark Christ's baptism in the Jordan at Epiphany."
+    },
+    {
+     "c": "ent",
+     "q": "Which 2006 comedy starring Amanda Bynes moves \"Twelfth Night\" to an American boarding school?",
+     "a": "She's the Man",
+     "s": "Bynes plays Viola, who poses as her twin brother Sebastian to get onto the boys' football team."
+    },
+    {
+     "c": "his",
+     "q": "In 1164, the supposed relics of the Three Kings were taken to Cologne from which Italian city?",
+     "a": "Milan",
+     "s": "Rainald of Dassel, Archbishop of Cologne, brought them north. The Gothic cathedral was begun in 1248 partly to house their golden shrine."
+    },
+    {
+     "c": "art",
+     "q": "In \"Twelfth Night\", which pompous steward is tricked into wearing yellow, cross-gartered stockings?",
+     "a": "Malvolio",
+     "s": "Maria forges a love letter from Olivia to fool him. Twelfth Night itself was the last night of the Christmas revels."
+    },
+    {
+     "c": "sci",
+     "q": "Frankincense is the resin of trees from which genus?",
+     "a": "Boswellia",
+     "s": "Boswellia sacra grows in Oman, Yemen and Somalia. Harvesters cut the bark and let the milky resin harden into \"tears\"."
+    },
+    {
+     "c": "spo",
+     "q": "Whoever finds the charm baked into a French galette des rois becomes king for the day. What is the charm called?",
+     "a": "La fève",
+     "s": "Fève means broad bean, which is what was hidden in the cake before porcelain charms took over.",
+     "alt": [
+      "Feve",
+      "A bean",
+      "Bean",
+      "Broad bean"
+     ]
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Open and enrage, presenting a gift of the Magi",
+     "e": "(12)",
+     "a": "FRANKINCENSE",
+     "d": "a gift of the Magi",
+     "x": "FRANK (open) + INCENSE (enrage)."
+    },
+    {
+     "clue": "Instrument for a Shakespearean heroine",
+     "e": "(5)",
+     "a": "VIOLA",
+     "d": "Shakespearean heroine",
+     "x": "A double definition: the viola is an instrument, and Viola is the heroine of \"Twelfth Night\"."
+    },
+    {
+     "clue": "Beasts of burden drunk on mescal",
+     "e": "(6)",
+     "a": "CAMELS",
+     "d": "Beasts of burden",
+     "x": "An anagram (\"drunk\") of MESCAL."
+    },
+    {
+     "clue": "Grand old present from the East",
+     "e": "(4)",
+     "a": "GOLD",
+     "d": "present from the East",
+     "x": "G (grand) + OLD."
+    },
+    {
+     "clue": "Make merry with crowbar turned back",
+     "e": "(5)",
+     "a": "REVEL",
+     "d": "Make merry",
+     "x": "LEVER (crowbar) turned back."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "King ___",
+      "words": [
+       "PRAWN",
+       "COBRA",
+       "SIZE",
+       "PIN"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "West Side Story characters",
+      "words": [
+       "TONY",
+       "ANITA",
+       "RIFF",
+       "BERNARDO"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Twelfth Night characters",
+      "words": [
+       "ORSINO",
+       "OLIVIA",
+       "FESTE",
+       "MARIA"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "___smith",
+      "words": [
+       "GOLD",
+       "BLACK",
+       "WORD",
+       "LOCK"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Shakespeare's First Folio is published",
+     "y": 1623
+    },
+    {
+     "e": "The Globe Theatre is built on Bankside",
+     "y": 1599
+    },
+    {
+     "e": "The Globe burns down during a performance of \"Henry VIII\"",
+     "y": 1613
+    },
+    {
+     "e": "The first recorded performance of \"Twelfth Night\", at Middle Temple Hall",
+     "y": 1602
+    },
+    {
+     "e": "The King James Bible is published",
+     "y": 1611
+    }
+   ]
+  },
+  "2027-01-07": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "In which country would you find the Dallol hydrothermal field, with its acid pools of yellow and green?",
+     "a": "Ethiopia",
+     "s": "It sits in the Danakil Depression in the Afar region, one of the hottest places on Earth."
+    },
+    {
+     "c": "ent",
+     "q": "Who wrote the music for \"The Girl from Ipanema\"?",
+     "a": "Antônio Carlos Jobim",
+     "s": "Vinicius de Moraes wrote the Portuguese lyrics. The Getz/Gilberto recording won the Grammy for Record of the Year in 1965.",
+     "alt": [
+      "Tom Jobim",
+      "Jobim",
+      "Antonio Carlos Jobim"
+     ]
+    },
+    {
+     "c": "his",
+     "q": "Which Ming admiral led seven great treasure voyages across the Indian Ocean between 1405 and 1433?",
+     "a": "Zheng He",
+     "s": "His fleets reached as far as the east coast of Africa and brought back a giraffe for the emperor's court.",
+     "alt": [
+      "Cheng Ho"
+     ]
+    },
+    {
+     "c": "art",
+     "q": "Who wrote the novel \"Dead Souls\" (1842)?",
+     "a": "Nikolai Gogol",
+     "s": "Its hero, Chichikov, buys up dead serfs who are still on the tax rolls. Gogol burned most of the planned second part.",
+     "alt": [
+      "Gogol"
+     ]
+    },
+    {
+     "c": "sci",
+     "q": "What is the name for the energy needed to remove an electron from an atom in the gas phase?",
+     "a": "Ionisation energy",
+     "s": "It rises across a period and falls down a group, which is why caesium gives up its outer electron so easily.",
+     "alt": [
+      "Ionization energy",
+      "Ionisation potential"
+     ]
+    },
+    {
+     "c": "spo",
+     "q": "Which fish, prized by fly anglers on the Florida flats, is nicknamed the \"grey ghost\"?",
+     "a": "Bonefish",
+     "s": "They are so well camouflaged over sand that anglers stalk them by sight. Almost all are released."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Prisoner, pipe and gold for one waving a baton",
+     "e": "(9)",
+     "a": "CONDUCTOR",
+     "d": "one waving a baton",
+     "x": "CON (prisoner) + DUCT (pipe) + OR (gold, in heraldry)."
+    },
+    {
+     "clue": "Vegetable to turn with endless pain",
+     "e": "(7)",
+     "a": "SPINACH",
+     "d": "Vegetable",
+     "x": "SPIN (to turn) + ACH(e) (pain, without its last letter)."
+    },
+    {
+     "clue": "Based on ten, claimed inaccurately",
+     "e": "(7)",
+     "a": "DECIMAL",
+     "d": "Based on ten",
+     "x": "An anagram (\"inaccurately\") of CLAIMED."
+    },
+    {
+     "clue": "In bulk, perforation in canvas, as they say",
+     "e": "(9)",
+     "a": "WHOLESALE",
+     "d": "In bulk",
+     "x": "Sounds like (\"as they say\") HOLE (perforation) + SAIL (canvas)."
+    },
+    {
+     "clue": "Enclosure made of two or more elements",
+     "e": "(8)",
+     "a": "COMPOUND",
+     "d": "Enclosure",
+     "x": "A double definition: a fenced compound, and a chemical compound of two or more elements."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Spices",
+      "words": [
+       "CUMIN",
+       "CLOVE",
+       "NUTMEG",
+       "SAFFRON"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Weapons",
+      "words": [
+       "MACE",
+       "SPEAR",
+       "LANCE",
+       "SABRE"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Freshwater fish",
+      "words": [
+       "PERCH",
+       "ROACH",
+       "TENCH",
+       "PIKE"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Add ET for a new word",
+      "words": [
+       "CARP",
+       "BASK",
+       "PLAN",
+       "BUCK"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Skylab is launched",
+     "y": 1973
+    },
+    {
+     "e": "Alexei Leonov makes the first spacewalk",
+     "y": 1965
+    },
+    {
+     "e": "Sputnik 1 is launched",
+     "y": 1957
+    },
+    {
+     "e": "Apollo 8 becomes the first crewed mission to orbit the Moon",
+     "y": 1968
+    },
+    {
+     "e": "Yuri Gagarin becomes the first person in space",
+     "y": 1961
+    }
+   ]
+  },
+  "2027-01-08": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "What is the capital of the Comoros?",
+     "a": "Moroni",
+     "s": "It lies on Grande Comore (Ngazidja), below Mount Karthala, one of the world's largest active volcanoes."
+    },
+    {
+     "c": "ent",
+     "q": "David Bowie, born on 8 January 1947, co-produced his \"Berlin trilogy\" of albums with which American producer?",
+     "a": "Tony Visconti",
+     "s": "Low, \"Heroes\" and Lodger came out between 1977 and 1979. Brian Eno was a key collaborator, but Visconti shared the production credit.",
+     "alt": [
+      "Visconti"
+     ]
+    },
+    {
+     "c": "his",
+     "q": "Under which 1713 treaty did Spain cede Gibraltar to Great Britain?",
+     "a": "The Treaty of Utrecht",
+     "s": "It was one of a series of treaties that ended the War of the Spanish Succession. Menorca was handed over at the same time.",
+     "alt": [
+      "Utrecht",
+      "Peace of Utrecht"
+     ]
+    },
+    {
+     "c": "art",
+     "q": "Who painted \"The Hunters in the Snow\" (1565)?",
+     "a": "Pieter Bruegel the Elder",
+     "s": "It is one of his series of paintings of the seasons and hangs in Vienna's Kunsthistorisches Museum.",
+     "alt": [
+      "Bruegel",
+      "Brueghel",
+      "Pieter Bruegel"
+     ]
+    },
+    {
+     "c": "sci",
+     "q": "Which enzyme, isolated from barley malt by Payen and Persoz in 1833, is usually called the first enzyme ever discovered?",
+     "a": "Diastase",
+     "s": "It breaks starch down into sugar. The \"-ase\" ending used for enzyme names comes from it.",
+     "alt": [
+      "Amylase"
+     ]
+    },
+    {
+     "c": "spo",
+     "q": "In which sport do men's national teams compete for the Thomas Cup?",
+     "a": "Badminton",
+     "s": "It is named after Sir George Thomas and was first contested in 1948-49. The women's equivalent is the Uber Cup."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Basic heating component on a railway",
+     "e": "(10)",
+     "a": "ELEMENTARY",
+     "d": "Basic",
+     "x": "ELEMENT (heating component) + A + RY (railway)."
+    },
+    {
+     "clue": "Kettledrums for little Timothy, with pan and one",
+     "e": "(7)",
+     "a": "TIMPANI",
+     "d": "Kettledrums",
+     "x": "TIM (little Timothy) + PAN + I (one)."
+    },
+    {
+     "clue": "Shellfish soaked bread taking call",
+     "e": "(7)",
+     "a": "SCALLOP",
+     "d": "Shellfish",
+     "x": "SOP (soaked bread) taking in CALL."
+    },
+    {
+     "clue": "Hairless Queen to rush? Nonsense!",
+     "e": "(10)",
+     "a": "BALDERDASH",
+     "d": "Nonsense",
+     "x": "BALD (hairless) + ER (the Queen) + DASH (to rush)."
+    },
+    {
+     "clue": "Friend in, daughter to Rome: radar, say",
+     "e": "(10)",
+     "a": "PALINDROME",
+     "d": "radar, say",
+     "x": "PAL (friend) + IN + D (daughter) + ROME. Radar reads the same both ways."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Fish dishes",
+      "words": [
+       "KEDGEREE",
+       "BOUILLABAISSE",
+       "CIOPPINO",
+       "CEVICHE"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Elvis films",
+      "words": [
+       "BLUE HAWAII",
+       "KING CREOLE",
+       "ROUSTABOUT",
+       "CLAMBAKE"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Bowie characters",
+      "words": [
+       "ZIGGY",
+       "ALADDIN SANE",
+       "MAJOR TOM",
+       "HALLOWEEN JACK"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Sound like letters",
+      "words": [
+       "QUEUE",
+       "EWE",
+       "EYE",
+       "TEA"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Jocelyn Bell Burnell detects the first pulsar",
+     "y": 1967
+    },
+    {
+     "e": "Theodore Maiman demonstrates the first working laser",
+     "y": 1960
+    },
+    {
+     "e": "The first message is sent over ARPANET",
+     "y": 1969
+    },
+    {
+     "e": "Murray Gell-Mann and George Zweig propose quarks",
+     "y": 1964
+    },
+    {
+     "e": "Rachel Carson's \"Silent Spring\" is published",
+     "y": 1962
+    }
+   ]
+  },
+  "2027-01-09": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "What is the highest mountain in the Pyrenees?",
+     "a": "Aneto",
+     "s": "Pico de Aneto, 3,404 m, is in Aragon, Spain. Its glacier is one of the last in the range.",
+     "alt": [
+      "Pico de Aneto"
+     ]
+    },
+    {
+     "c": "ent",
+     "q": "Which 1955 film by Satyajit Ray opened his Apu Trilogy?",
+     "a": "Pather Panchali",
+     "s": "Ray made it on a shoestring with mostly amateur actors. Ravi Shankar wrote the score."
+    },
+    {
+     "c": "his",
+     "q": "Which Inca emperor was captured by Francisco Pizarro at Cajamarca in 1532?",
+     "a": "Atahualpa",
+     "s": "He offered to fill a room with gold for his release; the Spanish took the ransom but did not free him.",
+     "alt": [
+      "Atahuallpa"
+     ]
+    },
+    {
+     "c": "art",
+     "q": "Which architect designed the German Pavilion for the 1929 Barcelona International Exposition?",
+     "a": "Ludwig Mies van der Rohe",
+     "s": "Taken down in 1930, it was rebuilt on the same site in 1986. The Barcelona chair was designed for it.",
+     "alt": [
+      "Mies van der Rohe",
+      "Mies"
+     ]
+    },
+    {
+     "c": "sci",
+     "q": "Which scientist, in 1848, separated the mirror-image crystals of a tartaric acid salt by hand and so discovered molecular chirality?",
+     "a": "Louis Pasteur",
+     "s": "He sorted the tiny crystals with tweezers under a microscope and showed that their solutions rotate polarised light in opposite directions.",
+     "alt": [
+      "Pasteur"
+     ]
+    },
+    {
+     "c": "spo",
+     "q": "Which Bordeaux château, promoted in 1973, is the only one ever added to the first growths of the 1855 classification?",
+     "a": "Château Mouton Rothschild",
+     "s": "Baron Philippe de Rothschild campaigned for half a century. Every vintage since 1945 has had a label by an artist, including Chagall, Picasso and Warhol.",
+     "alt": [
+      "Mouton Rothschild",
+      "Mouton"
+     ]
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Spy, copper and the French make a tiny particle",
+     "e": "(8)",
+     "a": "MOLECULE",
+     "d": "tiny particle",
+     "x": "MOLE (spy) + CU (copper's chemical symbol) + LE (\"the\" in French)."
+    },
+    {
+     "clue": "Skill with one engine control produces a vegetable",
+     "e": "(9)",
+     "a": "ARTICHOKE",
+     "d": "vegetable",
+     "x": "ART (skill) + I (one) + CHOKE (an engine control)."
+    },
+    {
+     "clue": "Collins perhaps had a catalogue for stamp collector",
+     "e": "(11)",
+     "a": "PHILATELIST",
+     "d": "stamp collector",
+     "x": "PHIL (Collins, perhaps) + ATE (had) + LIST (catalogue)."
+    },
+    {
+     "clue": "Turning point: Adam's ale cast off",
+     "e": "(9)",
+     "a": "WATERSHED",
+     "d": "Turning point",
+     "x": "WATER (Adam's ale) + SHED (cast off)."
+    },
+    {
+     "clue": "Operator taking time over fish",
+     "e": "(8)",
+     "a": "STURGEON",
+     "d": "fish",
+     "x": "SURGEON (one who operates) taking in T (time)."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Clouds",
+      "words": [
+       "CIRRUS",
+       "STRATUS",
+       "CUMULUS",
+       "NIMBUS"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Mexican beers",
+      "words": [
+       "MODELO",
+       "PACIFICO",
+       "TECATE",
+       "SOL"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Rings of light",
+      "words": [
+       "AUREOLE",
+       "CORONA",
+       "HALO",
+       "GLORIOLE"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "___ days",
+      "words": [
+       "SALAD",
+       "DOG",
+       "HALCYON",
+       "GLORY"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "IBM's Deep Blue beats Garry Kasparov in a match",
+     "y": 1997
+    },
+    {
+     "e": "The Channel Tunnel opens",
+     "y": 1994
+    },
+    {
+     "e": "Google is founded",
+     "y": 1998
+    },
+    {
+     "e": "Intel launches the Pentium processor",
+     "y": 1993
+    },
+    {
+     "e": "Dolly the sheep is born",
+     "y": 1996
+    }
+   ]
+  },
+  "2027-01-10": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "The Strait of Hormuz links the Persian Gulf with which other gulf?",
+     "a": "The Gulf of Oman",
+     "s": "At its narrowest the strait is only about 21 nautical miles (39 km) across.",
+     "alt": [
+      "Gulf of Oman"
+     ]
+    },
+    {
+     "c": "ent",
+     "q": "Which jazz-rock band, formed in 1970 by Joe Zawinul and Wayne Shorter, had a hit with \"Birdland\"?",
+     "a": "Weather Report",
+     "s": "\"Birdland\", from the 1977 album \"Heavy Weather\", featured Jaco Pastorius on fretless bass."
+    },
+    {
+     "c": "his",
+     "q": "Which Roman emperor ordered a wall built across northern Britain, starting in AD 122?",
+     "a": "Hadrian",
+     "s": "It ran 73 miles from the Solway Firth to the Tyne. The Antonine Wall further north came 20 years later."
+    },
+    {
+     "c": "art",
+     "q": "Who composed the opera \"The Barber of Seville\" (1816)?",
+     "a": "Gioachino Rossini",
+     "s": "The first night in Rome was a fiasco, with heckling and a cat wandering across the stage.",
+     "alt": [
+      "Rossini"
+     ]
+    },
+    {
+     "c": "sci",
+     "q": "Which planet has the shortest day in the Solar System?",
+     "a": "Jupiter",
+     "s": "It spins once in about 9 hours 56 minutes, fast enough to flatten it visibly at the poles."
+    },
+    {
+     "c": "spo",
+     "q": "What do Valencians call the prized crispy layer of rice on the bottom of a paella pan?",
+     "a": "Socarrat",
+     "s": "It comes from the Valencian word for singed. Cooks turn up the heat at the end and listen for the rice to crackle."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Graduate's soon getting an instrument",
+     "e": "(7)",
+     "a": "BASSOON",
+     "d": "instrument",
+     "x": "BA'S (graduate's) + SOON."
+    },
+    {
+     "clue": "Overshadow cuts between two points",
+     "e": "(7)",
+     "a": "ECLIPSE",
+     "d": "Overshadow",
+     "x": "CLIPS (cuts) between E and E (two points of the compass)."
+    },
+    {
+     "clue": "Roman ground peg for a turtle",
+     "e": "(8)",
+     "a": "TERRAPIN",
+     "d": "turtle",
+     "x": "TERRA (ground, in Latin) + PIN (peg)."
+    },
+    {
+     "clue": "Pudding for rooms in a hotel, it's said",
+     "e": "(5)",
+     "a": "SWEET",
+     "d": "Pudding",
+     "x": "Sounds like SUITE (a set of rooms in a hotel)."
+    },
+    {
+     "clue": "Throw tar",
+     "e": "(5)",
+     "a": "PITCH",
+     "d": "Throw",
+     "x": "A double definition: to pitch is to throw, and pitch is tar."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Condiments",
+      "words": [
+       "KETCHUP",
+       "RELISH",
+       "CHUTNEY",
+       "MAYONNAISE"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Canary Islands",
+      "words": [
+       "TENERIFE",
+       "LANZAROTE",
+       "LA PALMA",
+       "EL HIERRO"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Shades of yellow",
+      "words": [
+       "LEMON",
+       "CANARY",
+       "PRIMROSE",
+       "MUSTARD"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Hidden birds",
+      "words": [
+       "EMULATE",
+       "CROWD",
+       "BOWLER",
+       "PHENOMENON"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Julia Child's \"Mastering the Art of French Cooking\" is published",
+     "y": 1961
+    },
+    {
+     "e": "Peter Durand patents preserving food in tin cans",
+     "y": 1810
+    },
+    {
+     "e": "Pre-sliced bread is first sold, in Missouri",
+     "y": 1928
+    },
+    {
+     "e": "The first Michelin Guide is published",
+     "y": 1900
+    },
+    {
+     "e": "Mrs Beeton's \"Book of Household Management\" is published",
+     "y": 1861
+    }
+   ]
   }
  }
 }

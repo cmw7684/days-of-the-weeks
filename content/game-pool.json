@@ -990,5 +990,149 @@
   "q": "What is the chess opening 1.e4 c5 called?",
   "a": "The Sicilian Defence",
   "s": "Black's most popular reply to 1.e4 at the top level."
+ },
+ {
+  "id": 125,
+  "c": "geo",
+  "d": 2,
+  "q": "Which river flows through Baghdad?",
+  "a": "The Tigris",
+  "s": "The Euphrates runs to the west. The two rivers meet at Al-Qurnah to form the Shatt al-Arab."
+ },
+ {
+  "id": 126,
+  "c": "geo",
+  "d": 4,
+  "q": "What is the capital of Paraguay?",
+  "a": "Asunción",
+  "s": "Founded by the Spanish in 1537, it is one of the oldest cities in South America."
+ },
+ {
+  "id": 127,
+  "c": "geo",
+  "d": 5,
+  "q": "What is the largest lake that lies entirely within one country?",
+  "a": "Lake Michigan",
+  "s": "Strictly speaking, Michigan and Huron are one lake, joined at the Straits of Mackinac, but they're counted separately."
+ },
+ {
+  "id": 128,
+  "c": "ent",
+  "d": 3,
+  "q": "Who played Maria in the 1965 film \"The Sound of Music\"?",
+  "a": "Julie Andrews",
+  "s": "She had won the Best Actress Oscar the year before for \"Mary Poppins\"."
+ },
+ {
+  "id": 129,
+  "c": "ent",
+  "d": 4,
+  "q": "Which band released the 1977 album \"Rumours\"?",
+  "a": "Fleetwood Mac",
+  "s": "It was recorded while both of the band's couples were breaking up, and it has sold more than 40 million copies."
+ },
+ {
+  "id": 130,
+  "c": "ent",
+  "d": 6,
+  "q": "Which Steely Dan album won the Grammy for Album of the Year in 2001?",
+  "a": "\"Two Against Nature\"",
+  "s": "Their first studio album in 20 years, it beat Eminem's \"The Marshall Mathers LP\"."
+ },
+ {
+  "id": 131,
+  "c": "his",
+  "d": 3,
+  "q": "Who led the first expedition to reach the South Pole, in December 1911?",
+  "a": "Roald Amundsen",
+  "s": "The Norwegian got there about five weeks before Robert Falcon Scott's party."
+ },
+ {
+  "id": 132,
+  "c": "his",
+  "d": 4,
+  "q": "In which year did the Suez Canal open?",
+  "a": "1869",
+  "s": "The French engineer Ferdinand de Lesseps led the project, which took about ten years."
+ },
+ {
+  "id": 133,
+  "c": "his",
+  "d": 5,
+  "q": "Which Venetian traveller dictated an account of his journeys while a prisoner of war in Genoa?",
+  "a": "Marco Polo",
+  "s": "He told his stories to a fellow prisoner, the romance writer Rustichello da Pisa, around 1298."
+ },
+ {
+  "id": 134,
+  "c": "art",
+  "d": 3,
+  "q": "Who wrote \"Don Quixote\"?",
+  "a": "Miguel de Cervantes",
+  "s": "Published in two parts, in 1605 and 1615, it is often called the first modern novel."
+ },
+ {
+  "id": 135,
+  "c": "art",
+  "d": 4,
+  "q": "Which Austrian artist painted \"The Kiss\" (1907-08)?",
+  "a": "Gustav Klimt",
+  "s": "It comes from his \"golden period\", when he used real gold leaf. It hangs in the Belvedere in Vienna."
+ },
+ {
+  "id": 136,
+  "c": "art",
+  "d": 5,
+  "q": "Who composed the \"Symphonie fantastique\" (1830)?",
+  "a": "Hector Berlioz",
+  "s": "It tells the opium dream of an artist obsessed with a woman, inspired by the composer's own passion for the actress Harriet Smithson."
+ },
+ {
+  "id": 137,
+  "c": "sci",
+  "d": 3,
+  "q": "What is the chemical symbol for gold?",
+  "a": "Au",
+  "s": "From the Latin \"aurum\", meaning gold."
+ },
+ {
+  "id": 138,
+  "c": "sci",
+  "d": 4,
+  "q": "What kind of chemical bond holds sodium chloride together?",
+  "a": "Ionic",
+  "s": "Sodium gives up an electron to chlorine, and the charged ions attract each other in a crystal lattice."
+ },
+ {
+  "id": 139,
+  "c": "sci",
+  "d": 6,
+  "q": "Which element has the highest electrical conductivity at room temperature?",
+  "a": "Silver",
+  "s": "Copper is a close second and far cheaper, so it is what goes into wiring."
+ },
+ {
+  "id": 140,
+  "c": "spo",
+  "d": 3,
+  "q": "How many players does each side have on the field in rugby union?",
+  "a": "15",
+  "s": "Eight forwards and seven backs. Rugby league teams have 13."
+ },
+ {
+  "id": 141,
+  "c": "spo",
+  "d": 4,
+  "q": "Which French sauce is made from butter, egg yolks, shallots, vinegar and tarragon?",
+  "a": "Béarnaise",
+  "s": "It's a cousin of hollandaise, named after the Béarn region in south-west France, and it's a classic with steak."
+ },
+ {
+  "id": 142,
+  "c": "spo",
+  "d": 5,
+  "q": "Which team won the first Rugby League World Cup, held in France in 1954?",
+  "a": "Great Britain",
+  "s": "They beat France 16-12 in the final at the Parc des Princes in Paris. It was the first world cup in either code of rugby."
  }
 ]
