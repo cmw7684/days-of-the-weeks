@@ -5,7 +5,7 @@ import { cardHtml, marksHtml, bindCard, progressHtml } from './cards.js';
 import { renderSudoku } from './sudoku.js';
 import { renderCryptic, crypticScore } from './cryptic.js';
 import { renderGameList, renderGame, importGame } from './game.js';
-import { renderPodcast, loadEpisodes } from './podcast.js';
+import { renderPodcast, loadEpisodes, askHtml, bindAsk } from './podcast.js';
 
 const view = $('#view');
 let cleanup = null;
@@ -190,7 +190,9 @@ async function home(date) {
       ${tile('cryptic', 'Cryptic', '5 clues, hints if you need them', sm.cDone ? `${sm.c}/5` : sm.c ? `${sm.c}/5 so far` : 'Play', sm.cDone, 'var(--art)')}
     </div>
 
-    ${ep ? `<h2 class="sect">This week's news</h2><div class="tiles">${tile('podcast', 'The Weekly Weeks', esc(ep.title), s.pod?.[ep.date]?.done ? 'Played' : s.pod?.[ep.date]?.t ? 'Carry on' : 'Listen', !!s.pod?.[ep.date]?.done, 'var(--sea)')}</div>` : ''}
+    <h2 class="sect">This week's news</h2>
+    ${ep ? `<div class="tiles">${tile('podcast', 'The Weekly Weeks', esc(ep.title), s.pod?.[ep.date]?.done ? 'Played' : s.pod?.[ep.date]?.t ? 'Carry on' : 'Listen', !!s.pod?.[ep.date]?.done, 'var(--sea)')}</div>` : ''}
+    ${askHtml()}
 
     <h2 class="sect">Head to head</h2>
     <div class="card">
@@ -213,6 +215,7 @@ async function home(date) {
   view.querySelectorAll('[data-go]').forEach(b => (b.onclick = () => go(b.dataset.go)));
   $('#shareScores').onclick = () => shareScores(date);
   $('#pasteWA').onclick = () => pasteFromWhatsApp($('#pasteBox'));
+  bindAsk(view);
   if (isIOS && !standalone && !s.hideInstall) {
     const b = document.createElement('div'); b.className = 'card install';
     b.innerHTML = `<b>Make it an app</b><p style="margin:6px 0 10px">Tap the <b>Share</b> button below, then <b>Add to Home Screen</b>. It'll open full-screen like any other app.</p><button class="link" id="hideInstall">Hide this</button>`;

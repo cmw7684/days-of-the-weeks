@@ -8,6 +8,36 @@ export async function loadEpisodes() {
   } catch { return []; }
 }
 
+// Where Jeff Questions go. Kept lightly scrambled so the address isn't sitting in plain text in a public repo.
+const INBOX = () => atob('bW9jLmxpYW1nQDZza2Vld3Npcmhj').split('').reverse().join('');
+
+export const askHtml = () => `
+  <div class="card ask" id="ask" style="margin-top:14px">
+    <b>Ask a Jeff Question</b>
+    <p class="muted" style="margin:6px 0 10px">Anything in the news puzzling you? Type it, or tap the microphone on the keyboard and just say it. It'll be answered on air next Saturday.</p>
+    <textarea id="askText" rows="3" placeholder="Your question" aria-label="Your question"></textarea>
+    <button class="btn sun wide" id="askSend" style="margin-top:10px">Send it to C-boy</button>
+    <p class="muted" id="askNote" style="font-size:14px;margin:8px 0 0"></p>
+  </div>`;
+
+export function bindAsk(root) {
+  const s = store.get();
+  const ta = root.querySelector('#askText'), note = root.querySelector('#askNote');
+  if (!ta) return;
+  ta.value = s.askDraft || '';
+  const sent = (s.asked || []).filter(t => Date.now() - t < 7 * 864e5).length;
+  if (sent) note.textContent = `You've sent ${sent} question${sent > 1 ? 's' : ''} this week. Up to five get answered each Saturday; any extras roll over.`;
+  ta.addEventListener('input', () => { s.askDraft = ta.value; store.save(); });
+  root.querySelector('#askSend').onclick = () => {
+    const q = ta.value.trim();
+    if (!q) { ta.focus(); toast('Type or say your question first'); return; }
+    const body = `${q}\n\n(Sent from Days of the Weeks)`;
+    location.href = `mailto:${INBOX()}?subject=${encodeURIComponent('Jeff Question')}&body=${encodeURIComponent(body)}`;
+    (s.asked ??= []).push(Date.now()); s.askDraft = ''; store.save();
+    setTimeout(() => { ta.value = ''; note.textContent = 'Your email is ready: just tap Send in Mail. If Mail didn\'t open, check a mail account is set up on this phone.'; }, 600);
+  };
+}
+
 const nice = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
 
 export async function renderPodcast(view, onExit, pick) {
@@ -45,11 +75,7 @@ export async function renderPodcast(view, onExit, pick) {
       <div class="row" style="justify-content:center;margin-top:10px"><button class="link" id="speed">Speed 1×</button></div>
       <audio id="aud" preload="metadata" src="${esc(ep.file)}"></audio>
     </div>
-    <div class="card" style="margin-top:14px">
-      <b>Got a question about the news?</b>
-      <p style="margin:6px 0 10px" class="muted">Email C-boy with <b>Jeff Question</b> in the subject line, and it'll be answered on air next Saturday.</p>
-      <a class="btn sun wide" style="display:block;text-align:center;text-decoration:none" href="mailto:?subject=Jeff%20Question">Write a Jeff Question</a>
-    </div>
+    ${askHtml()}
     ${eps.length > 1 ? `<h2 class="sect">Earlier episodes</h2><div class="tiles">${eps.filter(e => e !== ep).map(e => `
       <button class="tile" data-ep="${esc(e.date)}" style="grid-template-columns:minmax(0,1fr) auto"><span><h3 style="font-size:18px">${esc(e.title)}</h3><p>${esc(nice(e.date))}</p></span><span class="st ${s.pod[e.date]?.done ? 'done' : ''}">${s.pod[e.date]?.done ? 'Played' : 'Play'}</span></button>`).join('')}</div>` : ''}`;
 
@@ -82,6 +108,7 @@ export async function renderPodcast(view, onExit, pick) {
   view.querySelector('#back15').onclick = () => { a.currentTime = Math.max(0, a.currentTime - 15); };
   view.querySelector('#fwd30').onclick = () => { a.currentTime = Math.min(a.duration || 1e9, a.currentTime + 30); };
   view.querySelector('#speed').onclick = () => { sp = (sp + 1) % speeds.length; s.podSpeed = speeds[sp]; store.save(); setSpeed(); };
+  bindAsk(view);
   view.querySelector('#back').onclick = onExit;
   view.querySelectorAll('[data-ep]').forEach(b => (b.onclick = () => { a.pause(); renderPodcast(view, onExit, b.dataset.ep); }));
 
