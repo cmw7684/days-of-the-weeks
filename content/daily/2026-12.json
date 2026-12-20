@@ -75,6 +75,72 @@
      "d": "Pink wader",
      "x": "FLAMING (burning) + O (love, as in a nil score)."
     }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Noble gases",
+      "words": [
+       "NEON",
+       "ARGON",
+       "XENON",
+       "RADON"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Steely Dan albums",
+      "words": [
+       "AJA",
+       "GAUCHO",
+       "PRETZEL LOGIC",
+       "KATY LIED"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Rugby forwards",
+      "words": [
+       "HOOKER",
+       "PROP",
+       "LOCK",
+       "FLANKER"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "___box",
+      "words": [
+       "JUKE",
+       "SAND",
+       "SOAP",
+       "GEAR"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Neil Armstrong walks on the Moon",
+     "y": 1969
+    },
+    {
+     "e": "The Berlin Wall falls",
+     "y": 1989
+    },
+    {
+     "e": "The first iPhone goes on sale",
+     "y": 2007
+    },
+    {
+     "e": "The Titanic sinks",
+     "y": 1912
+    },
+    {
+     "e": "Elvis Presley has his first US number one, \"Heartbreak Hotel\"",
+     "y": 1956
+    }
    ]
   },
   "2026-12-21": {
@@ -151,6 +217,72 @@
      "a": "BARK",
      "d": "covering of trunk",
      "x": "A double definition: a bark (or barque) is a sailing ship, and bark covers a tree trunk."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Florida cities",
+      "words": [
+       "TAMPA",
+       "ORLANDO",
+       "NAPLES",
+       "MIAMI"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Shades of blue",
+      "words": [
+       "NAVY",
+       "COBALT",
+       "AZURE",
+       "TEAL"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Metals",
+      "words": [
+       "IRON",
+       "TIN",
+       "LEAD",
+       "COPPER"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Golf scores",
+      "words": [
+       "EAGLE",
+       "BIRDIE",
+       "PAR",
+       "BOGEY"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "The Great Fire of London",
+     "y": 1666
+    },
+    {
+     "e": "The Battle of Waterloo",
+     "y": 1815
+    },
+    {
+     "e": "The first FIFA World Cup, in Uruguay",
+     "y": 1930
+    },
+    {
+     "e": "Nelson Mandela becomes President of South Africa",
+     "y": 1994
+    },
+    {
+     "e": "The Wright brothers' first powered flight",
+     "y": 1903
     }
    ]
   },
@@ -229,6 +361,72 @@
      "d": "Kitty",
      "x": "A double definition: a kitty of shared money, and the cue game."
     }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Pasta shapes",
+      "words": [
+       "PENNE",
+       "FUSILLI",
+       "ORZO",
+       "RIGATONI"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Lab glassware",
+      "words": [
+       "BEAKER",
+       "FLASK",
+       "BURETTE",
+       "PIPETTE"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Muppets",
+      "words": [
+       "KERMIT",
+       "GONZO",
+       "ANIMAL",
+       "FOZZIE"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "___ code",
+      "words": [
+       "ZIP",
+       "MORSE",
+       "AREA",
+       "DRESS"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Steely Dan release \"Aja\"",
+     "y": 1977
+    },
+    {
+     "e": "Earth, Wind & Fire release \"September\"",
+     "y": 1978
+    },
+    {
+     "e": "The Live Aid concerts in London and Philadelphia",
+     "y": 1985
+    },
+    {
+     "e": "The Beatles first appear on The Ed Sullivan Show",
+     "y": 1964
+    },
+    {
+     "e": "The Woodstock festival",
+     "y": 1969
+    }
    ]
   },
   "2026-12-23": {
@@ -305,6 +503,72 @@
      "a": "LEMON",
      "d": "Dud car",
      "x": "An anagram (\"rotted\") of MELON. A \"lemon\" is a car that never works properly."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Phases of the Moon",
+      "words": [
+       "NEW",
+       "CRESCENT",
+       "GIBBOUS",
+       "FULL"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "In a foundry",
+      "words": [
+       "CRUCIBLE",
+       "LADLE",
+       "MOULD",
+       "FURNACE"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Frank Zappa's children",
+      "words": [
+       "MOON",
+       "DWEEZIL",
+       "AHMET",
+       "DIVA"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Arthur Miller plays",
+      "words": [
+       "ALL MY SONS",
+       "BROKEN GLASS",
+       "THE PRICE",
+       "AFTER THE FALL"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Alexander Fleming notices penicillin",
+     "y": 1928
+    },
+    {
+     "e": "Mendeleev publishes his periodic table",
+     "y": 1869
+    },
+    {
+     "e": "Marie Curie wins her first Nobel Prize",
+     "y": 1903
+    },
+    {
+     "e": "Watson and Crick publish the structure of DNA",
+     "y": 1953
+    },
+    {
+     "e": "Christiaan Barnard performs the first human heart transplant, in Cape Town",
+     "y": 1967
     }
    ]
   },
@@ -384,6 +648,72 @@
      "d": "plant to kiss under",
      "x": "MIST (fog) + LET (allowed) + OE (Old English)."
     }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Carol openers",
+      "words": [
+       "SILENT",
+       "AWAY",
+       "JOY",
+       "HARK"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Roman gods",
+      "words": [
+       "MARS",
+       "VULCAN",
+       "NEPTUNE",
+       "MERCURY"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Seen through a telescope",
+      "words": [
+       "NEBULA",
+       "QUASAR",
+       "PULSAR",
+       "NOVA"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Santa's reindeer",
+      "words": [
+       "COMET",
+       "CUPID",
+       "DONNER",
+       "BLITZEN"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Walt Disney World opens in Florida",
+     "y": 1971
+    },
+    {
+     "e": "Space Shuttle Columbia makes the first shuttle launch",
+     "y": 1981
+    },
+    {
+     "e": "The Miami Dolphins complete the NFL's only perfect season, winning Super Bowl VII",
+     "y": 1973
+    },
+    {
+     "e": "Epcot opens at Walt Disney World",
+     "y": 1982
+    },
+    {
+     "e": "Florida becomes a US state",
+     "y": 1845
+    }
    ]
   },
   "2026-12-25": {
@@ -462,6 +792,72 @@
      "d": "Christmas bang",
      "x": "A double definition: a Christmas cracker, and \"a cracker\" meaning a real beauty."
     }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "On the tree",
+      "words": [
+       "TINSEL",
+       "BAUBLE",
+       "STAR",
+       "ANGEL"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Dickens characters",
+      "words": [
+       "PIP",
+       "FAGIN",
+       "MICAWBER",
+       "HAVISHAM"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "___ pudding",
+      "words": [
+       "BLACK",
+       "YORKSHIRE",
+       "BREAD",
+       "RICE"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Christmas films (arguably)",
+      "words": [
+       "ELF",
+       "SCROOGED",
+       "HOME ALONE",
+       "DIE HARD"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "The first commercial Christmas card is sent",
+     "y": 1843
+    },
+    {
+     "e": "Bing Crosby records \"White Christmas\"",
+     "y": 1942
+    },
+    {
+     "e": "The Christmas truce on the Western Front",
+     "y": 1914
+    },
+    {
+     "e": "The Queen's Christmas message is first shown on television",
+     "y": 1957
+    },
+    {
+     "e": "Haddon Sundblom's Santa first appears in Coca-Cola adverts",
+     "y": 1931
+    }
    ]
   },
   "2026-12-26": {
@@ -538,6 +934,72 @@
      "a": "CATALYST",
      "d": "Reaction speeder",
      "x": "An anagram (\"cocktail\") of SALTY CAT."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Golf shot shapes",
+      "words": [
+       "SLICE",
+       "DRAW",
+       "FADE",
+       "SHANK"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Red ___",
+      "words": [
+       "HERRING",
+       "ADMIRAL",
+       "TAPE",
+       "DWARF"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Boxing punches",
+      "words": [
+       "JAB",
+       "HOOK",
+       "CROSS",
+       "UPPERCUT"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "___ Day",
+      "words": [
+       "BOXING",
+       "ANZAC",
+       "D",
+       "VJ"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "South Africa win their first Rugby World Cup",
+     "y": 1995
+    },
+    {
+     "e": "The first Rugby World Cup is played",
+     "y": 1987
+    },
+    {
+     "e": "South Africa play their first rugby Test after readmission, against New Zealand at Ellis Park",
+     "y": 1992
+    },
+    {
+     "e": "Nelson Mandela is released from prison",
+     "y": 1990
+    },
+    {
+     "e": "South Africa holds its first all-race democratic election",
+     "y": 1994
     }
    ]
   },
@@ -616,6 +1078,72 @@
      "d": "serious",
      "x": "EAR (listener) + NEST (home)."
     }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Cheeses",
+      "words": [
+       "BRIE",
+       "FETA",
+       "GOUDA",
+       "EDAM"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Mountains",
+      "words": [
+       "EIGER",
+       "DENALI",
+       "K2",
+       "ELBRUS"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Ballet moves",
+      "words": [
+       "PLIE",
+       "JETE",
+       "PIROUETTE",
+       "ARABESQUE"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Palindromes",
+      "words": [
+       "LEVEL",
+       "ROTOR",
+       "RACECAR",
+       "KAYAK"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Magna Carta is sealed",
+     "y": 1215
+    },
+    {
+     "e": "Columbus first reaches the Americas",
+     "y": 1492
+    },
+    {
+     "e": "William Shakespeare dies",
+     "y": 1616
+    },
+    {
+     "e": "The American Declaration of Independence",
+     "y": 1776
+    },
+    {
+     "e": "Darwin publishes \"On the Origin of Species\"",
+     "y": 1859
+    }
    ]
   },
   "2026-12-28": {
@@ -692,6 +1220,72 @@
      "a": "MANDATE",
      "d": "authority",
      "x": "MAN (fellow) + DATE (appointment)."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Coffee drinks",
+      "words": [
+       "LATTE",
+       "MOCHA",
+       "ESPRESSO",
+       "MACCHIATO"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Moons",
+      "words": [
+       "TITAN",
+       "EUROPA",
+       "IO",
+       "TRITON"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Greek letters",
+      "words": [
+       "ALPHA",
+       "SIGMA",
+       "OMEGA",
+       "GAMMA"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Where a river meets the sea",
+      "words": [
+       "DELTA",
+       "ESTUARY",
+       "MOUTH",
+       "FIRTH"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "The first modern Olympic Games, in Athens",
+     "y": 1896
+    },
+    {
+     "e": "Queen Victoria is crowned",
+     "y": 1838
+    },
+    {
+     "e": "Charles Lindbergh flies solo across the Atlantic",
+     "y": 1927
+    },
+    {
+     "e": "The first Glastonbury Festival",
+     "y": 1970
+    },
+    {
+     "e": "Euro notes and coins go into circulation",
+     "y": 2002
     }
    ]
   },
@@ -770,6 +1364,72 @@
      "d": "Way",
      "x": "Sounds like \"rowed\" (paddled)."
     }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Zodiac signs",
+      "words": [
+       "LEO",
+       "LIBRA",
+       "TAURUS",
+       "ARIES"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Earth, Wind & Fire songs",
+      "words": [
+       "SEPTEMBER",
+       "BOOGIE WONDERLAND",
+       "FANTASY",
+       "SHINING STAR"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Car models",
+      "words": [
+       "FIESTA",
+       "GOLF",
+       "MUSTANG",
+       "CORSA"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Sports on horseback",
+      "words": [
+       "DRESSAGE",
+       "RODEO",
+       "JOUSTING",
+       "POLO"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Frank Zappa releases \"Hot Rats\"",
+     "y": 1969
+    },
+    {
+     "e": "Steely Dan release their debut album, \"Can't Buy a Thrill\"",
+     "y": 1972
+    },
+    {
+     "e": "Pink Floyd release \"The Dark Side of the Moon\"",
+     "y": 1973
+    },
+    {
+     "e": "Queen release \"Bohemian Rhapsody\"",
+     "y": 1975
+    },
+    {
+     "e": "Earth, Wind & Fire win their first Grammy, for \"Shining Star\"",
+     "y": 1976
+    }
    ]
   },
   "2026-12-30": {
@@ -846,6 +1506,72 @@
      "a": "ESCAPE",
      "d": "Flee",
      "x": "ES (Spain's code) + CAPE (headland)."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Units named after scientists",
+      "words": [
+       "OHM",
+       "VOLT",
+       "WATT",
+       "KELVIN"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Lab techniques",
+      "words": [
+       "TITRATION",
+       "DISTILLATION",
+       "FILTRATION",
+       "CHROMATOGRAPHY"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Elements named after places",
+      "words": [
+       "FRANCIUM",
+       "GERMANIUM",
+       "AMERICIUM",
+       "POLONIUM"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Elements named after scientists",
+      "words": [
+       "CURIUM",
+       "EINSTEINIUM",
+       "NOBELIUM",
+       "FERMIUM"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Henry Bessemer announces his steelmaking process",
+     "y": 1856
+    },
+    {
+     "e": "The Hall-Héroult process for making aluminium is invented",
+     "y": 1886
+    },
+    {
+     "e": "The first industrial Haber-Bosch ammonia plant opens, at Oppau",
+     "y": 1913
+    },
+    {
+     "e": "Wallace Carothers invents nylon at DuPont",
+     "y": 1935
+    },
+    {
+     "e": "Roy Plunkett accidentally discovers Teflon",
+     "y": 1938
     }
    ]
   },
@@ -924,6 +1650,72 @@
      "a": "TEMPLE",
      "d": "place of worship",
      "x": "TEMP (stand-in) + LE (\"the\" in French)."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "New Year's Eve",
+      "words": [
+       "FIREWORKS",
+       "RESOLUTIONS",
+       "COUNTDOWN",
+       "FIRST-FOOTING"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Parts of a clock",
+      "words": [
+       "HAND",
+       "FACE",
+       "DIAL",
+       "PENDULUM"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Kings in the Bible",
+      "words": [
+       "DAVID",
+       "SOLOMON",
+       "HEROD",
+       "SAUL"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Champagne bottle sizes",
+      "words": [
+       "MAGNUM",
+       "JEROBOAM",
+       "METHUSELAH",
+       "NEBUCHADNEZZAR"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Britain switches to the Gregorian calendar",
+     "y": 1752
+    },
+    {
+     "e": "The first New Year's Eve ball drop in Times Square",
+     "y": 1907
+    },
+    {
+     "e": "Big Ben first rings out over Westminster",
+     "y": 1859
+    },
+    {
+     "e": "Robert Burns sends \"Auld Lang Syne\" to be published",
+     "y": 1788
+    },
+    {
+     "e": "The euro is launched as a currency for banks and markets",
+     "y": 1999
     }
    ]
   }

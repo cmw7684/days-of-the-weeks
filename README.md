@@ -11,6 +11,10 @@ Puzzles get harder from Monday (Breezy) to Saturday (Scorcher). Sunday is a mix.
 - **Trivia:** card style. Read the question, say your answer, flip, then mark yourself honestly.
 - **Sudoku:** generated in the browser from the date, so everyone gets the same grid. From Wednesday on, every grid needs more than the basic "only one place it can go" techniques.
 - **Cryptic:** five standalone clues with hints (definition, then first letter, then the answer) and an explanation of each.
+- **Element of the Day:** guess the element in six tries, with clues on atomic number, group, period, type and state. Chosen from the date (easier elements early in the week).
+- **Four by Four:** sixteen words into four hidden groups, four mistakes allowed. Written daily in `content/daily` (`four`).
+- **Pin the Year:** five events to put in date order. Written daily (`years`).
+- **Where in the World:** name the country from its outline (`content/world.json`, built from the public-domain johan/world.geo.json), with distance and direction after each wrong guess. Chosen from the date (bigger countries early in the week).
 - **Head to head:** "Send today's scores" makes a link. When the other person opens it, both scores show side by side.
 
 ## Content

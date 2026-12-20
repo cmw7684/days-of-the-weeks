@@ -20,7 +20,9 @@ export async function loadDay(date) {
   const title = day.title || '';
   if (!trivia?.length) trivia = await fallbackTrivia(date);
   if (!cryptic?.length) cryptic = await fallbackCryptic(date);
-  return { trivia, cryptic, title, fallback: !day.trivia };
+  const four = day.four?.groups?.length === 4 ? day.four : await fallbackOf('four', date);
+  const years = day.years?.length ? day.years : await fallbackOf('years', date);
+  return { trivia, cryptic, four, years, title, fallback: !day.trivia };
 }
 
 async function fallbackTrivia(date) {
@@ -34,6 +36,17 @@ async function fallbackTrivia(date) {
     const pick = shuffle(near.length ? near : inCat, r)[0];
     return pick ? { c: c.id, q: pick.q, a: pick.a, s: pick.s || '' } : null;
   }).filter(Boolean);
+}
+
+// Reuse an earlier Four by Four or Pin the Year set until new ones are written.
+async function fallbackOf(kind, date) {
+  const idx = await getJson('content/daily/index.json');
+  const all = [];
+  for (const m of idx?.months || []) {
+    const f = await getJson(`content/daily/${m}.json`);
+    for (const [d, v] of Object.entries(f?.days || {})) if (v[kind] && d < date) all.push(v[kind]);
+  }
+  return all.length ? shuffle(all, rng(kind + '-fallback-' + date))[0] : null;
 }
 
 async function fallbackCryptic(date) {

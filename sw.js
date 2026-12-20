@@ -1,5 +1,5 @@
 // Network first, so new questions always come through; the cache is only for when there's no signal.
-const CACHE = 'dotw-v3';
+const CACHE = 'dotw-v4';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

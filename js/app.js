@@ -7,6 +7,10 @@ import { renderCryptic, crypticScore } from './cryptic.js';
 import { renderGameList, renderGame, importGame } from './game.js';
 import { renderPodcast, loadEpisodes, askHtml, bindAsk, flushQuestions } from './podcast.js';
 import { relayOn, postScores, fetchScores, enableNotifications } from './relay.js';
+import { renderElement, elementScore } from './element.js';
+import { renderFour, fourScore } from './four.js';
+import { renderYears, yearsScore } from './years.js';
+import { renderWorld, worldScore } from './world.js';
 
 const view = $('#view');
 let cleanup = null;
@@ -30,6 +34,14 @@ async function route() {
   if (name === 'game') {
     if (gameId) return renderGame(view, gameId, { onExit: () => { gameId = null; route(); } });
     return renderGameList(view, { openGame: id => { gameId = id; route(); }, onExit: () => go('') });
+  }
+  if (name === 'element') { cleanup = renderElement(view, date, () => go('')); return; }
+  if (name === 'world') { cleanup = await renderWorld(view, date, () => go('')); return; }
+  if (name === 'four' || name === 'years') {
+    const d = await loadDay(date);
+    if (!d[name]) { view.innerHTML = '<button class="back" id="back">‹ Today</button><div class="card">Today\'s puzzle is on its way. Check back soon.</div>'; $('#back').onclick = () => go(''); return; }
+    cleanup = name === 'four' ? renderFour(view, date, d.four, () => go('')) : renderYears(view, date, d.years, () => go(''));
+    return;
   }
   if (name === 'family') return family();
   if (name === 'podcast') { cleanup = await renderPodcast(view, () => go('')); return; }
@@ -111,8 +123,15 @@ function summary(date) {
     s: d.sudoku?.done ? d.sudoku.secs : null,
     c: cr.solved,
     cDone: (d.cryptic?.status || []).filter(Boolean).length >= 5,
+    x: { e: elementScore(d.element), f: fourScore(d.four), y: yearsScore(d.years), w: worldScore(d.world) },
   };
 }
+// One line per extra game for head to head: [label, my text, their text]
+const fmtGuess = v => (v == null ? '–' : v === 'X' ? 'missed' : `${v}/6`);
+const fmtFour = v => (v == null ? '–' : v.solved === 4 ? `${v.mistakes} slip${v.mistakes === 1 ? '' : 's'}` : `${v.solved}/4`);
+const extraLines = x => [
+  ['Element', fmtGuess(x?.e)], ['Four by Four', fmtFour(x?.f)], ['World', fmtGuess(x?.w)], ['Years', x?.y == null ? '–' : `${x.y}/5`],
+];
 const triviaScore = t => [...(t || '')].filter(x => x === '1').length;
 
 function streak() {
@@ -141,6 +160,10 @@ const ICONS = {
   sudoku: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18" stroke="#fff" stroke-width="1.5"/></svg>',
   cryptic: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z" fill="none" stroke="#fff" stroke-width="2"/><path d="M14 14h6v6h-6z" fill="#fff"/></svg>',
   game: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="#fff"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
+  element: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="#fff" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="9" font-weight="900" fill="#fff" font-family="sans-serif">Fe</text></svg>',
+  four: `<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">${[0, 1, 2, 3].flatMap(r => [0, 1, 2, 3].map(c => `<rect x="${3 + c * 4.8}" y="${3 + r * 4.8}" width="3.6" height="3.6" rx="1" fill="#fff" opacity="${r === 0 ? 1 : 0.55}"/>`)).join('')}</svg>`,
+  world: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="#fff" stroke-width="2"/><path d="M3.5 12h17M12 3.5c3 3.2 3 13.8 0 17M12 3.5c-3 3.2-3 13.8 0 17" fill="none" stroke="#fff" stroke-width="1.6"/></svg>',
+  years: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
   podcast: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3" fill="#fff"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
   family: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.4 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8C19.5 16.4 12 21 12 21Z" fill="#fff"/></svg>',
 };
@@ -163,7 +186,7 @@ async function home(date) {
   if (relayOn()) {
     // Scores sync quietly in both directions: post mine, fetch everyone else's.
     const mine = summary(date);
-    if (mine.t || mine.s != null || mine.c) postScores({ n: me, d: date, t: mine.t, s: mine.s, c: mine.c });
+    if (mine.t || mine.s != null || mine.c || Object.values(mine.x).some(v => v != null)) postScores({ n: me, d: date, t: mine.t, s: mine.s, c: mine.c, x: mine.x });
     await fetchScores(date);
   }
   const hr = new Date().getHours();
@@ -195,6 +218,10 @@ async function home(date) {
       ${tile('trivia', 'Trivia', '6 cards, one per category', sm.tDone ? `${triviaScore(sm.t)}/6` : sm.t.length ? `${sm.t.length}/6 done` : 'Play', sm.tDone, 'var(--coral)')}
       ${tile('sudoku', 'Sudoku', `${heat.name} grid`, sm.s != null ? fmtTime(sm.s) : s.results[date]?.sudoku?.secs ? 'Carry on' : 'Play', sm.s != null, 'var(--sea)')}
       ${tile('cryptic', 'Cryptic', '5 clues, hints if you need them', sm.cDone ? `${sm.c}/5` : sm.c ? `${sm.c}/5 so far` : 'Play', sm.cDone, 'var(--art)')}
+      ${tile('element', 'Element of the Day', 'The periodic table, Wordle style', sm.x.e != null ? fmtGuess(sm.x.e) : s.results[date]?.element?.guesses?.length ? 'Carry on' : 'Play', sm.x.e != null, 'var(--sci)')}
+      ${tile('four', 'Four by Four', 'Sixteen words, four hidden groups', sm.x.f ? fmtFour(sm.x.f) : 'Play', !!sm.x.f, 'var(--his)')}
+      ${tile('world', 'Where in the World', 'Name the country from its outline', sm.x.w != null ? fmtGuess(sm.x.w) : 'Play', sm.x.w != null, 'var(--geo)')}
+      ${tile('years', 'Pin the Year', 'Five events in date order', sm.x.y != null ? `${sm.x.y}/5` : 'Play', sm.x.y != null, 'var(--ent)')}
     </div>
 
     <h2 class="sect">This week's news</h2>
@@ -205,9 +232,9 @@ async function home(date) {
     <div class="card">
       ${opps.length ? opps.map(([n, r]) => `
         <div class="duel" style="margin-bottom:12px">
-          <div><div class="who">${esc(me)}</div><ul><li>Trivia <b>${sm.tDone ? triviaScore(sm.t) + '/6' : '–'}</b></li><li>Sudoku <b>${sm.s != null ? fmtTime(sm.s) : '–'}</b></li><li>Cryptic <b>${sm.c}/5</b></li></ul></div>
+          <div><div class="who">${esc(me)}</div><ul><li>Trivia <b>${sm.tDone ? triviaScore(sm.t) + '/6' : '–'}</b></li><li>Sudoku <b>${sm.s != null ? fmtTime(sm.s) : '–'}</b></li><li>Cryptic <b>${sm.c}/5</b></li>${extraLines(sm.x).map(([l, v]) => `<li>${l} <b>${v}</b></li>`).join('')}</ul></div>
           <div class="vs">vs</div>
-          <div><div class="who">${esc(n)}</div><ul><li>Trivia <b>${r.t ? triviaScore(r.t) + '/6' : '–'}</b></li><li>Sudoku <b>${r.s != null ? fmtTime(r.s) : '–'}</b></li><li>Cryptic <b>${r.c ?? 0}/5</b></li></ul></div>
+          <div><div class="who">${esc(n)}</div><ul><li>Trivia <b>${r.t ? triviaScore(r.t) + '/6' : '–'}</b></li><li>Sudoku <b>${r.s != null ? fmtTime(r.s) : '–'}</b></li><li>Cryptic <b>${r.c ?? 0}/5</b></li>${extraLines(r.x).map(([l, v]) => `<li>${l} <b>${v}</b></li>`).join('')}</ul></div>
         </div>`).join('') : `<p class="muted" style="margin-top:0">${relayOn() ? `Play today's puzzles and you'll see ${me === 'D-Man' ? 'C-boy' : 'D-Man'}'s scores here next to yours.` : `When you've played, send your scores. When ${me === 'D-Man' ? 'C-boy' : 'D-Man'} sends theirs, they'll show up here side by side.`}</p>`}
       ${relayOn() ? `<p class="muted" style="margin:0;font-size:15px">Scores swap automatically as you both play.</p>` : `<button class="btn sun wide" id="shareScores">Send today's scores</button>
       <button class="btn alt wide" id="pasteWA" style="margin-top:10px">Paste from WhatsApp</button>`}

@@ -76,6 +76,72 @@
      "d": "Make it clear",
      "x": "EX (former) + PLAIN (prairie)."
     }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "___board",
+      "words": [
+       "KEY",
+       "SKATE",
+       "SURF",
+       "CARD"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "Bowling terms",
+      "words": [
+       "STRIKE",
+       "SPARE",
+       "GUTTER",
+       "TURKEY"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Chess terms",
+      "words": [
+       "CASTLE",
+       "FORK",
+       "PIN",
+       "GAMBIT"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "___over",
+      "words": [
+       "HANG",
+       "TAKE",
+       "MAKE",
+       "ROLL"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Canada becomes a self-governing federation (Confederation)",
+     "y": 1867
+    },
+    {
+     "e": "Mexico's War of Independence begins with the Grito de Dolores",
+     "y": 1810
+    },
+    {
+     "e": "The Panama Canal opens",
+     "y": 1914
+    },
+    {
+     "e": "The Louisiana Purchase",
+     "y": 1803
+    },
+    {
+     "e": "NAFTA comes into force",
+     "y": 1994
+    }
    ]
   },
   "2027-01-02": {
@@ -152,6 +218,72 @@
      "a": "ORLANDO",
      "d": "Florida city",
      "x": "O (love, as in tennis) + R (right) + LAND (country) + O (love)."
+    }
+   ],
+   "four": {
+    "groups": [
+     {
+      "label": "Herbs",
+      "words": [
+       "BASIL",
+       "THYME",
+       "DILL",
+       "TARRAGON"
+      ],
+      "lvl": 1
+     },
+     {
+      "label": "On a golf course",
+      "words": [
+       "TEE",
+       "FAIRWAY",
+       "BUNKER",
+       "GREEN"
+      ],
+      "lvl": 2
+     },
+     {
+      "label": "Shades of green",
+      "words": [
+       "OLIVE",
+       "LIME",
+       "EMERALD",
+       "SAGE"
+      ],
+      "lvl": 3
+     },
+     {
+      "label": "Black ___",
+      "words": [
+       "BOX",
+       "HOLE",
+       "SHEEP",
+       "BELT"
+      ],
+      "lvl": 4
+     }
+    ]
+   },
+   "years": [
+    {
+     "e": "Joseph Priestley isolates oxygen",
+     "y": 1774
+    },
+    {
+     "e": "Lavoisier publishes his \"Elementary Treatise of Chemistry\"",
+     "y": 1789
+    },
+    {
+     "e": "John Dalton publishes his atomic theory in \"A New System of Chemical Philosophy\"",
+     "y": 1808
+    },
+    {
+     "e": "Humphry Davy isolates sodium and potassium",
+     "y": 1807
+    },
+    {
+     "e": "Michael Faraday discovers benzene",
+     "y": 1825
     }
    ]
   }

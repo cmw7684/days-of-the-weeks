@@ -133,7 +133,12 @@ export class Hub extends DurableObject {
       if (!okName(r?.n) || !okDate(r?.d)) return json({ error: 'bad scores' }, 400);
       const key = `scores:${r.d}`;
       const day = (await this.ctx.storage.get(key)) || {};
-      day[r.n] = { n: r.n, d: r.d, t: String(r.t || '').slice(0, 10), s: r.s ?? null, c: r.c ?? 0, at: Date.now() };
+      const g = v => (v === 'X' || (Number.isInteger(v) && v >= 0 && v <= 10) ? v : null);
+      const x = r.x && typeof r.x === 'object' ? {
+        e: g(r.x.e), w: g(r.x.w), y: g(r.x.y),
+        f: r.x.f && typeof r.x.f === 'object' ? { solved: Math.min(4, +r.x.f.solved || 0), mistakes: Math.min(4, +r.x.f.mistakes || 0) } : null,
+      } : null;
+      day[r.n] = { n: r.n, d: r.d, t: String(r.t || '').slice(0, 10), s: r.s ?? null, c: r.c ?? 0, x, at: Date.now() };
       await this.ctx.storage.put(key, day);
       return json({ ok: true });
     }
