@@ -5,7 +5,7 @@ import { cardHtml, marksHtml, bindCard, progressHtml } from './cards.js';
 import { renderSudoku } from './sudoku.js';
 import { renderCryptic, crypticScore } from './cryptic.js';
 import { renderGameList, renderGame, importGame } from './game.js';
-import { renderPodcast, loadEpisodes, askHtml, bindAsk } from './podcast.js';
+import { renderPodcast, loadEpisodes, askHtml, bindAsk, flushQuestions } from './podcast.js';
 
 const view = $('#view');
 let cleanup = null;
@@ -353,8 +353,14 @@ $('#brand').onclick = () => {
   gameId = null; go('');
 };
 $('#settingsBtn').onclick = () => go('settings');
-addEventListener('hashchange', () => { if (handleIncoming() !== 'hold') route(); });
+addEventListener('hashchange', () => { if (handleIncoming() !== 'hold') route();
+// Send any questions that were saved while offline.
+flushQuestions().catch(() => {});
+addEventListener('online', () => flushQuestions().catch(() => {})); });
 if (handleIncoming() !== 'hold') route();
+// Send any questions that were saved while offline.
+flushQuestions().catch(() => {});
+addEventListener('online', () => flushQuestions().catch(() => {}));
 
 if ('serviceWorker' in navigator && location.protocol === 'https:' && !location.hostname.endsWith('claude.ai') && !location.hostname.includes('claudeusercontent')) {
   navigator.serviceWorker.register('sw.js').catch(() => { /* fine without it */ });

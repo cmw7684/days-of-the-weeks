@@ -20,21 +20,58 @@ export const askHtml = () => `
     <p class="muted" id="askNote" style="font-size:14px;margin:8px 0 0"></p>
   </div>`;
 
+// Questions are sent in the background through FormSubmit (a free form-to-email relay),
+// which emails C-boy with the subject "Jeff Question". Anything that can't be sent yet
+// (no signal, or the relay not switched on) waits in a queue and is retried automatically.
+async function relay(q) {
+  const r = await fetch(`https://formsubmit.co/ajax/${INBOX()}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({ _subject: 'Jeff Question', _template: 'box', _captcha: 'false', question: q.text, from: q.from, asked: new Date(q.at).toLocaleString('en-US') }),
+  });
+  const j = await r.json().catch(() => ({}));
+  return r.ok && String(j.success) === 'true';
+}
+
+export async function flushQuestions() {
+  const s = store.get();
+  const queue = s.askQueue || [];
+  if (!queue.length || !navigator.onLine) return 0;
+  const left = [];
+  let sent = 0;
+  for (const q of queue) {
+    try { if (await relay(q)) { sent++; (s.asked ??= []).push(Date.now()); } else left.push(q); }
+    catch { left.push(q); }
+  }
+  s.askQueue = left; store.save();
+  return sent;
+}
+
 export function bindAsk(root) {
   const s = store.get();
-  const ta = root.querySelector('#askText'), note = root.querySelector('#askNote');
+  const ta = root.querySelector('#askText'), note = root.querySelector('#askNote'), btn = root.querySelector('#askSend');
   if (!ta) return;
   ta.value = s.askDraft || '';
-  const sent = (s.asked || []).filter(t => Date.now() - t < 7 * 864e5).length;
-  if (sent) note.textContent = `You've sent ${sent} question${sent > 1 ? 's' : ''} this week. Up to five get answered each Saturday; any extras roll over.`;
+  const status = () => {
+    const sent = (s.asked || []).filter(t => Date.now() - t < 7 * 864e5).length;
+    const waiting = (s.askQueue || []).length;
+    note.textContent = [
+      sent ? `You've sent ${sent} question${sent > 1 ? 's' : ''} this week. Up to five get answered each Saturday; extras roll over.` : '',
+      waiting ? `${waiting} waiting to send; it'll go automatically.` : '',
+    ].filter(Boolean).join(' ');
+  };
+  status();
   ta.addEventListener('input', () => { s.askDraft = ta.value; store.save(); });
-  root.querySelector('#askSend').onclick = () => {
-    const q = ta.value.trim();
-    if (!q) { ta.focus(); toast('Type or say your question first'); return; }
-    const body = `${q}\n\n(Sent from Days of the Weeks)`;
-    location.href = `mailto:${INBOX()}?subject=${encodeURIComponent('Jeff Question')}&body=${encodeURIComponent(body)}`;
-    (s.asked ??= []).push(Date.now()); s.askDraft = ''; store.save();
-    setTimeout(() => { ta.value = ''; note.textContent = 'Your email is ready: just tap Send in Mail. If Mail didn\'t open, check a mail account is set up on this phone.'; }, 600);
+  btn.onclick = async () => {
+    const text = ta.value.trim();
+    if (!text) { ta.focus(); toast('Type or say your question first'); return; }
+    (s.askQueue ??= []).push({ text, from: s.player || 'D-Man', at: Date.now() });
+    s.askDraft = ''; ta.value = ''; store.save();
+    btn.disabled = true; btn.textContent = 'Sending…';
+    const sent = await flushQuestions();
+    btn.disabled = false; btn.textContent = 'Send it to C-boy';
+    toast(sent ? 'Sent! Listen out for it on Saturday.' : 'Saved. It will send as soon as it can.');
+    status();
   };
 }
 
