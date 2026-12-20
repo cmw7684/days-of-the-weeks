@@ -37,5 +37,5 @@ Tap the "Days of the Weeks" title five times to turn on testing tools. Settings 
 `worker/` is a small Cloudflare Worker with one Durable Object that stores game turns, daily scores and
 notification subscriptions, and sends "your turn" Web Push notifications (no npm packages; see
 `worker/src/webpush.js`). The "Build and publish" workflow deploys it whenever the repo has the
-`CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. The app uses it once `RELAY` in
+`CLOUDFLARE_API_TOKEN` secret (the account ID is in `worker/wrangler.toml`). The app uses it once `RELAY` in
 `js/relay.js` is set to the Worker's address; with it empty, the app falls back to sharing links on WhatsApp.

@@ -3,6 +3,7 @@
 # .github/workflows/deploy.yml) using the repo's CLOUDFLARE_* secrets.
 name = "days-of-the-weeks"
 main = "src/index.js"
+account_id = "e17436f76e240c9cc4da262735c15c1e"
 compatibility_date = "2025-09-01"
 workers_dev = true
 
