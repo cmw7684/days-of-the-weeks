@@ -31,3 +31,11 @@ Settings → Pages → Build and deployment → Deploy from a branch → `main` 
 ## Testing
 
 Tap the "Days of the Weeks" title five times to turn on testing tools. Settings then lets you pretend it's another day.
+
+## The family relay (Across the Pond turns, scores, notifications)
+
+`worker/` is a small Cloudflare Worker with one Durable Object that stores game turns, daily scores and
+notification subscriptions, and sends "your turn" Web Push notifications (no npm packages; see
+`worker/src/webpush.js`). The "Build and publish" workflow deploys it whenever the repo has the
+`CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. The app uses it once `RELAY` in
+`js/relay.js` is set to the Worker's address; with it empty, the app falls back to sharing links on WhatsApp.

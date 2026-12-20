@@ -6,6 +6,7 @@ import { renderSudoku } from './sudoku.js';
 import { renderCryptic, crypticScore } from './cryptic.js';
 import { renderGameList, renderGame, importGame } from './game.js';
 import { renderPodcast, loadEpisodes, askHtml, bindAsk, flushQuestions } from './podcast.js';
+import { relayOn, postScores, fetchScores, enableNotifications } from './relay.js';
 
 const view = $('#view');
 let cleanup = null;
@@ -159,6 +160,12 @@ async function home(date) {
   const heat = heatOf(date);
   const sm = summary(date);
   const day = await loadDay(date);
+  if (relayOn()) {
+    // Scores sync quietly in both directions: post mine, fetch everyone else's.
+    const mine = summary(date);
+    if (mine.t || mine.s != null || mine.c) postScores({ n: me, d: date, t: mine.t, s: mine.s, c: mine.c });
+    await fetchScores(date);
+  }
   const hr = new Date().getHours();
   const hello = hr < 12 ? 'Morning' : hr < 18 ? 'Afternoon' : 'Evening';
   const opps = Object.entries(s.opp).map(([n, days]) => [n, days[date]]).filter(([, r]) => r);
@@ -201,9 +208,9 @@ async function home(date) {
           <div><div class="who">${esc(me)}</div><ul><li>Trivia <b>${sm.tDone ? triviaScore(sm.t) + '/6' : '–'}</b></li><li>Sudoku <b>${sm.s != null ? fmtTime(sm.s) : '–'}</b></li><li>Cryptic <b>${sm.c}/5</b></li></ul></div>
           <div class="vs">vs</div>
           <div><div class="who">${esc(n)}</div><ul><li>Trivia <b>${r.t ? triviaScore(r.t) + '/6' : '–'}</b></li><li>Sudoku <b>${r.s != null ? fmtTime(r.s) : '–'}</b></li><li>Cryptic <b>${r.c ?? 0}/5</b></li></ul></div>
-        </div>`).join('') : `<p class="muted" style="margin-top:0">When you've played, send your scores. When ${me === 'D-Man' ? 'C-boy' : 'D-Man'} sends theirs, they'll show up here side by side.</p>`}
-      <button class="btn sun wide" id="shareScores">Send today's scores</button>
-      <button class="btn alt wide" id="pasteWA" style="margin-top:10px">Paste from WhatsApp</button>
+        </div>`).join('') : `<p class="muted" style="margin-top:0">${relayOn() ? `Play today's puzzles and you'll see ${me === 'D-Man' ? 'C-boy' : 'D-Man'}'s scores here next to yours.` : `When you've played, send your scores. When ${me === 'D-Man' ? 'C-boy' : 'D-Man'} sends theirs, they'll show up here side by side.`}</p>`}
+      ${relayOn() ? `<p class="muted" style="margin:0 0 10px;font-size:15px">Scores swap automatically as you both play.</p><button class="btn alt wide" id="shareScores">Brag on WhatsApp</button>` : `<button class="btn sun wide" id="shareScores">Send today's scores</button>
+      <button class="btn alt wide" id="pasteWA" style="margin-top:10px">Paste from WhatsApp</button>`}
       <div id="pasteBox"></div>
       ${st > 1 ? `<p class="center muted" style="margin:12px 0 0"><b>${st}-day streak.</b> Pretty good.</p>` : ''}
     </div>
@@ -214,7 +221,7 @@ async function home(date) {
 
   view.querySelectorAll('[data-go]').forEach(b => (b.onclick = () => go(b.dataset.go)));
   $('#shareScores').onclick = () => shareScores(date);
-  $('#pasteWA').onclick = () => pasteFromWhatsApp($('#pasteBox'));
+  $('#pasteWA')?.addEventListener('click', () => pasteFromWhatsApp($('#pasteBox')));
   bindAsk(view);
   if (isIOS && !standalone && !s.hideInstall) {
     const b = document.createElement('div'); b.className = 'card install';
@@ -332,12 +339,18 @@ function settings() {
     <div class="card">
       <form id="who"><div class="field"><label for="player">Playing as</label><input id="player" value="${esc(s.player)}" autocomplete="off"></div><button class="btn">Save</button></form>
     </div>
+    ${relayOn() ? `<h2 class="sect">Notifications</h2><div class="card"><p style="margin-top:0">${s.notify ? 'On: you\'ll get a nudge when it\'s your turn in Across the Pond.' : 'Get a nudge when it\'s your turn in Across the Pond.'}</p><button class="btn ${s.notify ? 'alt' : ''}" id="notifyBtn">${s.notify ? 'Send a test' : 'Turn on notifications'}</button></div>` : ''}
     <h2 class="sect">Put it on your Home Screen</h2>
     <div class="card"><p style="margin:0">${standalone ? 'You\'re using the app. Links from WhatsApp open in Safari, so copy them and use <b>Paste from WhatsApp</b> on the home screen (or <b>Paste a turn</b> in Across the Pond).' : 'On iPhone or iPad: open this page in Safari, tap the Share button, then <b>Add to Home Screen</b>. It opens full-screen with its own icon, like any other app.'}</p></div>
     <h2 class="sect">How the week works</h2>
     <div class="card"><p style="margin:0">Monday is Breezy and it heats up each day to Saturday's Scorcher. Sunday is a mix of everything. New questions and clues are added every month.</p></div>
     ${s.dev ? `<h2 class="sect">Testing</h2><div class="card"><div class="field"><label for="dt">Pretend it's this day</label><input id="dt" type="date" value="${esc(s.dateOverride || '')}"></div><div class="row"><button class="btn" id="setDt">Use this day</button><button class="btn alt" id="clrDt">Back to real today</button></div></div>` : ''}`;
   $('#back').onclick = () => go('');
+  $('#notifyBtn')?.addEventListener('click', async () => {
+    const r = await enableNotifications().catch(() => 'Something went wrong. Try again later.');
+    toast(r === 'ok' ? 'Done: you should see a test notification' : r);
+    if (r === 'ok') settings();
+  });
   $('#who').onsubmit = e => { e.preventDefault(); const n = $('#player').value.trim(); if (n) { s.player = n; store.save(); toast('Saved'); } };
   if (s.dev) {
     $('#setDt').onclick = () => { s.dateOverride = $('#dt').value || null; store.save(); go(''); };

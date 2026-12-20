@@ -4,6 +4,7 @@
 import { CATS, cat, rng, store, enc, dec, appUrl, esc, sunSvg, shareText, toast, confetti } from './util.js';
 import { loadPool } from './content.js';
 import { cardHtml, marksHtml, bindCard } from './cards.js';
+import { relayOn, syncGames, pushGame, enableNotifications } from './relay.js';
 
 const ALL = 63; // all six rays
 const rays = m => { let n = 0; for (let i = 0; i < 6; i++) if (m & (1 << i)) n++; return n; };
@@ -16,7 +17,7 @@ export function newGame(opp) {
   saveGame(s);
   return s;
 }
-function saveGame(s) { s.at = Date.now(); store.get().games[s.id] = s; store.save(); }
+function saveGame(s) { s.at = Date.now(); store.get().games[s.id] = s; store.save(); pushGame(s); }
 const myTurn = s => s.w < 0 && (s.p[s.t] === me() || !s.p.includes(me()));
 const turnLink = s => `${appUrl()}#g=${enc({ ...s, cur: null })}`;
 
@@ -33,12 +34,14 @@ export function importGame(text) {
   return { game: s };
 }
 
-export function renderGameList(view, { openGame, onExit }) {
+export async function renderGameList(view, { openGame, onExit }) {
+  if (relayOn()) { view.innerHTML = '<p class="loading">Checking for moves…</p>'; await syncGames(); }
   const games = Object.values(store.get().games).sort((a, b) => b.at - a.at);
   view.innerHTML = `
     <button class="back" id="back">‹ Today</button>
     <div class="pagehead"><h1>Across the Pond</h1></div>
-    <p class="muted" style="margin-top:-6px">The board game, one turn at a time. Spin, answer, and keep going while you're right. Win a ray for each category, then answer a final question to win. When your turn ends, send the link on WhatsApp.</p>
+    <p class="muted" style="margin-top:-6px">The board game, one turn at a time. Spin, answer, and keep going while you're right. Win a ray for each category, then answer a final question to win. ${relayOn() ? 'When your turn ends, it goes straight to the other player.' : 'When your turn ends, send the link on WhatsApp.'}</p>
+    ${relayOn() && !store.get().notify ? '<div class="card" style="margin-bottom:12px"><b>Know when it\'s your go</b><p class="muted" style="margin:6px 0 10px">Get a notification as soon as the other player has had their turn.</p><button class="btn wide" id="notifyOn">Turn on notifications</button></div>' : ''}
     <ul class="games">${games.length ? games.map(s => {
       const opp = s.p.find(n => n !== me()) || s.p[1];
       const status = s.w >= 0 ? `${esc(s.p[s.w])} won` : myTurn(s) ? 'Your turn' : `Waiting for ${esc(s.p[s.t])}`;
@@ -50,6 +53,11 @@ export function renderGameList(view, { openGame, onExit }) {
     <div class="row" style="margin-top:16px"><button class="btn sun" id="new">New game</button><button class="btn alt" id="paste">Paste a turn</button></div>
     <div id="extra"></div>`;
   view.querySelector('#back').onclick = onExit;
+  view.querySelector('#notifyOn')?.addEventListener('click', async e => {
+    e.currentTarget.disabled = true;
+    const r = await enableNotifications().catch(() => 'Something went wrong. Try again later.');
+    if (r === 'ok') { toast('Notifications on'); e.currentTarget.closest('.card').remove(); } else { toast(r); e.currentTarget.disabled = false; }
+  });
   view.querySelectorAll('[data-id]').forEach(b => (b.onclick = () => openGame(b.dataset.id)));
   view.querySelector('#new').onclick = () => {
     const x = view.querySelector('#extra');
@@ -74,6 +82,7 @@ export function renderGameList(view, { openGame, onExit }) {
 }
 
 export async function renderGame(view, id, { onExit }) {
+  if (relayOn()) await syncGames();
   const s = store.get().games[id];
   if (!s) { onExit(); return; }
   const pool = await loadPool();
@@ -104,8 +113,11 @@ export async function renderGame(view, id, { onExit }) {
       return;
     }
     if (!myTurn(s)) {
-      stage.innerHTML = `<div class="card center"><p><b>Waiting for ${esc(turnName)}.</b></p><p class="muted">If you haven't sent your turn yet, send it now.</p><button class="btn sun wide" id="send">Send to ${esc(turnName)}</button></div>`;
+      stage.innerHTML = relayOn()
+        ? `<div class="card center"><p><b>It's ${esc(turnName)}'s go.</b></p><p class="muted">Your turn has gone over automatically. This page updates when they've played.</p><button class="link" id="send">Send on WhatsApp too</button></div>`
+        : `<div class="card center"><p><b>Waiting for ${esc(turnName)}.</b></p><p class="muted">If you haven't sent your turn yet, send it now.</p><button class="btn sun wide" id="send">Send to ${esc(turnName)}</button></div>`;
       stage.querySelector('#send').onclick = () => sendTurn();
+      startPolling();
       return;
     }
     if (s.cur) return showCard(stage);
@@ -164,8 +176,24 @@ export async function renderGame(view, id, { onExit }) {
     saveGame(s);
     draw('ended');
     const stage = view.querySelector('#stage');
-    stage.innerHTML = `<div class="card center"><p><b>Turn over.</b> Now send it to ${esc(s.p[s.t])}.</p><button class="btn sun wide" id="send">Send to ${esc(s.p[s.t])}</button></div>`;
+    stage.innerHTML = relayOn()
+      ? `<div class="card center"><p><b>Turn over.</b> It's gone straight to ${esc(s.p[s.t])}, and they'll get a nudge.</p><button class="link" id="send">Send on WhatsApp too</button></div>`
+      : `<div class="card center"><p><b>Turn over.</b> Now send it to ${esc(s.p[s.t])}.</p><button class="btn sun wide" id="send">Send to ${esc(s.p[s.t])}</button></div>`;
     stage.querySelector('#send').onclick = () => sendTurn();
+    startPolling();
+  }
+
+  // While waiting for the other player, check the relay every 20 seconds.
+  let poll = null;
+  function startPolling() {
+    if (!relayOn() || poll) return;
+    poll = setInterval(async () => {
+      if (!document.body.contains(view.querySelector('.players'))) { clearInterval(poll); return; }
+      const before = JSON.stringify(store.get().games[id]);
+      await syncGames();
+      const after = store.get().games[id];
+      if (JSON.stringify(after) !== before) { Object.assign(s, after); clearInterval(poll); poll = null; draw(); if (myTurn(s)) toast('Your turn!'); }
+    }, 20000);
   }
 
   function sendTurn() {
