@@ -3,7 +3,7 @@
 import { store } from './util.js';
 
 // Set once the relay is deployed. Empty means "no relay": the app falls back to WhatsApp links.
-export const RELAY = '';
+export const RELAY = 'https://days-of-the-weeks.weeklyweeks.workers.dev';
 
 export const relayOn = () => !!RELAY;
 

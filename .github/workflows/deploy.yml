@@ -68,6 +68,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           workingDirectory: worker
+          wranglerVersion: "4.176.0"
           command: deploy
       - name: Relay not configured yet
         if: env.HAS_CF != 'true'
