@@ -36,29 +36,67 @@ async function route() {
   return home(date);
 }
 
-// Links that arrive from WhatsApp: #g=... (a game turn) or #r=... (someone's scores)
-function handleIncoming() {
-  const h = location.hash;
-  if (h.startsWith('#g=')) {
-    const res = importGame(h);
-    history.replaceState(null, '', appUrl() + '#game');
-    if (res.error) toast(res.error);
-    else { gameId = res.game.id; if (res.stale) toast('You already have a newer version of this game'); }
-    return true;
+// Links that arrive from WhatsApp: #g=... (a game turn) or #r=... (someone's scores).
+// The Home Screen app keeps its own storage, separate from Safari, so a link opened
+// in Safari offers to copy itself for pasting into the app.
+const standalone = !!(navigator.standalone || matchMedia('(display-mode: standalone)').matches);
+const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+function importLink(text) {
+  const t = String(text || '');
+  if (/[#?&]g=/.test(t)) {
+    const res = importGame(t);
+    if (res.error) { toast(res.error); return false; }
+    gameId = res.game.id;
+    if (res.stale) toast('You already have a newer version of this game');
+    go('game'); return true;
   }
-  if (h.startsWith('#r=')) {
+  const m = t.match(/[#?&]r=([A-Za-z0-9_-]+)/);
+  if (m) {
     try {
-      const r = dec(h.slice(3));
+      const r = dec(m[1]);
       if (r.n && r.d && r.n !== store.get().player) {
         const s = store.get();
         (s.opp[r.n] ??= {})[r.d] = r; store.save();
         toast(`Got ${r.n}'s scores for ${prettyDate(r.d)}`);
-      }
-    } catch { toast('That scores link looks damaged'); }
-    history.replaceState(null, '', appUrl());
-    return true;
+      } else toast('Those are your own scores');
+    } catch { toast('That scores link looks damaged'); return false; }
+    go(''); return true;
   }
-  return false;
+  toast('That doesn\'t look like a Days of the Weeks link'); return false;
+}
+
+export async function pasteFromWhatsApp(box) {
+  try {
+    const t = await navigator.clipboard.readText();
+    if (t && /[#?&][gr]=/.test(t)) { importLink(t); return; }
+  } catch { /* fall back to a paste box */ }
+  box.innerHTML = `<div class="card" style="margin-top:12px"><div class="field"><label for="pasteLink">Paste the link from WhatsApp</label><textarea id="pasteLink" rows="3"></textarea></div><button class="btn wide" id="pasteGo">Open it</button></div>`;
+  box.querySelector('#pasteGo').onclick = () => importLink(box.querySelector('#pasteLink').value);
+  box.querySelector('#pasteLink').focus();
+}
+
+function handleIncoming() {
+  const h = location.hash;
+  if (!/^#[gr]=/.test(h)) return false;
+  const link = location.href;
+  history.replaceState(null, '', appUrl());
+  if (isIOS && !standalone && !store.get().useSafari) {
+    const what = h.startsWith('#g=') ? 'your turn in Across the Pond' : 'some scores to compare';
+    view.innerHTML = `
+      <section class="hero"><div class="greet">You've got ${what}</div><div class="sub">Let's open it in the app.</div>${SCENE}</section>
+      <ol class="steps"><li>Tap <b>Copy</b> below.</li><li>Open <b>Days of the Weeks</b> from your Home Screen.</li><li>Tap <b>Paste from WhatsApp</b>.</li></ol>
+      <button class="btn sun wide" id="copyLink">Copy</button>
+      <button class="link" id="useSafari" style="display:block;margin:16px auto 0">I haven't installed the app, use Safari</button>`;
+    $('#copyLink').onclick = async () => {
+      try { await navigator.clipboard.writeText(link); toast('Copied. Now open the app.'); $('#copyLink').textContent = 'Copied'; }
+      catch { toast('Couldn\'t copy. Long-press the link in WhatsApp and choose Copy.'); }
+    };
+    $('#useSafari').onclick = () => { store.get().useSafari = true; store.save(); importLink(link); };
+    return 'hold';
+  }
+  importLink(link);
+  return 'done';
 }
 
 // ---------- scores ----------
@@ -163,6 +201,8 @@ async function home(date) {
           <div><div class="who">${esc(n)}</div><ul><li>Trivia <b>${r.t ? triviaScore(r.t) + '/6' : '–'}</b></li><li>Sudoku <b>${r.s != null ? fmtTime(r.s) : '–'}</b></li><li>Cryptic <b>${r.c ?? 0}/5</b></li></ul></div>
         </div>`).join('') : `<p class="muted" style="margin-top:0">When you've played, send your scores. When ${me === 'D-Man' ? 'C-boy' : 'D-Man'} sends theirs, they'll show up here side by side.</p>`}
       <button class="btn sun wide" id="shareScores">Send today's scores</button>
+      <button class="btn alt wide" id="pasteWA" style="margin-top:10px">Paste from WhatsApp</button>
+      <div id="pasteBox"></div>
       ${st > 1 ? `<p class="center muted" style="margin:12px 0 0"><b>${st}-day streak.</b> Pretty good.</p>` : ''}
     </div>
 
@@ -172,6 +212,12 @@ async function home(date) {
 
   view.querySelectorAll('[data-go]').forEach(b => (b.onclick = () => go(b.dataset.go)));
   $('#shareScores').onclick = () => shareScores(date);
+  $('#pasteWA').onclick = () => pasteFromWhatsApp($('#pasteBox'));
+  if (isIOS && !standalone && !s.hideInstall) {
+    const b = document.createElement('div'); b.className = 'card install';
+    b.innerHTML = `<b>Make it an app</b><p style="margin:6px 0 10px">Tap the <b>Share</b> button below, then <b>Add to Home Screen</b>. It'll open full-screen like any other app.</p><button class="link" id="hideInstall">Hide this</button>`;
+    view.querySelector('.hero').after(b); $('#hideInstall').onclick = () => { s.hideInstall = true; store.save(); b.remove(); };
+  }
 }
 
 // ---------- daily trivia ----------
@@ -284,7 +330,7 @@ function settings() {
       <form id="who"><div class="field"><label for="player">Playing as</label><input id="player" value="${esc(s.player)}" autocomplete="off"></div><button class="btn">Save</button></form>
     </div>
     <h2 class="sect">Put it on your Home Screen</h2>
-    <div class="card"><p style="margin-top:0">On iPhone: open this page in Safari, tap the Share button, then <b>Add to Home Screen</b>. It'll sit there like any other app.</p></div>
+    <div class="card"><p style="margin:0">${standalone ? 'You\'re using the app. Links from WhatsApp open in Safari, so copy them and use <b>Paste from WhatsApp</b> on the home screen (or <b>Paste a turn</b> in Across the Pond).' : 'On iPhone or iPad: open this page in Safari, tap the Share button, then <b>Add to Home Screen</b>. It opens full-screen with its own icon, like any other app.'}</p></div>
     <h2 class="sect">How the week works</h2>
     <div class="card"><p style="margin:0">Monday is Breezy and it heats up each day to Saturday's Scorcher. Sunday is a mix of everything. New questions and clues are added every month.</p></div>
     ${s.dev ? `<h2 class="sect">Testing</h2><div class="card"><div class="field"><label for="dt">Pretend it's this day</label><input id="dt" type="date" value="${esc(s.dateOverride || '')}"></div><div class="row"><button class="btn" id="setDt">Use this day</button><button class="btn alt" id="clrDt">Back to real today</button></div></div>` : ''}`;
@@ -304,9 +350,8 @@ $('#brand').onclick = () => {
   gameId = null; go('');
 };
 $('#settingsBtn').onclick = () => go('settings');
-addEventListener('hashchange', () => { if (!handleIncoming()) route(); else route(); });
-handleIncoming();
-route();
+addEventListener('hashchange', () => { if (handleIncoming() !== 'hold') route(); });
+if (handleIncoming() !== 'hold') route();
 
 if ('serviceWorker' in navigator && location.protocol === 'https:' && !location.hostname.endsWith('claude.ai') && !location.hostname.includes('claudeusercontent')) {
   navigator.serviceWorker.register('sw.js').catch(() => { /* fine without it */ });
