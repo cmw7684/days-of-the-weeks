@@ -209,7 +209,7 @@ async function home(date) {
           <div class="vs">vs</div>
           <div><div class="who">${esc(n)}</div><ul><li>Trivia <b>${r.t ? triviaScore(r.t) + '/6' : '–'}</b></li><li>Sudoku <b>${r.s != null ? fmtTime(r.s) : '–'}</b></li><li>Cryptic <b>${r.c ?? 0}/5</b></li></ul></div>
         </div>`).join('') : `<p class="muted" style="margin-top:0">${relayOn() ? `Play today's puzzles and you'll see ${me === 'D-Man' ? 'C-boy' : 'D-Man'}'s scores here next to yours.` : `When you've played, send your scores. When ${me === 'D-Man' ? 'C-boy' : 'D-Man'} sends theirs, they'll show up here side by side.`}</p>`}
-      ${relayOn() ? `<p class="muted" style="margin:0 0 10px;font-size:15px">Scores swap automatically as you both play.</p><button class="btn alt wide" id="shareScores">Brag on WhatsApp</button>` : `<button class="btn sun wide" id="shareScores">Send today's scores</button>
+      ${relayOn() ? `<p class="muted" style="margin:0;font-size:15px">Scores swap automatically as you both play.</p>` : `<button class="btn sun wide" id="shareScores">Send today's scores</button>
       <button class="btn alt wide" id="pasteWA" style="margin-top:10px">Paste from WhatsApp</button>`}
       <div id="pasteBox"></div>
       ${st > 1 ? `<p class="center muted" style="margin:12px 0 0"><b>${st}-day streak.</b> Pretty good.</p>` : ''}
@@ -220,7 +220,7 @@ async function home(date) {
     ${day.fallback ? '<p class="muted center" style="font-size:14px;margin-top:24px">Today\'s trivia comes from the reserve pile while new cards are written.</p>' : ''}`;
 
   view.querySelectorAll('[data-go]').forEach(b => (b.onclick = () => go(b.dataset.go)));
-  $('#shareScores').onclick = () => shareScores(date);
+  $('#shareScores')?.addEventListener('click', () => shareScores(date));
   $('#pasteWA')?.addEventListener('click', () => pasteFromWhatsApp($('#pasteBox')));
   bindAsk(view);
   if (isIOS && !standalone && !s.hideInstall) {
