@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-20",
+   "title": "Fewer Americans, Nvidia in the dock and cash in the biscuit tin",
+   "summary": "America's population grows at its slowest pace on record as net migration turns negative, the Commerce Secretary is grilled over Nvidia chips reaching China, AI-assisted cyberattacks hit state systems, Banxico pauses and Canada eyes a January tariff deadline.",
+   "hosts": "Chris and Maura",
+   "file": "podcast/episodes/2026-12-20.mp3",
+   "duration": 1257
+  },
+  {
    "date": "2026-12-19",
    "title": "Rebukes, rate hikes and a summit at Doral",
    "summary": "Congress overrides a veto for the first time in Trump's second term, the Fed raises rates while markets stage a chip-fuelled comeback, Canada strikes a trade deal with India, and the G20 comes to Florida.",
