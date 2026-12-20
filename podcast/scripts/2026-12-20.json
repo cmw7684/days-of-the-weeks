@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-20",
+ "title": "Fewer Americans, Nvidia in the dock and cash in the biscuit tin",
+ "summary": "America's population grows at its slowest pace on record as net migration turns negative, the Commerce Secretary is grilled over Nvidia chips reaching China, AI-assisted cyberattacks hit state systems, Banxico pauses and Canada eyes a January tariff deadline.",
+ "segments": [
+  [
+   "A",
+   "Hello, and welcome to The Weekly Weeks. I'm Chris, in England, and yes, this is our second episode in two days, which is either remarkable dedication or a sign that I haven't entirely mastered the calendar. Dad, don't answer that. Yesterday we covered the veto override, the Fed and the G20 at Doral, but it turns out a great deal more happened this week than we had room for, so consider this the bonus edition. Coming up: America's population grows at its slowest pace on record, and for the first time in seventy-two years, more people left the country than arrived. The Commerce Secretary has a very uncomfortable afternoon in the Senate over Nvidia chips turning up in China. A wave of cyberattacks, apparently helped along by artificial intelligence, knocks out unemployment systems in a string of states, while Canada tells its citizens to keep some cash in the house. And Mexico's central bank hits pause, as Canada counts down to a possible fifty per cent tariff on its cars and signs a stack of mining deals. Plus Nike, cheaper petrol, and a court case that keeps failing to happen. Joining me, as ever, which after one episode is a slightly grand thing to say, is our North America correspondent in Washington, Maura. Good morning."
+  ],
+  [
+   "B",
+   "Good morning, Chris. Two episodes in, I think we can officially call it a tradition. And good morning to Florida."
+  ],
+  [
+   "A",
+   "Let's start with a number that surprised me. The Census Bureau has published its annual estimate of the American population, and it suggests the country has very nearly stopped growing. Maura, what did it find?"
+  ],
+  [
+   "B",
+   "So, as of the first of July, the United States had about three hundred and forty-two point three million people. Over the previous twelve months it grew by just under five hundred and eight thousand, which is zero point one five per cent. That's the slowest annual growth on record. It's even slower than 2021, when the pandemic more or less closed the borders and growth was zero point one six per cent. The big change is immigration. The bureau estimates that net international migration, people arriving minus people leaving, was a loss of about twenty-eight thousand. That's the first time in seventy-two years that more people left the United States than moved in. To put that in context, net migration was about two point seven million in 2024, and about one point three million the year after. So the swing is enormous. What's keeping the population growing at all is what demographers call natural increase, births outnumbering deaths. That still added a bit over half a million people. But before the pandemic it was about a million a year, and it's shrinking, because there are fewer births and, as the population ages, more deaths."
+  ],
+  [
+   "A",
+   "And Dad will want to know about Florida, which I'd always assumed was growing simply because everyone I've ever met plans to retire there."
+  ],
+  [
+   "B",
+   "Florida is still growing, but much more slowly than it was. It added about seventy-eight and a half thousand people, which put it behind North Carolina, at about ninety-five thousand. Texas was the biggest gainer by far, up about one hundred and eighty-eight thousand. Idaho and South Carolina grew fastest in percentage terms. At the other end, seventeen states and the District of Columbia lost population. That's the most states to shrink in a single year since 1945. California lost about one hundred and twenty-nine thousand people, New York about forty-eight thousand and Illinois about twenty-nine thousand. Part of that is people moving within the country, from the expensive West and Northeast to the cheaper South and Midwest. And if those trends hold, it points to more seats in Congress shifting south after the 2030 census."
+  ],
+  [
+   "A",
+   "This is obviously tied up with the administration's immigration policy. How are the two sides reading it?"
+  ],
+  [
+   "B",
+   "Very differently. The White House called it, quote, a massive win for American workers and families. A spokeswoman, Lauren Bis, said deportations are lowering rents and raising wages. Many economists are more worried. Tara Watson at the Brookings Institution projects that the population could actually fall by about one point seven million by 2029, which she says would mean slower economic growth and more strain on Social Security and Medicare, because there'd be fewer working-age people paying in. David Bier at the libertarian Cato Institute said a smaller population means a less powerful and less prosperous country. One caveat worth adding: everyone agrees the data is shakier than usual. Watson said researchers and the bureau alike are relying on educated guesses. And the Census Bureau's own projection is that net migration will be even lower next year."
+  ],
+  [
+   "A",
+   "Does that help explain the jobs numbers? Because the economy lost jobs in November, and yet unemployment is only four per cent, which sounds contradictory."
+  ],
+  [
+   "B",
+   "It's a big part of the puzzle. Employers shed about six thousand jobs in November, and the unemployment rate was four per cent. When the labour force stops growing, you need far fewer new jobs each month to keep unemployment steady. Not long ago, economists reckoned the economy needed something like a hundred thousand or more new jobs a month just to keep up. With almost no immigration, that break-even number is much lower. So a weak jobs report doesn't necessarily mean rising unemployment. It may just mean fewer workers."
+  ],
+  [
+   "A",
+   "Which is the first time a demographic statistic has made me feel better about my own career prospects. Right, on to chips. Yesterday we told you that chip stocks had their best two days since 2002 on reports that the president was willing to sell more advanced chips to China. This week we saw the other side of that coin. On Thursday, the Commerce Secretary, Howard Lutnick, went before the Senate Banking Committee, and it did not go gently. Maura, set the scene."
+  ],
+  [
+   "B",
+   "So the background is what's become known in Washington as the Nvidia scandal. The allegation is that some of Nvidia's most powerful artificial intelligence chips reached China despite American export controls, through smuggling and, critics say, lax enforcement. At the centre of it is a Singapore-based data-centre company called Megaspeed, which is under investigation for diverting chips to China. Megaspeed denies wrongdoing. Nvidia itself put Megaspeed on an internal do-not-sell list back in June 2025. But the Commerce Department only added it to the government's official blacklist, the entity list, last month, roughly eighteen months later. There's also a personal dimension. Nvidia's chief executive, Jensen Huang, briefly stepped down in November after admitting an affair with a former Megaspeed executive, who American officials say has had contact with Chinese intelligence. The board reinstated him eleven days later. And on Thursday, Lutnick became the first Trump administration official to answer questions about all this under oath. He was in the chair for more than three hours."
+  ],
+  [
+   "A",
+   "And the questions came from both sides?"
+  ],
+  [
+   "B",
+   "That was the striking thing. The committee's Republican chairman, Tim Scott, dismissed Nvidia's internal list as, in his words, non-public and non-enforced. Thom Tillis wanted to know who was responsible for the delay. John Kennedy of Louisiana told Lutnick he was hurting the president. Dave McCormick of Pennsylvania asked whether Lutnick's sons, who run the investment firm Cantor Fitzgerald, had benefited. On the Democratic side, Elizabeth Warren called it a massive scandal, and Andy Kim of New Jersey called for Lutnick to resign. Lutnick's defence was that Nvidia's private list and the government's public one were effectively the same. The only difference, he said, is one is public and one is private. He put the delay down to the administration's trade team, naming the Treasury Secretary, Scott Bessent, and the Trade Representative, Jamieson Greer, who he said were trying to keep relations with China stable. And on the question of his family, he said, no, no, no, stop quoting fake news. Cantor Fitzgerald says he holds no stake and is fully divested. The White House says the president maintains complete confidence in him."
+  ],
+  [
+   "A",
+   "Where does it go from here? And what does it mean for Nvidia's business, which, given my pension, I follow with a certain anxiety?"
+  ],
+  [
+   "B",
+   "A few threads. Commerce has approved licences for Nvidia to sell its H two hundred chips to Chinese customers, with strict limits on how they're used, and Lutnick said Jensen Huang had texted him that those restrictions cost Nvidia forty billion dollars in sales. Lutnick also previewed a new rule, which he expects within about a month, requiring chipmakers to build in software that works rather like a GPS tracker and can disable a chip if it's detected in China. He said he expects the former Megaspeed executive and an associate to be indicted, as he put it, very, very soon, although the Attorney General, Todd Blanche, said he didn't know the basis for that claim. Chairman Scott wants Bessent and Greer to testify, along with Nvidia's board. And remember, Democrats take control of the Senate in January, and Senator Warren is the committee's senior Democrat. So I would not bet on this being the last hearing."
+  ],
+  [
+   "A",
+   "A chip that phones home if it ends up in the wrong country. I'd like that technology for my reading glasses. Now, staying with technology, but in a less glamorous corner, a wave of cyberattacks has been hitting state governments. Maura, what's been going on?"
+  ],
+  [
+   "B",
+   "Since the fourth of December, attackers have been going after state unemployment insurance systems, the websites people use to claim jobless benefits. An official told the Associated Press that at least seventeen states have been affected. Portals were taken down or restricted in Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin. The patterns states reported include claims filed in the names of people who've died, and unusual changes to claimants' email addresses and bank details, which is how you'd redirect someone's benefits. In South Carolina, someone got into an employer tax system and accessed names, partial Social Security numbers and wage information for about two thousand four hundred people. Separately, several states, including Arizona, Colorado, Illinois and Michigan, had payment outages tied to CGI, a Montreal-based technology firm that runs systems for a number of states. Investigators believe the attacks were assisted by artificial intelligence tools. On the eleventh, Maryland's governor, Wes Moore, declared a state of emergency, the first governor to do so over these attacks, which lets him bring in National Guard cyber specialists. The next day the Social Security Administration cut its computer links with state unemployment systems as a precaution. The Labor Department is leading a criminal investigation, and the president has directed that states receiving certain federal grants must follow basic cybersecurity rules, and ordered a security review across federal agencies."
+  ],
+  [
+   "A",
+   "And in Canada, the response sounded almost like wartime advice."
+  ],
+  [
+   "B",
+   "It did rather. This week, the Canadian Centre for Cyber Security published a threat assessment warning that hostile states, including China and Russia, are preparing offensive online operations, and in some cases are, quote, actively pre-positioning inside Western systems. It named water, electricity, fuel, communications and transport as high-value targets, and said this activity will very likely harm Canada's security and prosperity over the next two years. Alongside that, the government advised Canadians to keep some cash at home, including small bills, and to keep essential records on paper or offline. There's been a serious breach closer to home, too. Ottawa says a break-in at the foreign ministry's export control system affected about four thousand six hundred people and organisations, and involved around one hundred and twenty-five thousand documents. Prime Minister Mark Carney said the scale of attacks had gone up, in his words, probably another tenfold in the last few months. Not everyone was impressed. One cybersecurity expert, Steven Lachance, said the plan doesn't go far enough, and called the advice to write passwords down archaic. And Carney raised a few eyebrows at his year-end news conference by saying China is less of a cyber threat to Canada than Russia, Iran or North Korea, because, as he put it, with those three there is no dialogue and no leverage."
+  ],
+  [
+   "A",
+   "As a man whose passwords are mostly variations on the same football team, I feel personally attacked. Dad, I'm told a little cash in the biscuit tin is now official government policy, at least in Canada. Let's go south to Mexico, where the central bank met on Thursday for the last time this year."
+  ],
+  [
+   "B",
+   "Yes, the Bank of Mexico, or Banxico, held its main interest rate at six and a quarter per cent, and said it plans to keep it there for, quote, a prolonged period. That follows a quarter-point cut in November. The vote was four to one. The dissenter, Deputy Governor Jonathan Heath, wanted a rate rise. The majority argued that inflation is still coming down underneath, and that November's rise was driven by a handful of volatile items rather than broad price pressure. But tellingly, the bank raised its inflation forecasts. It now expects inflation to average four per cent in the final quarter of this year, up from three point seven, and three point eight per cent in the first quarter of next year. It still says it'll get back to its three per cent target by the end of 2027. There's a personnel twist, too. That was Heath's last meeting. His term ends on the thirty-first of December, and he's been the board's most consistent voice for caution on inflation. President Sheinbaum said on Thursday she hasn't chosen a successor yet, and wasn't sure there'd be time before the year ends."
+  ],
+  [
+   "A",
+   "Here's what I'd ask if I were an investor, Dad. The Fed is raising rates and Banxico has stopped cutting. Doesn't that narrow the gap that's made the peso so attractive?"
+  ],
+  [
+   "B",
+   "Exactly right. The Fed's range is now four to four and a quarter per cent, so the gap with Mexico is roughly two percentage points, much narrower than it's been in recent years. Investors have long borrowed cheaply elsewhere to buy higher-yielding pesos, and a smaller gap makes that trade less rewarding. The peso was trading at just under twenty to the dollar after the decision. Economists at BBVA expect the Fed to raise rates again in January, which would narrow the gap to about one and three quarter points. Their view is that Banxico holds at six and a quarter right through 2027, and they don't rule out that it may even have to reverse November's cut if things get tougher."
+  ],
+  [
+   "A",
+   "Let's head north. Mark Carney gave his year-end news conference this week, and hanging over everything is a date: the first of January."
+  ],
+  [
+   "B",
+   "Right. Back on the twenty-fourth of August, President Trump said tariffs on Canadian-built cars, trucks, auto parts and steel would rise to fifty per cent on the first of January. Today, Canadian cars face twenty-five per cent and steel and aluminium fifty. As of this week, no executive order had actually been signed. Canada's trade minister, Dominic LeBlanc, held what were described as in-depth talks with Jamieson Greer on Tuesday, with more planned. Carney's message hasn't changed: he says he won't rush into a bad deal, and he calls autos one of the most challenging issues in the negotiations. It matters a lot to Ontario. Canada's vehicle production has already fallen from more than two and a half million a year in 2001 to about one point three million in 2024."
+  ],
+  [
+   "A",
+   "And on a more cheerful note for Canada, and one I suspect Dad will enjoy, there's been a burst of activity in mining and materials."
+  ],
+  [
+   "B",
+   "There has. This week, the natural resources minister, Tim Hodgson, announced thirty-five new partnerships and investments that Ottawa says unlock about fifteen point seven billion dollars of critical minerals projects. It's the fourth round under an alliance the G7 launched last year, and the running total is now one hundred and four agreements with twenty countries. Among them: financing for Generation Mining's Marathon copper and palladium project in northern Ontario, backed by Export Development Canada, commercial banks and two federal funds. A plan by Canada Nickel and Swiss Steel Group to make up to a million tonnes a year of low-carbon steel products from 2030. A deal for South Korea's LG Energy Solution to buy two hundred and forty thousand tonnes of lithium concentrate from Quebec over three years. Money towards a tungsten mine on the Yukon border. And funding for a British Columbia company that recovers battery materials from recycling. Separately, Defense Metals, which is developing the Wicheeda rare earths deposit in British Columbia, said it will put its processing and separation plant in Alberta's Industrial Heartland, north-east of Edmonton, and make magnet-grade neodymium and praseodymium oxide. Europe has just named it a strategic project. The European Commission says Europe currently relies on a single country for eighty-eight per cent of its rare earth imports and ninety-two per cent of its permanent magnets."
+  ],
+  [
+   "A",
+   "And I gather from my father, who has explained this to me more than once over Christmas dinner, that digging the stuff up is the easy bit."
+  ],
+  [
+   "B",
+   "He's quite right. The rare earths are chemically very similar to one another, so separating them means running the material through a great many stages of solvent extraction, each one nudging the mixture a little purer. It's slow, it's capital-intensive and it produces a lot of waste that has to be handled carefully. That's the step where China built its dominance, and it's why a separation plant in Alberta is, in some ways, a bigger deal than another mine."
+  ],
+  [
+   "A",
+   "Time for some quick hits. Maura, Nike reported on Thursday, and it was not a triumphant lap."
+  ],
+  [
+   "B",
+   "No. For the three months to the end of November, revenue fell eleven per cent, to eleven billion dollars, and net income fell thirty-one per cent, to five hundred and forty-three million. Sales fell in all four of its regions. Greater China was the worst, down twenty-nine per cent, and North America fell eight per cent. The one bright spot was gross margin, which edged up to forty point eight per cent, helped partly by lower tariff costs in North America. The chief executive, Elliott Hill, said the turnaround is making progress but that it will take time for that progress to show up in the overall results. The shares slipped about two per cent in after-hours trading. They're now roughly half the sixty-eight dollars they reached in February."
+  ],
+  [
+   "A",
+   "Some genuinely good news, though, for anyone driving to see family this week."
+  ],
+  [
+   "B",
+   "Yes. Petrol, or as we say here, gas, is getting cheaper. AAA's national average was about three dollars thirty-five a gallon on Saturday, down from almost four dollars in mid-November. It's still higher than a year ago, when it was under three dollars, but it's moving the right way. Behind that, Brent crude has fallen to around eighty-four dollars a barrel this month, a four-month low and well below the hundred and seventeen it hit at the end of October, as traders price in a glut of oil next year and hopes of calmer waters in the Gulf. You could see it in the shops, too. Retail sales were flat in November, but that's largely because spending at gas stations fell more than five per cent. Strip out cars and fuel, and sales rose zero point seven per cent, which is a solid start to the holiday season."
+  ],
+  [
+   "A",
+   "And finally, a court case that seems determined not to happen."
+  ],
+  [
+   "B",
+   "On Monday, a federal judge in Washington, Trevor McFadden, who was appointed by President Trump, threw out the Justice Department's latest case against the former FBI director, James Comey. Comey had been accused of encouraging the disclosure of classified information to a New York Times reporter in 2016. The problem was timing. The ten-year statute of limitations had run out, so prosecutors filed what's called a criminal information instead of getting a grand jury indictment. The judge called that, quote, a legal nullity. He did say it doesn't stop a grand jury investigating. Comey's lawyer, Patrick Fitzgerald, said the case never should have been brought. The Justice Department pointed out the judge hadn't ruled on the merits, and said, simply, onward. The president said they don't get equal justice in Washington. It's the second case against Comey to be thrown out, after an earlier one collapsed because the prosecutor was found to have been unlawfully appointed. A third, separate case is still pending."
+  ],
+  [
+   "A",
+   "Which brings us to the mailbag. I'm told it is, at present, entirely empty, which is fair enough, Dad, since we only told you about it yesterday. So, once more: if something in the news has puzzled, intrigued or annoyed you, send me an email with the words Jeff Question in the subject line, and we'll answer it on air the following Saturday. Rare earth separation chemistry is, apparently, fair game. Maura will take that one."
+  ],
+  [
+   "B",
+   "I'll be reading up. Thank you, Chris, and merry Christmas."
+  ],
+  [
+   "A",
+   "Merry Christmas, Maura. And that's it for the bonus edition of The Weekly Weeks. Next Saturday is Boxing Day, and we'll have a special: a brisk look back at North America's 2026, from the midterms to the rate rises, and what to watch in 2027, with a new Congress, that January tariff deadline, and a few new faces at the central banks. Dad, thank you for listening, twice in two days, which is above and beyond. Verdict? Pretty good? I'll take pretty good. Have a very happy Christmas."
+  ]
+ ],
+ "voices": {
+  "A": {
+   "name": "Chris",
+   "voice_id": "c6a04682fa8f4cd0a66bad2aeea4e630"
+  },
+  "B": {
+   "name": "Maura",
+   "voice_id": "5e8d90356fd9437fbd62799b75863958"
+  }
+ }
+}
