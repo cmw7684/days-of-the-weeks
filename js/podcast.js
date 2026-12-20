@@ -33,17 +33,28 @@ async function relay(q) {
   return r.ok && String(j.success) === 'true';
 }
 
-export async function flushQuestions() {
-  const s = store.get();
-  const queue = s.askQueue || [];
-  if (!queue.length || !navigator.onLine) return 0;
-  const left = [];
+// Only one send runs at a time, and each question leaves the queue the moment it's
+// accepted, so a question can never be emailed twice.
+let flushing = null;
+export function flushQuestions() {
+  if (!flushing) flushing = sendQueued().finally(() => { flushing = null; });
+  return flushing;
+}
+
+async function sendQueued() {
+  if (!navigator.onLine) return 0;
   let sent = 0;
-  for (const q of queue) {
-    try { if (await relay(q)) { sent++; (s.asked ??= []).push(Date.now()); } else left.push(q); }
-    catch { left.push(q); }
+  const s = store.get();
+  for (const q of [...(s.askQueue || [])]) {
+    q.id ??= `${q.at}-${Math.random().toString(36).slice(2, 8)}`;
+    s.sentIds ??= [];
+    let ok = s.sentIds.includes(q.id);
+    if (!ok) { try { ok = await relay(q); } catch { ok = false; } }
+    if (!ok) continue;
+    s.askQueue = (s.askQueue || []).filter(x => x !== q && x.id !== q.id);
+    if (!s.sentIds.includes(q.id)) { s.sentIds = [...s.sentIds, q.id].slice(-50); (s.asked ??= []).push(Date.now()); sent++; }
+    store.save();
   }
-  s.askQueue = left; store.save();
   return sent;
 }
 
@@ -65,7 +76,7 @@ export function bindAsk(root) {
   btn.onclick = async () => {
     const text = ta.value.trim();
     if (!text) { ta.focus(); toast('Type or say your question first'); return; }
-    (s.askQueue ??= []).push({ text, from: s.player || 'D-Man', at: Date.now() });
+    (s.askQueue ??= []).push({ id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, text, from: s.player || 'D-Man', at: Date.now() });
     s.askDraft = ''; ta.value = ''; store.save();
     btn.disabled = true; btn.textContent = 'Sending…';
     const sent = await flushQuestions();

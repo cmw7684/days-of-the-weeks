@@ -406,14 +406,12 @@ $('#brand').onclick = () => {
   gameId = null; go('');
 };
 $('#settingsBtn').onclick = () => go('settings');
-addEventListener('hashchange', () => { if (handleIncoming() !== 'hold') route();
-// Send any questions that were saved while offline.
-flushQuestions().catch(() => {});
-addEventListener('online', () => flushQuestions().catch(() => {})); });
+addEventListener('hashchange', () => { if (handleIncoming() !== 'hold') route(); });
 if (handleIncoming() !== 'hold') route();
 // Send any questions that were saved while offline.
 flushQuestions().catch(() => {});
 addEventListener('online', () => flushQuestions().catch(() => {}));
+document.addEventListener('visibilitychange', () => { if (!document.hidden) flushQuestions().catch(() => {}); });
 
 if ('serviceWorker' in navigator && location.protocol === 'https:' && !location.hostname.endsWith('claude.ai') && !location.hostname.includes('claudeusercontent')) {
   navigator.serviceWorker.register('sw.js').catch(() => { /* fine without it */ });
