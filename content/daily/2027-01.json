@@ -1,0 +1,159 @@
+{
+ "days": {
+  "2027-01-01": {
+   "title": "Happy New Year!",
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "What is the deepest lake in the world?",
+     "a": "Lake Baikal",
+     "s": "In Siberia, about 1,640 metres deep. It holds roughly a fifth of the world's unfrozen fresh surface water."
+    },
+    {
+     "c": "ent",
+     "q": "Who founded and led Earth, Wind & Fire?",
+     "a": "Maurice White",
+     "s": "He named the band after the elements in his star sign chart: Sagittarius, a fire sign, with air and earth influences."
+    },
+    {
+     "c": "his",
+     "q": "In 1066, which battle came first: Stamford Bridge or Hastings?",
+     "a": "Stamford Bridge",
+     "s": "On 25 September, Harold II beat Harald Hardrada in Yorkshire. Then he marched south and lost at Hastings on 14 October."
+    },
+    {
+     "c": "art",
+     "q": "Who wrote \"One Hundred Years of Solitude\"?",
+     "a": "Gabriel García Márquez",
+     "s": "The Colombian author published it in 1967 and won the Nobel Prize in 1982."
+    },
+    {
+     "c": "sci",
+     "q": "Which is the most electronegative element?",
+     "a": "Fluorine",
+     "s": "It sits top of the Pauling scale at 3.98, so it pulls electrons harder than anything else."
+    },
+    {
+     "c": "spo",
+     "q": "Who kicked the drop goal that won the 1995 Rugby World Cup final?",
+     "a": "Joel Stransky",
+     "s": "In extra time at Ellis Park, for a 15–12 win over the All Blacks."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Leftover New Year's Day headache",
+     "e": "(8)",
+     "a": "HANGOVER",
+     "d": "New Year's Day headache",
+     "x": "A double definition: a hangover is also something left over from before."
+    },
+    {
+     "clue": "Book, tin and ring make Vesuvius, for one",
+     "e": "(7)",
+     "a": "VOLCANO",
+     "d": "Vesuvius, for one",
+     "x": "VOL (book, as in volume) + CAN (tin) + O (ring)."
+    },
+    {
+     "clue": "Established railway metalworks",
+     "e": "(7)",
+     "a": "FOUNDRY",
+     "d": "metalworks",
+     "x": "FOUND (established) + RY (railway)."
+    },
+    {
+     "clue": "Old friend leads to deadlock",
+     "e": "(9)",
+     "a": "STALEMATE",
+     "d": "deadlock",
+     "x": "STALE (old) + MATE (friend)."
+    },
+    {
+     "clue": "Former prairie? Make it clear",
+     "e": "(7)",
+     "a": "EXPLAIN",
+     "d": "Make it clear",
+     "x": "EX (former) + PLAIN (prairie)."
+    }
+   ]
+  },
+  "2027-01-02": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Counting its overseas territories, which country has the most time zones?",
+     "a": "France",
+     "s": "Twelve, thanks to places like French Polynesia and Réunion. The USA and Russia have eleven each."
+    },
+    {
+     "c": "ent",
+     "q": "On which Frank Zappa album does \"Peaches en Regalia\" appear?",
+     "a": "Hot Rats",
+     "s": "Released in 1969, Zappa recorded it just after breaking up the original Mothers of Invention."
+    },
+    {
+     "c": "his",
+     "q": "Mansa Musa, perhaps the richest person in history, ruled which empire?",
+     "a": "The Mali Empire",
+     "s": "His pilgrimage to Mecca in 1324 handed out so much gold that its price in Cairo dropped for years."
+    },
+    {
+     "c": "art",
+     "q": "Who painted \"The Garden of Earthly Delights\"?",
+     "a": "Hieronymus Bosch",
+     "s": "The Dutch painter completed this three-panel work around 1500. It's now in the Prado in Madrid."
+    },
+    {
+     "c": "sci",
+     "q": "What is the half-life of carbon-14, to the nearest thousand years?",
+     "a": "About 6,000 years (5,730)",
+     "s": "That's why radiocarbon dating works on things up to about 50,000 years old."
+    },
+    {
+     "c": "spo",
+     "q": "Which golfer won the Open Championship a record six times?",
+     "a": "Harry Vardon",
+     "s": "The Jersey-born golfer won between 1896 and 1914. The \"Vardon grip\" most golfers use is named after him."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Stripe end crafted for a head of state",
+     "e": "(9)",
+     "a": "PRESIDENT",
+     "d": "head of state",
+     "x": "An anagram (\"crafted\") of STRIPE END."
+    },
+    {
+     "clue": "Twisting hairs into a chronicler of the past",
+     "e": "(9)",
+     "a": "HISTORIAN",
+     "d": "chronicler of the past",
+     "x": "An anagram (\"twisting\") of HAIRS INTO."
+    },
+    {
+     "clue": "Moon starer could be one studying the heavens",
+     "e": "(10)",
+     "a": "ASTRONOMER",
+     "d": "one studying the heavens",
+     "x": "An anagram (\"could be\") of MOON STARER."
+    },
+    {
+     "clue": "Admire an awful sauce to soak meat in",
+     "e": "(8)",
+     "a": "MARINADE",
+     "d": "sauce to soak meat in",
+     "x": "An anagram (\"awful\") of ADMIRE AN."
+    },
+    {
+     "clue": "Love right country, love Florida city",
+     "e": "(7)",
+     "a": "ORLANDO",
+     "d": "Florida city",
+     "x": "O (love, as in tennis) + R (right) + LAND (country) + O (love)."
+    }
+   ]
+  }
+ }
+}

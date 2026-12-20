@@ -1,0 +1,931 @@
+{
+ "days": {
+  "2026-12-20": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Which is the only country with a coastline on both the Atlantic and Indian Oceans?",
+     "a": "South Africa",
+     "s": "The two oceans officially meet at Cape Agulhas, the southernmost tip of Africa, not at the Cape of Good Hope as many think."
+    },
+    {
+     "c": "ent",
+     "q": "Steely Dan took their name from a device in which novel?",
+     "a": "\"Naked Lunch\" by William S. Burroughs",
+     "s": "Walter Becker and Donald Fagen borrowed it from the 1959 novel. We'll leave the details of the device there."
+    },
+    {
+     "c": "his",
+     "q": "Which 1494 treaty divided newly discovered lands outside Europe between Spain and Portugal?",
+     "a": "The Treaty of Tordesillas",
+     "s": "The line ran about 370 leagues west of the Cape Verde islands, which is why Brazil speaks Portuguese."
+    },
+    {
+     "c": "art",
+     "q": "Who wrote the novel \"Things Fall Apart\"?",
+     "a": "Chinua Achebe",
+     "s": "The Nigerian author published it in 1958. The title comes from W. B. Yeats's poem \"The Second Coming\"."
+    },
+    {
+     "c": "sci",
+     "q": "Which element has the chemical symbol W?",
+     "a": "Tungsten",
+     "s": "The W comes from its other name, wolfram. It has the highest melting point of any metal, about 3,422°C."
+    },
+    {
+     "c": "spo",
+     "q": "Which cricketer was the first to score 10,000 Test runs?",
+     "a": "Sunil Gavaskar",
+     "s": "The Indian opener reached the milestone in 1987 against Pakistan in Ahmedabad."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Map at sea for Florida city",
+     "e": "(5)",
+     "a": "TAMPA",
+     "d": "Florida city",
+     "x": "An anagram (\"at sea\") of MAP AT."
+    },
+    {
+     "clue": "Say Florida, for example",
+     "e": "(5)",
+     "a": "STATE",
+     "d": "Florida, for example",
+     "x": "A double definition: to \"say\" is to STATE, and Florida is a STATE."
+    },
+    {
+     "clue": "Pepper summer, perhaps",
+     "e": "(6)",
+     "a": "SEASON",
+     "d": "summer, perhaps",
+     "x": "A double definition: to pepper (food) is to SEASON, and summer is a SEASON."
+    },
+    {
+     "clue": "Stressed when brought back for afters",
+     "e": "(8)",
+     "a": "DESSERTS",
+     "d": "afters",
+     "x": "STRESSED written backwards."
+    },
+    {
+     "clue": "Pink wader burning love",
+     "e": "(8)",
+     "a": "FLAMINGO",
+     "d": "Pink wader",
+     "x": "FLAMING (burning) + O (love, as in a nil score)."
+    }
+   ]
+  },
+  "2026-12-21": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Which country has the longest coastline in the world?",
+     "a": "Canada",
+     "s": "Over 200,000 km, counting its thousands of Arctic islands. That's several times more than any other country."
+    },
+    {
+     "c": "ent",
+     "q": "Who composed the scores for \"The Good, the Bad and the Ugly\" and \"Once Upon a Time in the West\"?",
+     "a": "Ennio Morricone",
+     "s": "He scored more than 400 films and finally won a competitive Oscar in 2016, for Tarantino's \"The Hateful Eight\"."
+    },
+    {
+     "c": "his",
+     "q": "Who was the Apollo 11 astronaut who stayed in lunar orbit while the others walked on the Moon?",
+     "a": "Michael Collins",
+     "s": "He piloted the command module Columbia, alone behind the Moon and out of radio contact for about 48 minutes on each orbit."
+    },
+    {
+     "c": "art",
+     "q": "Which Renaissance painter's real name was Alessandro di Mariano Filipepi?",
+     "a": "Sandro Botticelli",
+     "s": "\"Botticelli\" (\"little barrel\") was a nickname taken from his brother. He painted \"The Birth of Venus\"."
+    },
+    {
+     "c": "sci",
+     "q": "What is the most abundant element in the Earth's crust?",
+     "a": "Oxygen",
+     "s": "About 46% by mass, mostly locked up in silicate rocks. Silicon comes second at about 28%."
+    },
+    {
+     "c": "spo",
+     "q": "Before 1992, how many points was a try worth in rugby union?",
+     "a": "Four",
+     "s": "It went from three to four points in 1971, and from four to five in 1992."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Couple's spoken of fruit",
+     "e": "(4)",
+     "a": "PEAR",
+     "d": "fruit",
+     "x": "Sounds like \"pair\" (couple)."
+    },
+    {
+     "clue": "Capital wander, we hear",
+     "e": "(4)",
+     "a": "ROME",
+     "d": "Capital",
+     "x": "Sounds like \"roam\" (wander)."
+    },
+    {
+     "clue": "Lead rats up",
+     "e": "(4)",
+     "a": "STAR",
+     "d": "Lead",
+     "x": "RATS going up (reversed), and the star is the lead in a show."
+    },
+    {
+     "clue": "Scold the motor's favourite",
+     "e": "(6)",
+     "a": "CARPET",
+     "d": "Scold",
+     "x": "CAR (motor) + PET (favourite). To be \"carpeted\" is to be told off by the boss."
+    },
+    {
+     "clue": "Ship's covering of trunk",
+     "e": "(4)",
+     "a": "BARK",
+     "d": "covering of trunk",
+     "x": "A double definition: a bark (or barque) is a sailing ship, and bark covers a tree trunk."
+    }
+   ]
+  },
+  "2026-12-22": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "What is the capital of Morocco?",
+     "a": "Rabat",
+     "s": "Not Casablanca, which is bigger, or Marrakesh, which is more famous."
+    },
+    {
+     "c": "ent",
+     "q": "Which 1960s TV series starred Patrick McGoohan as \"Number Six\", trapped in a mysterious village?",
+     "a": "The Prisoner",
+     "s": "It was filmed at Portmeirion in North Wales, which still celebrates the show."
+    },
+    {
+     "c": "his",
+     "q": "Which of Henry VIII's wives outlived him and later remarried?",
+     "a": "Catherine Parr",
+     "s": "She married Thomas Seymour months after Henry died in 1547. Anne of Cleves also outlived him but never remarried."
+    },
+    {
+     "c": "art",
+     "q": "Who composed the \"Enigma Variations\"?",
+     "a": "Edward Elgar",
+     "s": "Written in 1899, each variation portrays one of his friends. The \"enigma\" itself has never been solved."
+    },
+    {
+     "c": "sci",
+     "q": "What is the smallest bone in the human body?",
+     "a": "The stapes (stirrup)",
+     "s": "It's in the middle ear and is about 3 mm long."
+    },
+    {
+     "c": "spo",
+     "q": "What is the term in golf for three under par on a single hole?",
+     "a": "An albatross",
+     "s": "Americans often call it a double eagle. A condor, four under, is rarer still."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Swimmer gets hotter, if not hot",
+     "e": "(5)",
+     "a": "OTTER",
+     "d": "Swimmer",
+     "x": "HOTTER without H (hot, as on a tap)."
+    },
+    {
+     "clue": "Time each hesitation? She leads class",
+     "e": "(7)",
+     "a": "TEACHER",
+     "d": "She leads class",
+     "x": "T (time) + EACH + ER (hesitation)."
+    },
+    {
+     "clue": "Sir, apparently, after dark",
+     "e": "(6)",
+     "a": "KNIGHT",
+     "d": "Sir",
+     "x": "Sounds like \"night\" (after dark), and a knight is called Sir."
+    },
+    {
+     "clue": "Evil comes back on the air",
+     "e": "(4)",
+     "a": "LIVE",
+     "d": "on the air",
+     "x": "EVIL written backwards."
+    },
+    {
+     "clue": "Kitty game",
+     "e": "(4)",
+     "a": "POOL",
+     "d": "Kitty",
+     "x": "A double definition: a kitty of shared money, and the cue game."
+    }
+   ]
+  },
+  "2026-12-23": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Which purpose-built city replaced Yangon as the capital of Myanmar in the mid-2000s?",
+     "a": "Naypyidaw",
+     "s": "A purpose-built capital known for its enormous, often almost empty, 20-lane highways."
+    },
+    {
+     "c": "ent",
+     "q": "Who directed \"Lawrence of Arabia\" (1962)?",
+     "a": "David Lean",
+     "s": "It won seven Oscars, including Best Picture, and made a star of Peter O'Toole."
+    },
+    {
+     "c": "his",
+     "q": "In which year did the Acts of Union join England and Scotland as Great Britain?",
+     "a": "1707",
+     "s": "The Union with Ireland followed in 1801."
+    },
+    {
+     "c": "art",
+     "q": "Who wrote \"The Master and Margarita\"?",
+     "a": "Mikhail Bulgakov",
+     "s": "Written in secret under Stalin, it wasn't published until 1966-67, more than 25 years after he died."
+    },
+    {
+     "c": "sci",
+     "q": "Why is K the chemical symbol for potassium?",
+     "a": "From \"kalium\"",
+     "s": "The Neo-Latin name comes from the Arabic \"qali\", plant ashes, from which potash was made."
+    },
+    {
+     "c": "spo",
+     "q": "Who was the first batsman to score 400 in a single Test innings?",
+     "a": "Brian Lara",
+     "s": "400 not out against England in Antigua in 2004, beating Matthew Hayden's 380."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Capital spirit, it's said",
+     "e": "(5)",
+     "a": "SEOUL",
+     "d": "Capital",
+     "x": "Sounds like \"soul\" (spirit)."
+    },
+    {
+     "clue": "Tea and a vase: delightful!",
+     "e": "(8)",
+     "a": "CHARMING",
+     "d": "delightful",
+     "x": "CHAR (tea) + MING (vase)."
+    },
+    {
+     "clue": "Scheme with alien, say Jupiter",
+     "e": "(6)",
+     "a": "PLANET",
+     "d": "say Jupiter",
+     "x": "PLAN (scheme) + ET (alien)."
+    },
+    {
+     "clue": "Sign in home news",
+     "e": "(4)",
+     "a": "OMEN",
+     "d": "Sign",
+     "x": "Hidden in \"hOME News\"."
+    },
+    {
+     "clue": "Dud car? Melon rotted",
+     "e": "(5)",
+     "a": "LEMON",
+     "d": "Dud car",
+     "x": "An anagram (\"rotted\") of MELON. A \"lemon\" is a car that never works properly."
+    }
+   ]
+  },
+  "2026-12-24": {
+   "title": "Christmas Eve",
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Through how many countries does the River Danube flow?",
+     "a": "10",
+     "s": "Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine. More than any other river."
+    },
+    {
+     "c": "ent",
+     "q": "Which was the last album the Beatles recorded together, though not the last released?",
+     "a": "Abbey Road",
+     "s": "Recorded in 1969. \"Let It Be\" came out in 1970 but was mostly recorded earlier."
+    },
+    {
+     "c": "his",
+     "q": "Who was the British Prime Minister when the First World War began?",
+     "a": "H. H. Asquith",
+     "s": "He led the country from 1908 until December 1916, when David Lloyd George replaced him."
+    },
+    {
+     "c": "art",
+     "q": "Which Spanish painter created \"The Third of May 1808\"?",
+     "a": "Francisco Goya",
+     "s": "It shows French troops executing Spanish civilians after the uprising in Madrid."
+    },
+    {
+     "c": "sci",
+     "q": "Roughly how fast does light travel in a vacuum, in kilometres per second?",
+     "a": "About 300,000 km/s",
+     "s": "Exactly 299,792.458 km/s. Light from the Sun takes about 8 minutes 20 seconds to reach us."
+    },
+    {
+     "c": "spo",
+     "q": "Who were Roger Bannister's two pacemakers in the first sub-four-minute mile?",
+     "a": "Chris Brasher and Chris Chataway",
+     "s": "Brasher led the first two laps, Chataway the third. Bannister ran 3:59.4 at Iffley Road, Oxford, in 1954."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Small worker with a bearded visitor",
+     "e": "(5)",
+     "a": "SANTA",
+     "d": "bearded visitor",
+     "x": "S (small) + ANT (worker) + A."
+    },
+    {
+     "clue": "Supply in good Christmas present holder",
+     "e": "(8)",
+     "a": "STOCKING",
+     "d": "Christmas present holder",
+     "x": "STOCK (supply) + IN + G (good)."
+    },
+    {
+     "clue": "Silent, unusually, for a festive decoration",
+     "e": "(6)",
+     "a": "TINSEL",
+     "d": "festive decoration",
+     "x": "An anagram (\"unusually\") of SILENT."
+    },
+    {
+     "clue": "Son and northern town make Santa's transport",
+     "e": "(6)",
+     "a": "SLEIGH",
+     "d": "Santa's transport",
+     "x": "S (son) + LEIGH (a town near Manchester)."
+    },
+    {
+     "clue": "Fog allowed old English plant to kiss under",
+     "e": "(9)",
+     "a": "MISTLETOE",
+     "d": "plant to kiss under",
+     "x": "MIST (fog) + LET (allowed) + OE (Old English)."
+    }
+   ]
+  },
+  "2026-12-25": {
+   "title": "Happy Christmas! Today it's a Christmas Cracker round",
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "St Nicholas, the original Santa Claus, was a bishop in which modern-day country?",
+     "a": "Turkey",
+     "s": "He was Bishop of Myra, in what is now southern Turkey, in the 4th century."
+    },
+    {
+     "c": "ent",
+     "q": "Who directed \"It's a Wonderful Life\" (1946)?",
+     "a": "Frank Capra",
+     "s": "It flopped at first and became a Christmas classic through TV repeats in the 1970s."
+    },
+    {
+     "c": "his",
+     "q": "In which year was the first commercial Christmas card produced?",
+     "a": "1843",
+     "s": "Sir Henry Cole commissioned it and John Callcott Horsley drew it. \"A Christmas Carol\" came out the same year."
+    },
+    {
+     "c": "art",
+     "q": "In \"A Christmas Carol\", what is the name of Scrooge's nephew, who invites him to Christmas dinner?",
+     "a": "Fred",
+     "s": "He's the son of Scrooge's late sister Fan."
+    },
+    {
+     "c": "sci",
+     "q": "Which pigments give poinsettia leaves their Christmas red?",
+     "a": "Anthocyanins",
+     "s": "The red parts are leaves called bracts, not petals. The actual flowers are the small yellow buds in the middle."
+    },
+    {
+     "c": "spo",
+     "q": "At which ground is cricket's Boxing Day Test traditionally played?",
+     "a": "The Melbourne Cricket Ground (MCG)",
+     "s": "The MCG holds about 100,000 people and hosts a Test starting on 26 December most years."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Role on a hill crest for a bird in a pear tree",
+     "e": "(9)",
+     "a": "PARTRIDGE",
+     "d": "bird in a pear tree",
+     "x": "PART (role) + RIDGE (hill crest)."
+    },
+    {
+     "clue": "Corals shifted, sung at Christmas",
+     "e": "(6)",
+     "a": "CAROLS",
+     "d": "sung at Christmas",
+     "x": "An anagram (\"shifted\") of CORALS."
+    },
+    {
+     "clue": "Fish wrongly for something on top of the tree",
+     "e": "(5)",
+     "a": "ANGEL",
+     "d": "something on top of the tree",
+     "x": "An anagram (\"wrongly\") of ANGLE (fish)."
+    },
+    {
+     "clue": "Man's now built a winter figure",
+     "e": "(7)",
+     "a": "SNOWMAN",
+     "d": "winter figure",
+     "x": "An anagram (\"built\") of MAN'S NOW."
+    },
+    {
+     "clue": "Christmas bang? A real beauty!",
+     "e": "(7)",
+     "a": "CRACKER",
+     "d": "Christmas bang",
+     "x": "A double definition: a Christmas cracker, and \"a cracker\" meaning a real beauty."
+    }
+   ]
+  },
+  "2026-12-26": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "What is the capital of Burkina Faso?",
+     "a": "Ouagadougou",
+     "s": "Pronounced \"wah-gah-DOO-goo\". The country was called Upper Volta until 1984."
+    },
+    {
+     "c": "ent",
+     "q": "What was the title of Steely Dan's 1972 debut album?",
+     "a": "Can't Buy a Thrill",
+     "s": "It included \"Do It Again\" and \"Reelin' in the Years\"."
+    },
+    {
+     "c": "his",
+     "q": "The Peace of Westphalia in 1648 ended which long European war?",
+     "a": "The Thirty Years' War",
+     "s": "It also ended the Eighty Years' War between Spain and the Dutch Republic."
+    },
+    {
+     "c": "art",
+     "q": "Who composed the opera \"The Rake's Progress\" (1951)?",
+     "a": "Igor Stravinsky",
+     "s": "Inspired by Hogarth's paintings, with a libretto by W. H. Auden and Chester Kallman."
+    },
+    {
+     "c": "sci",
+     "q": "What is Avogadro's number, to three significant figures?",
+     "a": "6.02 × 10²³",
+     "s": "The number of particles in one mole of a substance. It is now defined as exactly 6.02214076 × 10²³."
+    },
+    {
+     "c": "spo",
+     "q": "Who captained New Zealand to victory in the first Rugby World Cup in 1987?",
+     "a": "David Kirk",
+     "s": "A scrum-half and later a Rhodes Scholar. He took over after Andy Dalton was injured before the tournament."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Leap and book, short of a ring, for a South African player",
+     "e": "(9)",
+     "a": "SPRINGBOK",
+     "d": "South African player",
+     "x": "SPRING (leap) + BOOK with one O (ring) taken out."
+    },
+    {
+     "clue": "One hundred, he and the fog produce a scientist",
+     "e": "(7)",
+     "a": "CHEMIST",
+     "d": "scientist",
+     "x": "C (Roman 100) + HE + MIST (fog)."
+    },
+    {
+     "clue": "Plane in US crashed? Florida, for example",
+     "e": "(9)",
+     "a": "PENINSULA",
+     "d": "Florida, for example",
+     "x": "An anagram (\"crashed\") of PLANE IN US."
+    },
+    {
+     "clue": "Paper river? It's a tall bloom",
+     "e": "(9)",
+     "a": "SUNFLOWER",
+     "d": "tall bloom",
+     "x": "The SUN (newspaper) + FLOWER, a crossword favourite for \"river\" (something that flows)."
+    },
+    {
+     "clue": "Reaction speeder in salty cat cocktail",
+     "e": "(8)",
+     "a": "CATALYST",
+     "d": "Reaction speeder",
+     "x": "An anagram (\"cocktail\") of SALTY CAT."
+    }
+   ]
+  },
+  "2026-12-27": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Lake Victoria is shared by Uganda, Kenya and which other country?",
+     "a": "Tanzania",
+     "s": "Tanzania holds the biggest share, about half. The lake is the main reservoir of the White Nile."
+    },
+    {
+     "c": "ent",
+     "q": "Who played Harry Lime in \"The Third Man\" (1949)?",
+     "a": "Orson Welles",
+     "s": "He also wrote his own \"cuckoo clock\" speech about Switzerland."
+    },
+    {
+     "c": "his",
+     "q": "Who was crowned Emperor of the Romans by the Pope on Christmas Day in the year 800?",
+     "a": "Charlemagne",
+     "s": "Pope Leo III crowned him in St Peter's Basilica in Rome."
+    },
+    {
+     "c": "art",
+     "q": "Who painted \"A Bar at the Folies-Bergère\"?",
+     "a": "Édouard Manet",
+     "s": "His last major work, from 1882. The reflection in the mirror behind the barmaid famously doesn't quite add up."
+    },
+    {
+     "c": "sci",
+     "q": "After nitrogen and oxygen, which gas makes up the largest share of Earth's atmosphere?",
+     "a": "Argon",
+     "s": "About 0.93%, more than twenty times as much as carbon dioxide."
+    },
+    {
+     "c": "spo",
+     "q": "In which sport do teams compete for the Sam Maguire Cup?",
+     "a": "Gaelic football",
+     "s": "It goes to the All-Ireland senior football champions. Kerry and Dublin have won it the most."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Bet, losing German, saunter",
+     "e": "(5)",
+     "a": "AMBLE",
+     "d": "saunter",
+     "x": "GAMBLE (bet) without G (German)."
+    },
+    {
+     "clue": "Paper polish? Florida weather!",
+     "e": "(8)",
+     "a": "SUNSHINE",
+     "d": "Florida weather",
+     "x": "The SUN (newspaper) + SHINE (polish)."
+    },
+    {
+     "clue": "Finest holding a creature",
+     "e": "(5)",
+     "a": "BEAST",
+     "d": "creature",
+     "x": "BEST (finest) with A inside."
+    },
+    {
+     "clue": "Game in disarray is a puzzle",
+     "e": "(6)",
+     "a": "ENIGMA",
+     "d": "puzzle",
+     "x": "An anagram (\"in disarray\") of GAME IN."
+    },
+    {
+     "clue": "Listener's home is serious",
+     "e": "(7)",
+     "a": "EARNEST",
+     "d": "serious",
+     "x": "EAR (listener) + NEST (home)."
+    }
+   ]
+  },
+  "2026-12-28": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "What is the capital of Turkey?",
+     "a": "Ankara",
+     "s": "Atatürk chose it in 1923 over Istanbul, partly because it was central and easier to defend."
+    },
+    {
+     "c": "ent",
+     "q": "Freddie Mercury was born in which island territory, now part of Tanzania?",
+     "a": "Zanzibar",
+     "s": "He was born Farrokh Bulsara in 1946 and went to boarding school in India."
+    },
+    {
+     "c": "his",
+     "q": "Which pharaoh's nearly intact tomb did Howard Carter open in 1922?",
+     "a": "Tutankhamun",
+     "s": "Lord Carnarvon funded the dig. His death the next year started the \"curse\" legend."
+    },
+    {
+     "c": "art",
+     "q": "What was Jane Austen's original title for \"Pride and Prejudice\"?",
+     "a": "\"First Impressions\"",
+     "s": "A publisher turned it down unread in 1797. It finally came out in 1813."
+    },
+    {
+     "c": "sci",
+     "q": "What is the largest volcano in the Solar System?",
+     "a": "Olympus Mons, on Mars",
+     "s": "About 22 km high, roughly two and a half times the height of Everest, and as wide as Arizona."
+    },
+    {
+     "c": "spo",
+     "q": "Which golf links is known as \"the Home of Golf\"?",
+     "a": "St Andrews (the Old Course)",
+     "s": "Golf has been played there since the 1400s. In 1764 it cut its round from 22 holes to 18, which became the standard."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Air a new number",
+     "e": "(4)",
+     "a": "ARIA",
+     "d": "number",
+     "x": "An anagram (\"new\") of AIR A. A number is a song."
+    },
+    {
+     "clue": "Stretch to see bird",
+     "e": "(5)",
+     "a": "CRANE",
+     "d": "bird",
+     "x": "A double definition: to crane your neck to see, and the bird."
+    },
+    {
+     "clue": "Bound to be a season",
+     "e": "(6)",
+     "a": "SPRING",
+     "d": "season",
+     "x": "A double definition: to spring is to bound, and spring is a season."
+    },
+    {
+     "clue": "Gasp at woman, a big cat",
+     "e": "(7)",
+     "a": "PANTHER",
+     "d": "big cat",
+     "x": "PANT (gasp) + HER (woman)."
+    },
+    {
+     "clue": "Fellow's appointment gives authority",
+     "e": "(7)",
+     "a": "MANDATE",
+     "d": "authority",
+     "x": "MAN (fellow) + DATE (appointment)."
+    }
+   ]
+  },
+  "2026-12-29": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Which mountain range is traditionally taken as the boundary between Europe and Asia in Russia?",
+     "a": "The Urals",
+     "s": "They run about 2,500 km from the Arctic to Kazakhstan."
+    },
+    {
+     "c": "ent",
+     "q": "What was Louis Armstrong's best-known nickname?",
+     "a": "Satchmo",
+     "s": "Short for \"satchel mouth\". He was also called Pops."
+    },
+    {
+     "c": "his",
+     "q": "From which English port did the Mayflower finally sail in 1620?",
+     "a": "Plymouth",
+     "s": "It had first set out from Southampton with the Speedwell, which kept leaking and was left behind."
+    },
+    {
+     "c": "art",
+     "q": "Whose bronze \"David\" of the 1440s was the first free-standing male nude since antiquity?",
+     "a": "Donatello",
+     "s": "Michelangelo's marble David came about 60 years later."
+    },
+    {
+     "c": "sci",
+     "q": "What is the common name for sodium bicarbonate?",
+     "a": "Baking soda (bicarbonate of soda)",
+     "s": "When it meets acid or heat it gives off carbon dioxide, which makes dough rise."
+    },
+    {
+     "c": "spo",
+     "q": "Who has won the most Wimbledon men's singles titles?",
+     "a": "Roger Federer (8)",
+     "s": "His last came in 2017. Martina Navratilova holds the women's record with nine."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Clever and working in a seaside town",
+     "e": "(8)",
+     "a": "BRIGHTON",
+     "d": "seaside town",
+     "x": "BRIGHT (clever) + ON (working)."
+    },
+    {
+     "clue": "Baker's need sounds like a bloom",
+     "e": "(5)",
+     "a": "FLOUR",
+     "d": "Baker's need",
+     "x": "Sounds like \"flower\" (bloom)."
+    },
+    {
+     "clue": "Coat a in beer measure",
+     "e": "(5)",
+     "a": "PAINT",
+     "d": "Coat",
+     "x": "A inside PINT (beer measure)."
+    },
+    {
+     "clue": "Ocean mount? It's a fish",
+     "e": "(8)",
+     "a": "SEAHORSE",
+     "d": "fish",
+     "x": "SEA (ocean) + HORSE (mount). Yes, a seahorse really is a fish."
+    },
+    {
+     "clue": "Way paddled, we hear",
+     "e": "(4)",
+     "a": "ROAD",
+     "d": "Way",
+     "x": "Sounds like \"rowed\" (paddled)."
+    }
+   ]
+  },
+  "2026-12-30": {
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "What is the capital of Australia's Northern Territory?",
+     "a": "Darwin",
+     "s": "Named after Charles Darwin, whose ship HMS Beagle sailed nearby. It was rebuilt after Cyclone Tracy flattened it on Christmas Day 1974."
+    },
+    {
+     "c": "ent",
+     "q": "Which Motown group started out as The Primettes?",
+     "a": "The Supremes",
+     "s": "Diana Ross, Mary Wilson and Florence Ballard. They had 12 US number ones."
+    },
+    {
+     "c": "his",
+     "q": "Who was the first woman to fly solo across the Atlantic?",
+     "a": "Amelia Earhart",
+     "s": "In 1932, from Newfoundland to a field in Northern Ireland, in about 15 hours."
+    },
+    {
+     "c": "art",
+     "q": "Chopin's heart is kept in a church in which city?",
+     "a": "Warsaw",
+     "s": "In the Holy Cross Church. His sister smuggled it out of Paris, preserved in a jar, after he died in 1849."
+    },
+    {
+     "c": "sci",
+     "q": "From which parent do you inherit your mitochondrial DNA?",
+     "a": "Your mother",
+     "s": "Which lets scientists trace maternal lines back to a \"Mitochondrial Eve\"."
+    },
+    {
+     "c": "spo",
+     "q": "The marathon's odd distance of 26.2 miles was fixed at which Olympic Games?",
+     "a": "London 1908",
+     "s": "The route ran from Windsor Castle to the royal box at White City."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Motor and country make a flower",
+     "e": "(9)",
+     "a": "CARNATION",
+     "d": "flower",
+     "x": "CAR (motor) + NATION (country)."
+    },
+    {
+     "clue": "Bonus drawer pulled out backwards",
+     "e": "(6)",
+     "a": "REWARD",
+     "d": "Bonus",
+     "x": "DRAWER written backwards."
+    },
+    {
+     "clue": "Sore offer",
+     "e": "(6)",
+     "a": "TENDER",
+     "d": "Sore",
+     "x": "A double definition: sore to the touch, and an offer (as in a bid)."
+    },
+    {
+     "clue": "Mark allowed to be red",
+     "e": "(7)",
+     "a": "SCARLET",
+     "d": "red",
+     "x": "SCAR (mark) + LET (allowed)."
+    },
+    {
+     "clue": "Flee from Spain's headland",
+     "e": "(6)",
+     "a": "ESCAPE",
+     "d": "Flee",
+     "x": "ES (Spain's code) + CAPE (headland)."
+    }
+   ]
+  },
+  "2026-12-31": {
+   "title": "New Year's Eve",
+   "trivia": [
+    {
+     "c": "geo",
+     "q": "Which country is first to see in the New Year?",
+     "a": "Kiribati",
+     "s": "Its Line Islands sit at UTC+14, so they reach midnight before anywhere else."
+    },
+    {
+     "c": "ent",
+     "q": "Which band had a 1983 hit with \"New Year's Day\"?",
+     "a": "U2",
+     "s": "From the album \"War\". It was their first UK top-10 single."
+    },
+    {
+     "c": "his",
+     "q": "In which year did Britain switch from the Julian to the Gregorian calendar?",
+     "a": "1752",
+     "s": "Eleven days were dropped: 2 September was followed by 14 September. New Year's Day also moved from 25 March to 1 January."
+    },
+    {
+     "c": "art",
+     "q": "In which year did Robert Burns send \"Auld Lang Syne\" to the Scots Musical Museum?",
+     "a": "1788",
+     "s": "He said he'd taken it down from an old man's singing."
+    },
+    {
+     "c": "sci",
+     "q": "In the Gregorian calendar, will 2100 be a leap year?",
+     "a": "No",
+     "s": "Century years are leap years only if they divide by 400. So 2000 was one, but 2100, 2200 and 2300 won't be."
+    },
+    {
+     "c": "spo",
+     "q": "Which London venue hosts the PDC World Darts Championship over New Year?",
+     "a": "Alexandra Palace",
+     "s": "\"Ally Pally\" has hosted it since 2008."
+    }
+   ],
+   "cryptic": [
+    {
+     "clue": "Sack factory for a midnight display",
+     "e": "(9)",
+     "a": "FIREWORKS",
+     "d": "midnight display",
+     "x": "FIRE (sack) + WORKS (factory)."
+    },
+    {
+     "clue": "Winner and Agnes, losing son, make a festive drink",
+     "e": "(9)",
+     "a": "CHAMPAGNE",
+     "d": "festive drink",
+     "x": "CHAMP (winner) + AGNES without the S (son)."
+    },
+    {
+     "clue": "Evening horse gives a bad dream",
+     "e": "(9)",
+     "a": "NIGHTMARE",
+     "d": "bad dream",
+     "x": "NIGHT (evening) + MARE (horse)."
+    },
+    {
+     "clue": "Celebrity angle on a sea creature",
+     "e": "(8)",
+     "a": "STARFISH",
+     "d": "sea creature",
+     "x": "STAR (celebrity) + FISH (angle, as a verb)."
+    },
+    {
+     "clue": "Stand-in, the French, for a place of worship",
+     "e": "(6)",
+     "a": "TEMPLE",
+     "d": "place of worship",
+     "x": "TEMP (stand-in) + LE (\"the\" in French)."
+    }
+   ]
+  }
+ }
+}

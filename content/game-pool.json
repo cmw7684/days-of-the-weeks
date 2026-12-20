@@ -1,0 +1,994 @@
+[
+ {
+  "id": 1,
+  "c": "geo",
+  "d": 3,
+  "q": "Which country has more natural lakes than any other?",
+  "a": "Canada",
+  "s": "Roughly 60% of all the world's lakes, by most counts."
+ },
+ {
+  "id": 2,
+  "c": "geo",
+  "d": 2,
+  "q": "What is the capital of New Zealand?",
+  "a": "Wellington",
+  "s": "The southernmost capital of any sovereign state."
+ },
+ {
+  "id": 3,
+  "c": "geo",
+  "d": 3,
+  "q": "Which strait separates Spain from Morocco?",
+  "a": "The Strait of Gibraltar",
+  "s": "About 14 km across at its narrowest."
+ },
+ {
+  "id": 4,
+  "c": "geo",
+  "d": 3,
+  "q": "What is the highest mountain in the Alps?",
+  "a": "Mont Blanc",
+  "s": "About 4,800 m, on the French–Italian border."
+ },
+ {
+  "id": 5,
+  "c": "geo",
+  "d": 4,
+  "q": "What is the capital of Zambia?",
+  "a": "Lusaka",
+  "s": "It became the capital of Northern Rhodesia in 1935."
+ },
+ {
+  "id": 6,
+  "c": "geo",
+  "d": 4,
+  "q": "Victoria Falls lies on the Zambezi between Zambia and which other country?",
+  "a": "Zimbabwe",
+  "s": "Locals call it Mosi-oa-Tunya, \"the smoke that thunders\"."
+ },
+ {
+  "id": 7,
+  "c": "geo",
+  "d": 4,
+  "q": "The city of Pune is in which Indian state?",
+  "a": "Maharashtra",
+  "s": "Mumbai is the state capital, about 150 km away."
+ },
+ {
+  "id": 8,
+  "c": "geo",
+  "d": 4,
+  "q": "What is the longest river in Europe?",
+  "a": "The Volga",
+  "s": "About 3,530 km, flowing into the Caspian Sea."
+ },
+ {
+  "id": 9,
+  "c": "geo",
+  "d": 5,
+  "q": "Which South African city is the seat of government (the administrative capital)?",
+  "a": "Pretoria",
+  "s": "Cape Town is the legislative capital and Bloemfontein the judicial one."
+ },
+ {
+  "id": 10,
+  "c": "geo",
+  "d": 5,
+  "q": "What is the capital of Kazakhstan?",
+  "a": "Astana",
+  "s": "It was renamed Nur-Sultan in 2019 and changed back to Astana in 2022."
+ },
+ {
+  "id": 11,
+  "c": "geo",
+  "d": 6,
+  "q": "Which city is the world's highest seat of government?",
+  "a": "La Paz",
+  "s": "About 3,600 m up. Bolivia's constitutional capital is Sucre."
+ },
+ {
+  "id": 12,
+  "c": "geo",
+  "d": 5,
+  "q": "Lake Titicaca lies on the border of Bolivia and which other country?",
+  "a": "Peru",
+  "s": "The highest lake in the world that large boats can sail on."
+ },
+ {
+  "id": 13,
+  "c": "geo",
+  "d": 6,
+  "q": "What is the capital of Bhutan?",
+  "a": "Thimphu",
+  "s": "One of the very few capitals with no traffic lights."
+ },
+ {
+  "id": 14,
+  "c": "geo",
+  "d": 3,
+  "q": "Which African country used to be called Northern Rhodesia?",
+  "a": "Zambia",
+  "s": "It took the name Zambia, from the Zambezi, at independence in 1964."
+ },
+ {
+  "id": 15,
+  "c": "geo",
+  "d": 5,
+  "q": "Which is the only sea with no coastline?",
+  "a": "The Sargasso Sea",
+  "s": "It's bounded by ocean currents in the North Atlantic, not land."
+ },
+ {
+  "id": 16,
+  "c": "geo",
+  "d": 4,
+  "q": "What is the largest island in the Mediterranean?",
+  "a": "Sicily",
+  "s": "Sardinia is second and Cyprus third."
+ },
+ {
+  "id": 17,
+  "c": "geo",
+  "d": 6,
+  "q": "Which is the only country whose national flag is not a rectangle?",
+  "a": "Nepal",
+  "s": "It's made of two stacked pennants."
+ },
+ {
+  "id": 18,
+  "c": "geo",
+  "d": 5,
+  "q": "What is the driest non-polar desert in the world?",
+  "a": "The Atacama",
+  "s": "In northern Chile. Some weather stations there have never recorded rain."
+ },
+ {
+  "id": 19,
+  "c": "geo",
+  "d": 3,
+  "q": "Leaving out Alaska, which US state has the longest coastline?",
+  "a": "Florida",
+  "s": "No part of the state is more than about 60 miles from the sea."
+ },
+ {
+  "id": 20,
+  "c": "geo",
+  "d": 4,
+  "q": "Which landlocked country is entirely surrounded by South Africa?",
+  "a": "Lesotho",
+  "s": "Its lowest point is higher than any other country's lowest point."
+ },
+ {
+  "id": 21,
+  "c": "geo",
+  "d": 6,
+  "q": "Which city became Burundi's political capital in 2019?",
+  "a": "Gitega",
+  "s": "Bujumbura remains the economic capital and largest city."
+ },
+ {
+  "id": 22,
+  "c": "ent",
+  "d": 3,
+  "q": "Who directed \"Psycho\" (1960)?",
+  "a": "Alfred Hitchcock",
+  "s": "He bought up as many copies of the novel as he could to keep the twist secret."
+ },
+ {
+  "id": 23,
+  "c": "ent",
+  "d": 3,
+  "q": "Which band recorded \"Hotel California\"?",
+  "a": "The Eagles",
+  "s": "The title track won the Grammy for Record of the Year in 1978."
+ },
+ {
+  "id": 24,
+  "c": "ent",
+  "d": 4,
+  "q": "Who played Holly Golightly in \"Breakfast at Tiffany's\"?",
+  "a": "Audrey Hepburn",
+  "s": "Truman Capote, who wrote the novella, wanted Marilyn Monroe."
+ },
+ {
+  "id": 25,
+  "c": "ent",
+  "d": 3,
+  "q": "Steely Dan were formed by Walter Becker and which keyboard player and singer?",
+  "a": "Donald Fagen",
+  "s": "They met at Bard College in New York in 1967."
+ },
+ {
+  "id": 26,
+  "c": "ent",
+  "d": 4,
+  "q": "Which film won the very first Academy Award for Best Picture?",
+  "a": "\"Wings\"",
+  "s": "A First World War flying film, honoured at the first ceremony in 1929."
+ },
+ {
+  "id": 27,
+  "c": "ent",
+  "d": 3,
+  "q": "Who composed the music for \"Star Wars\"?",
+  "a": "John Williams",
+  "s": "He also scored \"Jaws\", \"Indiana Jones\" and \"E.T.\""
+ },
+ {
+  "id": 28,
+  "c": "ent",
+  "d": 3,
+  "q": "\"Aja\" (1977) is an album by which band?",
+  "a": "Steely Dan",
+  "s": "It features a roll call of top session players, including Wayne Shorter on sax."
+ },
+ {
+  "id": 29,
+  "c": "ent",
+  "d": 4,
+  "q": "Which was Roger Moore's first film as James Bond?",
+  "a": "\"Live and Let Die\"",
+  "s": "Released in 1973, with the theme by Paul McCartney and Wings."
+ },
+ {
+  "id": 30,
+  "c": "ent",
+  "d": 3,
+  "q": "Who played Rick Blaine in \"Casablanca\"?",
+  "a": "Humphrey Bogart",
+  "s": "The film came out in 1942 and won Best Picture."
+ },
+ {
+  "id": 31,
+  "c": "ent",
+  "d": 5,
+  "q": "Which 1975 film won all of the \"Big Five\" Oscars?",
+  "a": "\"One Flew Over the Cuckoo's Nest\"",
+  "s": "Best Picture, Director, Actor, Actress and Screenplay. Only three films have ever done it."
+ },
+ {
+  "id": 32,
+  "c": "ent",
+  "d": 4,
+  "q": "Who composed the music for \"West Side Story\"?",
+  "a": "Leonard Bernstein",
+  "s": "The lyrics were by a young Stephen Sondheim."
+ },
+ {
+  "id": 33,
+  "c": "ent",
+  "d": 5,
+  "q": "Which Miles Davis album is the best-selling jazz record of all time?",
+  "a": "\"Kind of Blue\"",
+  "s": "Recorded in 1959 over two sessions, largely without rehearsal."
+ },
+ {
+  "id": 34,
+  "c": "ent",
+  "d": 5,
+  "q": "What was the first feature-length film with synchronised dialogue?",
+  "a": "\"The Jazz Singer\"",
+  "s": "Released in 1927, starring Al Jolson."
+ },
+ {
+  "id": 35,
+  "c": "ent",
+  "d": 4,
+  "q": "Which South African musician was nicknamed \"Le Zoulou Blanc\" (the White Zulu)?",
+  "a": "Johnny Clegg",
+  "s": "He led Juluka and then Savuka."
+ },
+ {
+  "id": 36,
+  "c": "ent",
+  "d": 5,
+  "q": "Which 1979 Frank Zappa rock opera is set in a future where music is banned?",
+  "a": "\"Joe's Garage\"",
+  "s": "It's narrated by the \"Central Scrutinizer\"."
+ },
+ {
+  "id": 37,
+  "c": "ent",
+  "d": 5,
+  "q": "What were the brass players who backed Earth, Wind & Fire known as?",
+  "a": "The Phenix Horns",
+  "s": "They also played on Phil Collins's solo records."
+ },
+ {
+  "id": 38,
+  "c": "ent",
+  "d": 6,
+  "q": "Which session drummer played the famous shuffle on Steely Dan's \"Home at Last\"?",
+  "a": "Bernard Purdie",
+  "s": "The \"Purdie shuffle\" also drives \"Babylon Sisters\"."
+ },
+ {
+  "id": 39,
+  "c": "ent",
+  "d": 6,
+  "q": "Who was the cinematographer on \"Lawrence of Arabia\"?",
+  "a": "Freddie Young",
+  "s": "He won Oscars for it and for two more David Lean films."
+ },
+ {
+  "id": 40,
+  "c": "ent",
+  "d": 4,
+  "q": "Who composed the opera \"Porgy and Bess\"?",
+  "a": "George Gershwin",
+  "s": "With lyrics by his brother Ira and DuBose Heyward."
+ },
+ {
+  "id": 41,
+  "c": "ent",
+  "d": 6,
+  "q": "Who co-wrote the screenplay of \"Citizen Kane\" with Orson Welles?",
+  "a": "Herman J. Mankiewicz",
+  "s": "They shared the film's only Oscar, for Best Original Screenplay."
+ },
+ {
+  "id": 42,
+  "c": "his",
+  "d": 2,
+  "q": "Which British monarch reigned for 63 years and gave her name to an era?",
+  "a": "Queen Victoria",
+  "s": "From 1837 to 1901. Elizabeth II passed her record in 2015."
+ },
+ {
+  "id": 43,
+  "c": "his",
+  "d": 3,
+  "q": "In which year was Nelson Mandela released from prison?",
+  "a": "1990",
+  "s": "On 11 February, after 27 years. He became President in 1994."
+ },
+ {
+  "id": 44,
+  "c": "his",
+  "d": 3,
+  "q": "In which year was the Great Fire of London?",
+  "a": "1666",
+  "s": "It started in a bakery on Pudding Lane in September."
+ },
+ {
+  "id": 45,
+  "c": "his",
+  "d": 4,
+  "q": "In which year did Zambia become independent?",
+  "a": "1964",
+  "s": "On 24 October 1964."
+ },
+ {
+  "id": 46,
+  "c": "his",
+  "d": 4,
+  "q": "Who was the first President of Zambia?",
+  "a": "Kenneth Kaunda",
+  "s": "He led the country for 27 years, until 1991."
+ },
+ {
+  "id": 47,
+  "c": "his",
+  "d": 4,
+  "q": "Which English king was killed at the Battle of Bosworth in 1485?",
+  "a": "Richard III",
+  "s": "His remains were found under a Leicester car park in 2012."
+ },
+ {
+  "id": 48,
+  "c": "his",
+  "d": 4,
+  "q": "In which year was Magna Carta sealed?",
+  "a": "1215",
+  "s": "At Runnymede, by King John."
+ },
+ {
+  "id": 49,
+  "c": "his",
+  "d": 3,
+  "q": "Who was the first woman to win a Nobel Prize?",
+  "a": "Marie Curie",
+  "s": "Physics in 1903, then Chemistry in 1911, the first person to win two."
+ },
+ {
+  "id": 50,
+  "c": "his",
+  "d": 5,
+  "q": "Which Byzantine emperor built the Hagia Sophia, completed in 537?",
+  "a": "Justinian I",
+  "s": "It was the world's largest cathedral for nearly a thousand years."
+ },
+ {
+  "id": 51,
+  "c": "his",
+  "d": 4,
+  "q": "In which year was the Boston Tea Party?",
+  "a": "1773",
+  "s": "Colonists dumped 342 chests of East India Company tea into the harbour."
+ },
+ {
+  "id": 52,
+  "c": "his",
+  "d": 6,
+  "q": "Which 1902 treaty ended the Second Anglo-Boer War?",
+  "a": "The Treaty of Vereeniging",
+  "s": "Signed at Melrose House in Pretoria on 31 May 1902."
+ },
+ {
+  "id": 53,
+  "c": "his",
+  "d": 3,
+  "q": "Which Carthaginian general crossed the Alps with elephants?",
+  "a": "Hannibal",
+  "s": "In 218 BC, during the Second Punic War."
+ },
+ {
+  "id": 54,
+  "c": "his",
+  "d": 5,
+  "q": "At which 1879 battle did a Zulu army defeat a British force?",
+  "a": "Isandlwana",
+  "s": "On 22 January 1879, followed the same day by the defence of Rorke's Drift."
+ },
+ {
+  "id": 55,
+  "c": "his",
+  "d": 5,
+  "q": "Who was the last Viceroy of India?",
+  "a": "Lord Mountbatten",
+  "s": "He oversaw independence and partition in August 1947."
+ },
+ {
+  "id": 56,
+  "c": "his",
+  "d": 6,
+  "q": "In which year was the Battle of Blood River?",
+  "a": "1838",
+  "s": "Fought on 16 December between Voortrekkers and Zulu forces."
+ },
+ {
+  "id": 57,
+  "c": "his",
+  "d": 3,
+  "q": "On which ship did Charles Darwin sail around the world?",
+  "a": "HMS Beagle",
+  "s": "The voyage lasted almost five years, from 1831 to 1836."
+ },
+ {
+  "id": 58,
+  "c": "his",
+  "d": 5,
+  "q": "Which Roman emperor legalised Christianity with the Edict of Milan in 313?",
+  "a": "Constantine the Great",
+  "s": "Agreed with his fellow emperor Licinius."
+ },
+ {
+  "id": 59,
+  "c": "his",
+  "d": 4,
+  "q": "Who was the first Prime Minister of independent India?",
+  "a": "Jawaharlal Nehru",
+  "s": "He served from 1947 until he died in 1964."
+ },
+ {
+  "id": 60,
+  "c": "his",
+  "d": 5,
+  "q": "Which Chinese dynasty built most of the Great Wall that survives today?",
+  "a": "The Ming",
+  "s": "Mostly from the late 14th to 17th centuries."
+ },
+ {
+  "id": 61,
+  "c": "his",
+  "d": 4,
+  "q": "The 1904 Entente Cordiale was an agreement between Britain and which country?",
+  "a": "France",
+  "s": "It settled colonial disputes and paved the way for their First World War alliance."
+ },
+ {
+  "id": 62,
+  "c": "his",
+  "d": 4,
+  "q": "Which Mughal emperor built the Taj Mahal?",
+  "a": "Shah Jahan",
+  "s": "As a tomb for his wife Mumtaz Mahal, who died in 1631."
+ },
+ {
+  "id": 63,
+  "c": "art",
+  "d": 3,
+  "q": "Who wrote \"The Old Man and the Sea\"?",
+  "a": "Ernest Hemingway",
+  "s": "Published in 1952. It won the Pulitzer Prize."
+ },
+ {
+  "id": 64,
+  "c": "art",
+  "d": 3,
+  "q": "Who composed \"The Four Seasons\"?",
+  "a": "Antonio Vivaldi",
+  "s": "Four violin concertos published in 1725, each with a sonnet describing its season."
+ },
+ {
+  "id": 65,
+  "c": "art",
+  "d": 3,
+  "q": "In which Shakespeare play does Shylock appear?",
+  "a": "\"The Merchant of Venice\"",
+  "s": "He demands his \"pound of flesh\" from Antonio."
+ },
+ {
+  "id": 66,
+  "c": "art",
+  "d": 4,
+  "q": "Who wrote \"Cry, the Beloved Country\" (1948)?",
+  "a": "Alan Paton",
+  "s": "Published the year apartheid became official policy."
+ },
+ {
+  "id": 67,
+  "c": "art",
+  "d": 4,
+  "q": "Who sculpted \"The Thinker\"?",
+  "a": "Auguste Rodin",
+  "s": "It began as a figure of Dante for his \"Gates of Hell\"."
+ },
+ {
+  "id": 68,
+  "c": "art",
+  "d": 4,
+  "q": "Who wrote \"The Rime of the Ancient Mariner\"?",
+  "a": "Samuel Taylor Coleridge",
+  "s": "It opened \"Lyrical Ballads\", his 1798 collection with Wordsworth."
+ },
+ {
+  "id": 69,
+  "c": "art",
+  "d": 3,
+  "q": "Who composed \"The Nutcracker\"?",
+  "a": "Pyotr Ilyich Tchaikovsky",
+  "s": "It premiered in St Petersburg in 1892 and was not a success at first."
+ },
+ {
+  "id": 70,
+  "c": "art",
+  "d": 4,
+  "q": "Which novel opens with \"Call me Ishmael\"?",
+  "a": "\"Moby-Dick\"",
+  "s": "By Herman Melville, 1851."
+ },
+ {
+  "id": 71,
+  "c": "art",
+  "d": 5,
+  "q": "Which South African author won the Nobel Prize in Literature in 2003?",
+  "a": "J. M. Coetzee",
+  "s": "He's also the first author to win the Booker Prize twice."
+ },
+ {
+  "id": 72,
+  "c": "art",
+  "d": 5,
+  "q": "Who wrote \"The Remains of the Day\"?",
+  "a": "Kazuo Ishiguro",
+  "s": "It won the Booker Prize in 1989. He won the Nobel in 2017."
+ },
+ {
+  "id": 73,
+  "c": "art",
+  "d": 4,
+  "q": "Who painted \"Girl with a Pearl Earring\"?",
+  "a": "Johannes Vermeer",
+  "s": "Painted around 1665. It's in the Mauritshuis in The Hague."
+ },
+ {
+  "id": 74,
+  "c": "art",
+  "d": 4,
+  "q": "Who wrote the epic poem \"Paradise Lost\"?",
+  "a": "John Milton",
+  "s": "He was blind by then and dictated it."
+ },
+ {
+  "id": 75,
+  "c": "art",
+  "d": 5,
+  "q": "Under what pen name did Mary Ann Evans write \"Middlemarch\"?",
+  "a": "George Eliot",
+  "s": "She used a male name so her work would be taken seriously."
+ },
+ {
+  "id": 76,
+  "c": "art",
+  "d": 4,
+  "q": "Who designed St Paul's Cathedral?",
+  "a": "Sir Christopher Wren",
+  "s": "Built after the Great Fire and finished in 1710. He's buried inside."
+ },
+ {
+  "id": 77,
+  "c": "art",
+  "d": 6,
+  "q": "Which Alban Berg opera is based on Büchner's play \"Woyzeck\"?",
+  "a": "\"Wozzeck\"",
+  "s": "It premiered in Berlin in 1925."
+ },
+ {
+  "id": 78,
+  "c": "art",
+  "d": 6,
+  "q": "Who wrote \"The Leopard\" (\"Il Gattopardo\")?",
+  "a": "Giuseppe Tomasi di Lampedusa",
+  "s": "Published in 1958, the year after he died, having been rejected by publishers."
+ },
+ {
+  "id": 79,
+  "c": "art",
+  "d": 4,
+  "q": "Who wrote \"The Waste Land\"?",
+  "a": "T. S. Eliot",
+  "s": "Published in 1922, heavily edited by Ezra Pound."
+ },
+ {
+  "id": 80,
+  "c": "art",
+  "d": 5,
+  "q": "Who painted \"The Arnolfini Portrait\"?",
+  "a": "Jan van Eyck",
+  "s": "Painted in 1434. It's in the National Gallery, London."
+ },
+ {
+  "id": 81,
+  "c": "art",
+  "d": 4,
+  "q": "Who guides Dante through Hell in the \"Inferno\"?",
+  "a": "Virgil",
+  "s": "Beatrice takes over as his guide in Paradise."
+ },
+ {
+  "id": 82,
+  "c": "art",
+  "d": 5,
+  "q": "What is the dog called in \"Three Men in a Boat\"?",
+  "a": "Montmorency",
+  "s": "Jerome K. Jerome later admitted he was invented."
+ },
+ {
+  "id": 83,
+  "c": "sci",
+  "d": 3,
+  "q": "What is the pH of pure water at 25°C?",
+  "a": "7",
+  "s": "Neutral: equal amounts of hydrogen and hydroxide ions."
+ },
+ {
+  "id": 84,
+  "c": "sci",
+  "d": 4,
+  "q": "Who published the first widely recognised periodic table, in 1869?",
+  "a": "Dmitri Mendeleev",
+  "s": "He left gaps for undiscovered elements and correctly predicted their properties."
+ },
+ {
+  "id": 85,
+  "c": "sci",
+  "d": 3,
+  "q": "Which metal is alloyed with copper to make bronze?",
+  "a": "Tin",
+  "s": "Brass is copper and zinc."
+ },
+ {
+  "id": 86,
+  "c": "sci",
+  "d": 5,
+  "q": "In a blast furnace, which form of carbon is used to reduce iron ore?",
+  "a": "Coke",
+  "s": "It burns to carbon monoxide, which strips the oxygen from the iron oxide."
+ },
+ {
+  "id": 87,
+  "c": "sci",
+  "d": 4,
+  "q": "What is the SI unit of electrical resistance?",
+  "a": "The ohm",
+  "s": "Named after the German physicist Georg Ohm."
+ },
+ {
+  "id": 88,
+  "c": "sci",
+  "d": 4,
+  "q": "What is the chemical formula of sulfuric acid?",
+  "a": "H₂SO₄",
+  "s": "Probably the most-produced industrial chemical in the world."
+ },
+ {
+  "id": 89,
+  "c": "sci",
+  "d": 5,
+  "q": "Which element's name comes from the Greek word for \"stranger\"?",
+  "a": "Xenon",
+  "s": "Discovered in 1898 by William Ramsay and Morris Travers."
+ },
+ {
+  "id": 90,
+  "c": "sci",
+  "d": 5,
+  "q": "What does the \"L\" in LASER stand for?",
+  "a": "Light",
+  "s": "Light Amplification by Stimulated Emission of Radiation."
+ },
+ {
+  "id": 91,
+  "c": "sci",
+  "d": 4,
+  "q": "Which two elements are liquid at standard room temperature?",
+  "a": "Mercury and bromine",
+  "s": "Caesium and gallium melt just above it, gallium in your hand."
+ },
+ {
+  "id": 92,
+  "c": "sci",
+  "d": 5,
+  "q": "What is an alloy of mercury with another metal called?",
+  "a": "An amalgam",
+  "s": "Silver amalgam was the standard dental filling for over a century."
+ },
+ {
+  "id": 93,
+  "c": "sci",
+  "d": 4,
+  "q": "Which mineral is number 1, the softest, on the Mohs scale?",
+  "a": "Talc",
+  "s": "Diamond is 10."
+ },
+ {
+  "id": 94,
+  "c": "sci",
+  "d": 4,
+  "q": "Which scientist's law says that, at constant temperature, a gas's pressure and volume are inversely proportional?",
+  "a": "Robert Boyle",
+  "s": "Published in 1662. He's often called the father of modern chemistry."
+ },
+ {
+  "id": 95,
+  "c": "sci",
+  "d": 6,
+  "q": "In casting, what do you call the separate piece, usually of bonded sand, used to form an internal cavity?",
+  "a": "A core",
+  "s": "It's held in the mould by \"core prints\" and broken out after the metal sets."
+ },
+ {
+  "id": 96,
+  "c": "sci",
+  "d": 4,
+  "q": "What is the chemical symbol for tin?",
+  "a": "Sn",
+  "s": "From the Latin \"stannum\"."
+ },
+ {
+  "id": 97,
+  "c": "sci",
+  "d": 3,
+  "q": "What is it called when a liquid rises up a narrow tube against gravity?",
+  "a": "Capillary action",
+  "s": "It's how water travels up plant stems and paper towels."
+ },
+ {
+  "id": 98,
+  "c": "sci",
+  "d": 6,
+  "q": "Which bacterium was Alexander Fleming growing when he noticed penicillin's effect in 1928?",
+  "a": "Staphylococcus",
+  "s": "A mould contaminated one of his culture plates while he was on holiday."
+ },
+ {
+  "id": 99,
+  "c": "sci",
+  "d": 6,
+  "q": "What is the most common isotope of hydrogen called?",
+  "a": "Protium",
+  "s": "One proton, no neutrons. Deuterium has one neutron, tritium two."
+ },
+ {
+  "id": 100,
+  "c": "sci",
+  "d": 4,
+  "q": "What is absolute zero in degrees Celsius?",
+  "a": "−273.15°C",
+  "s": "Zero kelvin, the point where particles have the least possible energy."
+ },
+ {
+  "id": 101,
+  "c": "sci",
+  "d": 4,
+  "q": "Which particle did J. J. Thomson discover in 1897?",
+  "a": "The electron",
+  "s": "He pictured the atom as a \"plum pudding\" of electrons."
+ },
+ {
+  "id": 102,
+  "c": "sci",
+  "d": 4,
+  "q": "Which industrial process makes ammonia from nitrogen and hydrogen?",
+  "a": "The Haber process (Haber–Bosch)",
+  "s": "It makes the fertiliser that feeds roughly half the world."
+ },
+ {
+  "id": 103,
+  "c": "sci",
+  "d": 6,
+  "q": "Which hardness test, shortened to HV, uses a diamond pyramid indenter?",
+  "a": "The Vickers test",
+  "s": "Developed in 1921 at Vickers Ltd."
+ },
+ {
+  "id": 104,
+  "c": "spo",
+  "d": 3,
+  "q": "Who captained South Africa to victory in the 1995 Rugby World Cup?",
+  "a": "François Pienaar",
+  "s": "He received the trophy from Nelson Mandela at Ellis Park."
+ },
+ {
+  "id": 105,
+  "c": "spo",
+  "d": 3,
+  "q": "Which South African golfer, nicknamed \"The Black Knight\", won nine majors?",
+  "a": "Gary Player",
+  "s": "He completed the career Grand Slam in 1965."
+ },
+ {
+  "id": 106,
+  "c": "spo",
+  "d": 3,
+  "q": "What is the maximum break in snooker without a free ball?",
+  "a": "147",
+  "s": "15 reds each followed by the black, then all the colours."
+ },
+ {
+  "id": 107,
+  "c": "spo",
+  "d": 3,
+  "q": "Which country won the 2023 Rugby World Cup?",
+  "a": "South Africa",
+  "s": "They beat New Zealand 12–11 in the final in Paris."
+ },
+ {
+  "id": 108,
+  "c": "spo",
+  "d": 4,
+  "q": "Which team did South Africa beat in the 2019 Rugby World Cup final?",
+  "a": "England",
+  "s": "32–12 in Yokohama, with Siya Kolisi as captain."
+ },
+ {
+  "id": 109,
+  "c": "spo",
+  "d": 3,
+  "q": "At which course is the Masters played every year?",
+  "a": "Augusta National",
+  "s": "In Georgia. The winner gets the green jacket."
+ },
+ {
+  "id": 110,
+  "c": "spo",
+  "d": 5,
+  "q": "By the end of 2026, how many Rugby World Cups had South Africa won?",
+  "a": "Four",
+  "s": "1995, 2007, 2019 and 2023, more than any other country."
+ },
+ {
+  "id": 111,
+  "c": "spo",
+  "d": 5,
+  "q": "Which bowler took exactly 800 Test wickets?",
+  "a": "Muttiah Muralitharan",
+  "s": "He took his 800th with his final ball in Test cricket, in 2010."
+ },
+ {
+  "id": 112,
+  "c": "spo",
+  "d": 6,
+  "q": "Which team did South Africa play at Ellis Park in 1992, in their first rugby Test after readmission?",
+  "a": "New Zealand",
+  "s": "The All Blacks won 27–24."
+ },
+ {
+  "id": 113,
+  "c": "spo",
+  "d": 4,
+  "q": "Who won the tennis \"Golden Slam\" in 1988?",
+  "a": "Steffi Graf",
+  "s": "All four majors plus Olympic gold in the same year."
+ },
+ {
+  "id": 114,
+  "c": "spo",
+  "d": 4,
+  "q": "What nationality was Jody Scheckter, the 1979 Formula One world champion?",
+  "a": "South African",
+  "s": "He won it with Ferrari. Their next drivers' title wasn't until 2000."
+ },
+ {
+  "id": 115,
+  "c": "spo",
+  "d": 4,
+  "q": "Which fish, a famous Florida catch, is nicknamed the \"silver king\"?",
+  "a": "The tarpon",
+  "s": "It can grow over 2 metres long and is famous for leaping when hooked."
+ },
+ {
+  "id": 116,
+  "c": "spo",
+  "d": 5,
+  "q": "Which cured pork is traditional in spaghetti carbonara?",
+  "a": "Guanciale",
+  "s": "Cured pork cheek. Pancetta is the usual stand-in."
+ },
+ {
+  "id": 117,
+  "c": "spo",
+  "d": 3,
+  "q": "Which Italian city is pesto alla genovese from?",
+  "a": "Genoa",
+  "s": "Made with basil, pine nuts, garlic, Parmigiano or pecorino, and olive oil."
+ },
+ {
+  "id": 118,
+  "c": "spo",
+  "d": 4,
+  "q": "Which grape is used to make Chablis?",
+  "a": "Chardonnay",
+  "s": "Usually unoaked, which gives it its steely, mineral style."
+ },
+ {
+  "id": 119,
+  "c": "spo",
+  "d": 4,
+  "q": "In bridge, how many tricks must you take to make a grand slam?",
+  "a": "All 13",
+  "s": "A small slam is 12."
+ },
+ {
+  "id": 120,
+  "c": "spo",
+  "d": 6,
+  "q": "Which South African wing scored four tries in a single match at the 1995 World Cup?",
+  "a": "Chester Williams",
+  "s": "Against Western Samoa in the quarter-final."
+ },
+ {
+  "id": 121,
+  "c": "spo",
+  "d": 5,
+  "q": "Before 2021, when did the British & Irish Lions last tour South Africa?",
+  "a": "2009",
+  "s": "The Springboks won that series 2–1."
+ },
+ {
+  "id": 122,
+  "c": "spo",
+  "d": 4,
+  "q": "Which two teams play for rugby's Calcutta Cup?",
+  "a": "England and Scotland",
+  "s": "The trophy was made from melted-down silver rupees."
+ },
+ {
+  "id": 123,
+  "c": "spo",
+  "d": 5,
+  "q": "Who took 19 wickets in a single Test at Old Trafford in 1956?",
+  "a": "Jim Laker",
+  "s": "Including all ten in the second innings, against Australia."
+ },
+ {
+  "id": 124,
+  "c": "spo",
+  "d": 5,
+  "q": "What is the chess opening 1.e4 c5 called?",
+  "a": "The Sicilian Defence",
+  "s": "Black's most popular reply to 1.e4 at the top level."
+ }
+]

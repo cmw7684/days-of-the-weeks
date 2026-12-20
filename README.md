@@ -1,0 +1,33 @@
+# Days of the Weeks
+
+A daily puzzle app for the Weeks family: six pub-quiz trivia cards, a sudoku and five cryptic clues every day, plus **Across the Pond**, a turn-by-turn trivia board game you play by sending links on WhatsApp.
+
+It's a static site with no build step and no server, hosted on GitHub Pages.
+
+## How the week works
+
+Puzzles get harder from Monday (Breezy) to Saturday (Scorcher). Sunday is a mix.
+
+- **Trivia:** card style. Read the question, say your answer, flip, then mark yourself honestly.
+- **Sudoku:** generated in the browser from the date, so everyone gets the same grid. From Wednesday on, every grid needs more than the basic "only one place it can go" techniques.
+- **Cryptic:** five standalone clues with hints (definition, then first letter, then the answer) and an explanation of each.
+- **Head to head:** "Send today's scores" makes a link. When the other person opens it, both scores show side by side.
+
+## Content
+
+| File | What's in it |
+| --- | --- |
+| `content/daily/YYYY-MM.json` | Each day's trivia (one per category) and cryptic clues |
+| `content/daily/index.json` | List of the month files |
+| `content/game-pool.json` | Questions for Across the Pond, plus the reserve for any day that hasn't been written yet |
+| `content/family.enc.json` | The D-Man Round, encrypted (AES-GCM with a PBKDF2 key from the family password), so this public repo doesn't expose family details |
+
+If a day is missing, the app falls back to the reserve pile, so it never goes blank.
+
+## Hosting
+
+Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`.
+
+## Testing
+
+Tap the "Days of the Weeks" title five times to turn on testing tools. Settings then lets you pretend it's another day.
