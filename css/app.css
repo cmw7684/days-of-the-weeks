@@ -101,7 +101,7 @@ main{max-width:720px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-lef
 .big-score{font-size:64px;font-weight:900;line-height:1;margin:8px 0}
 
 /* sudoku */
-.sgrid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));aspect-ratio:1;max-width:520px;margin:0 auto;background:var(--ink);border:3px solid var(--ink);border-radius:10px;gap:1px;overflow:hidden;touch-action:manipulation}
+.sgrid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(9,minmax(0,1fr));aspect-ratio:1;max-width:520px;margin:0 auto;background:var(--ink);border:3px solid var(--ink);border-radius:10px;gap:1px;overflow:hidden;touch-action:manipulation}
 .sgrid button{border:0;background:var(--card);display:grid;place-items:center;font-size:clamp(18px,5.6vw,30px);font-weight:800;padding:0;position:relative;color:var(--sea)}
 .sgrid button.given{color:var(--ink);font-weight:900}
 .sgrid button.c3{margin-right:2px}.sgrid button.r3{margin-bottom:2px}
