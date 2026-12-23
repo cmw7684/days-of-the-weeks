@@ -204,6 +204,7 @@ if __name__=='__main__':
         if a.pool:
             import pickle
             for f in a.pool.split(','):pool+=pickle.load(open(f,'rb'))
+            taken={p['g'] for p in days.values()};pool=[x for x in pool if pack(x)['g'] not in taken]
         while want:
             # enough choice to match each weekday's difficulty and keep facts apart
             if len(pool)<len(want)*1.6+8 or tries:
