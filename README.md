@@ -16,6 +16,7 @@ Puzzles get harder from Monday (Breezy) to Saturday (Scorcher). Sunday is a mix.
 - **Pin the Year:** five events to put in date order. Written daily (`years`).
 - **Where in the World:** name the country from its outline (`content/world.json`, built from the public-domain johan/world.geo.json), with distance and direction after each wrong guess. Chosen from the date (bigger countries early in the week).
 - **Reckoner:** a crossword where every answer is a number: facts, sums and sudoku-style logic, with three colour checks. One a day from `content/reckoner.json`, made by `tools/reckoner/make.py`.
+- **Tall Tales:** twelve regulars, each honest or a fibber. Each makes a claim about the world, and once called, says something about the others. One a day from `content/tales.json`, put together by `tools/tales/make.py`.
 - **Head to head:** "Send today's scores" makes a link. When the other person opens it, both scores show side by side.
 
 ## Content
@@ -25,6 +26,7 @@ Puzzles get harder from Monday (Breezy) to Saturday (Scorcher). Sunday is a mix.
 | `content/daily/YYYY-MM.json` | Each day's trivia (one per category) and cryptic clues |
 | `content/daily/index.json` | List of the month files |
 | `content/reckoner.json` | One Reckoner puzzle per date. Don't edit by hand: see below |
+| `content/tales.json` | One Tall Tales puzzle per date. Don't edit by hand: see below |
 | `content/game-pool.json` | Questions for Across the Pond, plus the reserve for any day that hasn't been written yet |
 | `content/family.enc.json` | The D-Man Round, encrypted (AES-GCM with a PBKDF2 key from the family password), so this public repo doesn't expose family details |
 
@@ -38,6 +40,18 @@ searched for and proved by a script, so don't write or edit them by hand.
 - `python3 tools/reckoner/make.py --until YYYY-MM-DD` adds a puzzle for every missing day up to that date (needs numpy and gcc; allow about 10 minutes for a month). It never changes existing days.
 - `python3 tools/reckoner/make.py --check` proves every puzzle in the file again.
 - `tools/reckoner/facts.txt` is the bank of facts. Add new ones there; the rules are at the top of the file.
+
+## Topping up Tall Tales
+
+Write only the claims. The script seats them in a proved plan, so logic always settles everyone once a few people are known.
+
+1. Write a file like `{"2027-01-04": [{"true": true, "c": "the claim", "s": "one line on the real story"}, ...12 claims]}`.
+   Each day needs exactly 12 claims: 5 false on Monday, Tuesday, Wednesday and Sunday, 6 false on Thursday, Friday and Saturday.
+   Claims are at most 100 characters, stories at most 130.
+2. `python3 tools/tales/make.py claims.json` checks and adds them. It never changes existing days.
+3. `python3 tools/tales/make.py --check` proves every puzzle in the file again.
+
+The logic gets harder through the week by itself; the claims should too. `tools/tales/layouts.c` made the bank of plans in `layouts.json`.
 
 ## Hosting
 
