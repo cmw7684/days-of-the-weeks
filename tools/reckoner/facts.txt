@@ -1,0 +1,244 @@
+# Facts used as Reckoner clues, one per line: category|number|clue
+# Categories: s science, g geography, h history, m measures and more, p sport, a arts and music, j jazz, n news
+# Numbers must have 2 to 4 digits with no digit repeated, and must be true for good (no current records or office holders).
+# Clues must have exactly one right answer. Check every new fact with a web search.
+s|79|Atomic number of gold
+s|47|Atomic number of silver
+s|26|Atomic number of iron
+s|29|Atomic number of copper
+s|82|Atomic number of lead
+s|92|Atomic number of uranium
+s|10|Atomic number of neon
+s|13|Atomic number of aluminium
+s|14|Atomic number of silicon
+s|17|Atomic number of chlorine
+s|20|Atomic number of calcium
+s|80|Atomic number of mercury
+s|50|Atomic number of tin
+s|46|Chromosomes in a normal human body cell
+s|23|Pairs of chromosomes in a human cell
+s|32|Teeth in a full adult set
+s|37|Normal body temperature in °C, to the nearest degree
+s|78|Percentage of the air that is nitrogen, to the nearest whole number
+s|21|Percentage of the air that is oxygen, to the nearest whole number
+s|71|Percentage of Earth's surface covered by water, to the nearest whole number
+s|93|Average distance from Earth to the Sun, in millions of miles
+s|206|Bones in the adult human body
+s|273|Freezing point of water in kelvin, to the nearest whole number
+s|687|Length of a year on Mars, in Earth days
+s|243|Earth days Venus takes to spin once on its axis
+s|239|Average distance to the Moon, in thousands of miles
+s|238|Mass number of the most common isotope of uranium
+s|327|Melting point of lead in °C
+s|1064|Melting point of gold in °C
+s|1085|Melting point of copper in °C
+s|1538|Melting point of iron in °C
+s|1869|Year Mendeleev published his periodic table
+s|1859|Year Darwin published On the Origin of Species
+s|1687|Year Newton published the Principia
+s|1543|Year Copernicus put the Sun at the centre, in print
+s|1953|Year Watson and Crick described the double helix
+s|1905|Einstein's "miracle year", with special relativity
+s|1928|Year Fleming discovered penicillin
+s|1957|Year Sputnik was launched
+s|1846|Year Neptune was discovered
+s|1930|Year Pluto was discovered
+s|1895|Year X-rays were discovered
+s|1897|Year J. J. Thomson announced the electron
+s|1796|Year of Jenner's first smallpox vaccination
+s|1752|Year of Franklin's kite experiment
+g|50|States in the USA
+g|26|Cantons in Switzerland
+g|16|Federal states in Germany
+g|10|Provinces in Canada
+g|1345|Height of Ben Nevis, in metres
+g|1869|Year the Suez Canal opened
+g|1498|Year Vasco da Gama reached India by sea
+h|1492|Year Columbus first crossed the Atlantic
+h|1620|Year the Mayflower sailed
+h|1903|Year of the Wright brothers' first powered flight
+h|1945|Year World War II ended
+h|1896|Year of the first modern Olympics
+a|1984|George Orwell's most famous year
+a|451|Ray Bradbury's Fahrenheit
+m|52|Cards in a deck, without jokers
+m|64|Squares on a chessboard
+m|32|Freezing point of water in °F
+m|90|Degrees in a right angle
+m|180|Degrees in the angles of a triangle
+m|360|Degrees in a circle
+m|365|Days in an ordinary year
+m|168|Hours in a week
+m|640|Acres in a square mile
+m|314|First three digits of pi
+m|2718|First four digits of e
+m|1760|Yards in a mile
+m|5280|Feet in a mile
+g|49|Parallel that forms much of the border between Canada and the USA
+g|12|Independent countries in South America
+g|978|Height of Scafell Pike, England's highest mountain, in metres
+g|1085|Height of Snowdon (Yr Wyddfa), in metres
+g|874|Miles by road from Land's End to John o' Groats, traditionally
+g|215|Length of the River Thames, in miles
+g|48|Ceremonial counties in England
+g|32|Boroughs in London, not counting the City
+g|135|Height of the London Eye, in metres
+g|96|Height of Big Ben's tower, in metres
+g|1863|Year the London Underground opened
+g|1894|Year Tower Bridge opened
+h|1805|Year of the Battle of Trafalgar
+h|1605|Year of the Gunpowder Plot
+h|1485|Year of the Battle of Bosworth
+h|1837|Year Victoria became queen
+h|1952|Year Elizabeth II became queen
+h|1948|Year the NHS was founded
+h|1936|Year of the three kings: George V, Edward VIII and George VI
+a|1564|Year Shakespeare was born
+h|1746|Year of the Battle of Culloden
+h|1832|Year of the Great Reform Act
+h|1940|Year of the Battle of Britain
+h|650|MPs in the House of Commons
+p|1930|Year of the first football World Cup
+p|180|Top score with three darts
+p|501|Starting score in a standard game of darts
+p|170|Highest possible checkout in darts
+p|18|Holes on a full golf course
+p|15|Players in a rugby union team
+p|13|Players in a rugby league team
+a|39|John Buchan's steps
+m|21|Shillings in a guinea
+m|240|Old pence in a pound
+m|14|Pounds in a stone
+m|568|Millilitres in a British pint, to the nearest whole number
+p|375|Brian Lara's Test record score of 1994
+p|501|Brian Lara's record first-class score, for Warwickshire in 1994
+p|365|Garfield Sobers' record Test score of 1958
+p|364|Len Hutton's record Test score at The Oval in 1938
+p|19|Wickets Jim Laker took in the 1956 Old Trafford Test
+p|29|Don Bradman's Test centuries
+p|51|Sachin Tendulkar's Test centuries
+p|708|Shane Warne's Test wickets
+p|149|Ian Botham's unbeaten score at Headingley in 1981
+p|135|Ben Stokes' unbeaten score at Headingley in 2019
+p|28|Height of cricket stumps, in inches
+p|14|Most clubs a golfer may carry
+p|18|Jack Nicklaus's major championships
+p|72|Par for the Old Course at St Andrews
+p|108|Width of a golf hole, in millimetres
+p|1860|Year of the first Open Championship in golf
+p|1927|Year of the first Ryder Cup
+p|1934|Year of the first Masters at Augusta
+p|1987|Year of the first men's Rugby World Cup
+p|1823|Year William Webb Ellis supposedly picked up the ball and ran
+p|30|Players on the pitch at the start of a rugby union match
+p|1954|Year Roger Bannister ran the four-minute mile
+a|1973|Year of Steely Dan's Countdown to Ecstasy
+a|1974|Year of Steely Dan's Pretzel Logic
+a|1975|Year of Steely Dan's Katy Lied
+a|1976|Year of Steely Dan's The Royal Scam
+a|1980|Year of Steely Dan's Gaucho
+a|1982|Year of Donald Fagen's The Nightfly
+a|1967|Year of the Beatles' Sgt. Pepper
+a|1962|Year the Beatles released Love Me Do
+a|64|The Beatles: "When I'm ..."
+a|50|Paul Simon's ways to leave your lover
+a|41|Number of Mozart's Jupiter symphony
+a|104|Number of Haydn's London symphony, his last
+a|32|Beethoven's numbered piano sonatas
+a|14|Variations in Elgar's Enigma Variations
+a|56|Beethoven's age when he died
+a|35|Mozart's age when he died
+a|1742|Year Handel's Messiah was first performed
+a|1756|Year Mozart was born
+a|1685|Year Bach and Handel were born
+a|1924|Year Gershwin's Rhapsody in Blue was first performed
+a|80|Days in Phileas Fogg's journey around the world
+a|154|Shakespeare's sonnets in the 1609 collection
+a|1623|Year of Shakespeare's First Folio
+a|1605|Year Don Quixote was first published
+a|1843|Year A Christmas Carol was published
+a|1945|Year Animal Farm was published
+a|1954|Year The Fellowship of the Ring was published
+a|1937|Year Picasso painted Guernica
+a|1642|Year Rembrandt completed The Night Watch
+a|1890|Year Van Gogh died
+a|37|Van Gogh's age when he died
+g|27|Florida's place in order of joining the USA
+g|67|Counties in Florida
+g|1845|Year Florida became a state
+g|90|Miles from Key West to Cuba, roughly
+h|1648|Year of the Peace of Westphalia
+h|1752|Year Britain switched to the Gregorian calendar
+h|476|Year the Western Roman Empire fell, traditionally
+s|74|Atomic number of tungsten
+s|19|Atomic number of potassium
+s|18|Atomic number of argon
+s|53|Atomic number of iodine
+s|78|Atomic number of platinum
+s|235|Mass number of the uranium isotope used in reactors
+s|13|The Apollo mission with "a problem"
+s|1972|Year of the last Apollo Moon landing
+j|1976|Year of George Benson's Breezin'
+j|1980|Year of Grover Washington Jr.'s Winelight
+j|1978|Year of Bob James's Touchdown
+j|1986|Year of Bob James and David Sanborn's Double Vision
+j|1986|Year of Kenny G's Duotones
+j|1984|Year of Sade's Diamond Life
+j|1973|Year of Herbie Hancock's Head Hunters
+j|1970|Year of Miles Davis's Bitches Brew
+j|1965|Year of John Coltrane's A Love Supreme
+j|1964|Year Getz/Gilberto was released
+j|1967|Year of the first Montreux Jazz Festival
+j|1954|Year of the first Newport Jazz Festival
+j|1938|Year Benny Goodman played his famous Carnegie Hall concert
+j|1926|Year Miles Davis and John Coltrane were born
+j|1920|Year Charlie Parker was born
+j|1846|Year Adolphe Sax patented the saxophone
+j|1967|Year Louis Armstrong recorded What a Wonderful World
+n|1980|Year CNN began broadcasting
+n|1785|Year The Times newspaper was founded, under another name
+n|1843|Year The Economist was founded
+n|1972|Year of the Watergate break-in
+n|1974|Year President Nixon resigned
+n|1985|Year of the Live Aid concerts
+n|193|Member states of the United Nations
+p|2019|Year the Springboks beat England in the final in Yokohama
+p|1906|Year of the first Springbok tour of Britain
+p|67|Bryan Habana's Test tries for the Springboks
+p|127|Victor Matfield's Springbok caps
+p|15|South Africa's points in the 1995 Rugby World Cup final
+a|1975|Year of Earth, Wind & Fire's That's the Way of the World
+a|1978|Year of Earth, Wind & Fire's September
+a|21|Earth, Wind & Fire: which night of September?
+a|1974|Year of Frank Zappa's Apostrophe
+a|1973|Year of Frank Zappa's Over-Nite Sensation
+a|1975|Year of Zappa's One Size Fits All
+a|1940|Year Frank Zappa was born
+h|1964|Year Zambia became independent
+h|1947|Year India became independent
+g|28|States in India
+g|108|Height of Victoria Falls, in metres
+g|128|Height of the Kariba Dam, in metres
+g|345|Florida's highest natural point, in feet
+s|78|Boiling point of ethanol in °C, to the nearest degree
+s|357|Boiling point of mercury in °C, to the nearest degree
+s|420|Melting point of zinc in °C, to the nearest ten
+s|18|Relative molecular mass of water, to the nearest whole number
+s|98|Relative molecular mass of sulphuric acid, to the nearest whole number
+s|17|Relative molecular mass of ammonia, to the nearest whole number
+s|35|Atomic number of bromine
+s|16|Atomic number of sulphur
+s|25|Atomic number of manganese
+s|28|Atomic number of nickel
+s|30|Atomic number of zinc
+s|24|Atomic number of chromium
+s|27|Atomic number of cobalt
+s|14|Number of the carbon isotope used for dating
+m|15|Millilitres in a metric tablespoon
+m|13|A baker's dozen
+m|356|180°C, a moderate oven, in °F
+m|16|Ounces in a pound
+a|1653|Year Izaak Walton published The Compleat Angler
+n|1923|Year Time magazine was first published
+n|1982|Year USA Today was first published
+n|1936|Year the BBC began its regular television service

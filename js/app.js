@@ -11,6 +11,7 @@ import { renderElement, elementScore } from './element.js';
 import { renderFour, fourScore } from './four.js';
 import { renderYears, yearsScore } from './years.js';
 import { renderWorld, worldScore } from './world.js';
+import { renderReckoner, reckonerScore } from './reckoner.js';
 
 const view = $('#view');
 let cleanup = null;
@@ -35,6 +36,7 @@ async function route() {
     if (gameId) return renderGame(view, gameId, { onExit: () => { gameId = null; route(); } });
     return renderGameList(view, { openGame: id => { gameId = id; route(); }, onExit: () => go('') });
   }
+  if (name === 'reckoner') { cleanup = await renderReckoner(view, date, () => go('')); return; }
   if (name === 'element') { cleanup = renderElement(view, date, () => go('')); return; }
   if (name === 'world') { cleanup = await renderWorld(view, date, () => go('')); return; }
   if (name === 'four' || name === 'years') {
@@ -123,14 +125,15 @@ function summary(date) {
     s: d.sudoku?.done ? d.sudoku.secs : null,
     c: cr.solved,
     cDone: (d.cryptic?.status || []).filter(Boolean).length >= 5,
-    x: { e: elementScore(d.element), f: fourScore(d.four), y: yearsScore(d.years), w: worldScore(d.world) },
+    x: { e: elementScore(d.element), f: fourScore(d.four), y: yearsScore(d.years), w: worldScore(d.world), r: reckonerScore(d.reckoner) },
   };
 }
 // One line per extra game for head to head: [label, my text, their text]
 const fmtGuess = v => (v == null ? '–' : v === 'X' ? 'missed' : `${v}/6`);
 const fmtFour = v => (v == null ? '–' : v.solved === 4 ? `${v.mistakes} slip${v.mistakes === 1 ? '' : 's'}` : `${v.solved}/4`);
+const fmtReckoner = v => (v == null ? '–' : v === 0 ? 'no help' : `${v} help${v === 1 ? '' : 's'}`);
 const extraLines = x => [
-  ['Element', fmtGuess(x?.e)], ['Four by Four', fmtFour(x?.f)], ['World', fmtGuess(x?.w)], ['Years', x?.y == null ? '–' : `${x.y}/5`],
+  ['Reckoner', fmtReckoner(x?.r)], ['Element', fmtGuess(x?.e)], ['Four by Four', fmtFour(x?.f)], ['World', fmtGuess(x?.w)], ['Years', x?.y == null ? '–' : `${x.y}/5`],
 ];
 const triviaScore = t => [...(t || '')].filter(x => x === '1').length;
 
@@ -161,6 +164,7 @@ const ICONS = {
   cryptic: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z" fill="none" stroke="#fff" stroke-width="2"/><path d="M14 14h6v6h-6z" fill="#fff"/></svg>',
   game: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="#fff"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
   element: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="#fff" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="9" font-weight="900" fill="#fff" font-family="sans-serif">Fe</text></svg>',
+  reckoner: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M7 8.5h4M9 6.5v4M13.5 8.5h4M7.3 14l3.4 3.4M10.7 14l-3.4 3.4M13.5 14.6h4M13.5 17h4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>',
   four: `<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">${[0, 1, 2, 3].flatMap(r => [0, 1, 2, 3].map(c => `<rect x="${3 + c * 4.8}" y="${3 + r * 4.8}" width="3.6" height="3.6" rx="1" fill="#fff" opacity="${r === 0 ? 1 : 0.55}"/>`)).join('')}</svg>`,
   world: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="#fff" stroke-width="2"/><path d="M3.5 12h17M12 3.5c3 3.2 3 13.8 0 17M12 3.5c-3 3.2-3 13.8 0 17" fill="none" stroke="#fff" stroke-width="1.6"/></svg>',
   years: '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
@@ -218,6 +222,7 @@ async function home(date) {
       ${tile('trivia', 'Trivia', '6 cards, one per category', sm.tDone ? `${triviaScore(sm.t)}/6` : sm.t.length ? `${sm.t.length}/6 done` : 'Play', sm.tDone, 'var(--coral)')}
       ${tile('sudoku', 'Sudoku', `${heat.name} grid`, sm.s != null ? fmtTime(sm.s) : s.results[date]?.sudoku?.secs ? 'Carry on' : 'Play', sm.s != null, 'var(--sea)')}
       ${tile('cryptic', 'Cryptic', '5 clues, hints if you need them', sm.cDone ? `${sm.c}/5` : sm.c ? `${sm.c}/5 so far` : 'Play', sm.cDone, 'var(--art)')}
+      ${tile('reckoner', 'Reckoner', 'A crossword of numbers', sm.x.r != null ? 'Solved' : s.results[date]?.reckoner?.v?.some(Boolean) ? 'Carry on' : 'Play', sm.x.r != null, 'var(--spo)')}
       ${tile('element', 'Element of the Day', 'The periodic table, Wordle style', sm.x.e != null ? fmtGuess(sm.x.e) : s.results[date]?.element?.guesses?.length ? 'Carry on' : 'Play', sm.x.e != null, 'var(--sci)')}
       ${tile('four', 'Four by Four', 'Sixteen words, four hidden groups', sm.x.f ? fmtFour(sm.x.f) : 'Play', !!sm.x.f, 'var(--his)')}
       ${tile('world', 'Where in the World', 'Name the country from its outline', sm.x.w != null ? fmtGuess(sm.x.w) : 'Play', sm.x.w != null, 'var(--geo)')}

@@ -15,6 +15,7 @@ Puzzles get harder from Monday (Breezy) to Saturday (Scorcher). Sunday is a mix.
 - **Four by Four:** sixteen words into four hidden groups, four mistakes allowed. Written daily in `content/daily` (`four`).
 - **Pin the Year:** five events to put in date order. Written daily (`years`).
 - **Where in the World:** name the country from its outline (`content/world.json`, built from the public-domain johan/world.geo.json), with distance and direction after each wrong guess. Chosen from the date (bigger countries early in the week).
+- **Reckoner:** a crossword where every answer is a number: facts, sums and sudoku-style logic, with three colour checks. One a day from `content/reckoner.json`, made by `tools/reckoner/make.py`.
 - **Head to head:** "Send today's scores" makes a link. When the other person opens it, both scores show side by side.
 
 ## Content
@@ -23,10 +24,20 @@ Puzzles get harder from Monday (Breezy) to Saturday (Scorcher). Sunday is a mix.
 | --- | --- |
 | `content/daily/YYYY-MM.json` | Each day's trivia (one per category) and cryptic clues |
 | `content/daily/index.json` | List of the month files |
+| `content/reckoner.json` | One Reckoner puzzle per date. Don't edit by hand: see below |
 | `content/game-pool.json` | Questions for Across the Pond, plus the reserve for any day that hasn't been written yet |
 | `content/family.enc.json` | The D-Man Round, encrypted (AES-GCM with a PBKDF2 key from the family password), so this public repo doesn't expose family details |
 
 If a day is missing, the app falls back to the reserve pile, so it never goes blank.
+
+## Topping up Reckoner
+
+Every Reckoner puzzle has exactly one answer and can be solved by logic with any two of its facts unknown. The puzzles are
+searched for and proved by a script, so don't write or edit them by hand.
+
+- `python3 tools/reckoner/make.py --until YYYY-MM-DD` adds a puzzle for every missing day up to that date (needs numpy and gcc; allow about 10 minutes for a month). It never changes existing days.
+- `python3 tools/reckoner/make.py --check` proves every puzzle in the file again.
+- `tools/reckoner/facts.txt` is the bank of facts. Add new ones there; the rules are at the top of the file.
 
 ## Hosting
 
