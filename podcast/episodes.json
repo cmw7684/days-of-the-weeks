@@ -1,6 +1,14 @@
 {
  "episodes": [
   {
+   "date": "2026-12-26",
+   "title": "Boxing Day special: tariffs, rate rises and the war that set the price of oil",
+   "summary": "A look back at North America's 2026, from the Supreme Court's tariff ruling and the Fed's U-turn to the midterms, Canada's tariff fight and Mexico's year, plus a US-China truce, a chip bill that has Beijing eyeing rare earths, and a new Around the World feature with a deeper look at the Iran war.",
+   "hosts": "Chris and Maura",
+   "file": "podcast/episodes/2026-12-26.mp3",
+   "duration": 1207
+  },
+  {
    "date": "2026-12-20",
    "title": "Fewer Americans, Nvidia in the dock and cash in the biscuit tin",
    "summary": "America's population grows at its slowest pace on record as net migration turns negative, the Commerce Secretary is grilled over Nvidia chips reaching China, AI-assisted cyberattacks hit state systems, Banxico pauses and Canada eyes a January tariff deadline.",
